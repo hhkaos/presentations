@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>El Ejido · Poniente almeriense</title>
+  <script type="module" src="https://js.arcgis.com/5.2/"></script>
+  <style>
+    html,body,arcgis-map {height:100%;margin:0}
+    body {background:#232526;font:14px system-ui}
+    aside {background:white;padding:10px 16px;border-radius:8px;display:flex;align-items:center;gap:14px}
+    output {position:absolute;bottom:32px;left:12px;background:#111e;color:white;padding:8px}
+  </style>
+</head>
+<body>
+  <arcgis-map center="-2.787,36.768" zoom="12">
+    <arcgis-zoom slot="top-left"></arcgis-zoom>
+    <arcgis-home slot="top-left"></arcgis-home>
+    <aside slot="top-right">
+      <calcite-label layout="inline" style="--calcite-label-margin-bottom:0">
+        <calcite-switch id="roads" scale="l"></calcite-switch> Carreteras
+      </calcite-label>
+    </aside>
+    <arcgis-scale-bar slot="bottom-left" unit="metric"></arcgis-scale-bar>
+  </arcgis-map>
+  <output>Conectando con el IGN… Si falla la conexión, continúa con la siguiente diapositiva.</output>
+  <script type="module">
+    const element = document.querySelector('arcgis-map')
+    const toggle = document.querySelector('#roads')
+    const status = document.querySelector('output')
+    let roads
+    function setRoads(enabled) {
+      toggle.checked = enabled
+      if (roads) roads.visible = enabled
+    }
+    toggle.addEventListener('calciteSwitchChange', () => setRoads(toggle.checked))
+    window.addEventListener('message', e => {
+      if (e.origin === location.origin && e.source === parent && typeof e.data?.roads === 'boolean')
+        setRoads(e.data.roads)
+    })
+    if (parent !== window) {
+      window.addEventListener('keydown', e => {
+        if (!['ArrowLeft','ArrowRight','PageDown','PageUp'].includes(e.key)) return
+        e.stopImmediatePropagation()
+        e.preventDefault()
+        parent.postMessage(['ArrowLeft','PageUp'].includes(e.key) ? 'prev' : 'next', location.origin)
+      }, true)
+    }
+    try {
+      const [Map, Basemap, WebTileLayer, WMSLayer, reactiveUtils] = await $arcgis.import([
+        '@arcgis/core/Map.js','@arcgis/core/Basemap.js','@arcgis/core/layers/WebTileLayer.js',
+        '@arcgis/core/layers/WMSLayer.js','@arcgis/core/core/reactiveUtils.js'
+      ])
+      const photo = new WebTileLayer({
+        title:'Ortofoto PNOA', copyright:'Ortofoto PNOA © IGN',
+        urlTemplate:'https://www.ign.es/wmts/pnoa-ma?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetTile&LAYER=OI.OrthoimageCoverage&STYLE=default&TILEMATRIXSET=GoogleMapsCompatible&TILEMATRIX={level}&TILECOL={col}&TILEROW={row}&FORMAT=image/jpeg'
+      })
+      roads = new WMSLayer({
+        url:'https://servicios.idee.es/wms-inspire/transportes',
+        title:'Red viaria · Sistema Cartográfico Nacional',
+        sublayers:[{name:'TN.RoadTransportNetwork.RoadLink',visible:true}],
+        visible:!!toggle.checked, imageFormat:'image/png', imageTransparency:true
+      })
+      element.map = new Map({basemap:new Basemap({baseLayers:[photo]}),layers:[roads]})
+      reactiveUtils.watch(()=>roads.visible, visible=>{
+        photo.effect = visible ? 'brightness(58%)' : null
+      }, {initial:true})
+      await element.viewOnReady()
+      await reactiveUtils.whenOnce(()=>!element.view.updating)
+      status.hidden = true
+      await roads.load()
+    } catch (error) {
+      console.error(error)
+      status.hidden = false
+      status.textContent = 'No se ha podido cargar la cartografía. Comprueba la conexión.'
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@slidev/cli": "^53.3.0",
+    "@slidev/theme-default": "^0.25.0",
+    "vue": "^3.5.47"
+  },
+  "scripts": {
+    "dev": "slidev --port 3047",
+    "build": "slidev build"
+  },
+  "private": true,
+  "devDependencies": {
+    "@iconify-json/carbon": "1.2.30",
+    "@iconify-json/ph": "1.2.2",
+    "@iconify-json/svg-spinners": "1.2.4",
+    "unocss": "66.14.0",
+    "@iconify/utils": "3.1.8"
+  }
+}
