@@ -1,0 +1,646 @@
+---
+theme: default
+title: IA aplicada a la agroalimentación
+author: Raúl Jiménez Ortega
+layout: default
+colorSchema: light
+transition: fade
+fonts:
+  provider: none
+---
+
+<section class="folio cover">
+  <h1>IA aplicada a la<br>agroalimentación</h1>
+  <footer>Raúl Jiménez Ortega</footer>
+  <small>Poniente almeriense · Ortofoto PNOA © IGN</small>
+</section>
+
+<!--
+30 s · No te presentes todavía. Deja la portada en silencio un par de segundos.
+
+«¿Reconocéis la zona?». Espera a que alguien diga El Ejido o el Poniente. «Exacto. Luego volveremos aquí. Antes quiero saber quién hay en la sala».
+
+Ten el dado de gomaespuma a la vista, encima del atril.
+-->
+
+---
+title: ¿Quién ha usado IA esta semana?
+clicks: 1
+---
+
+<section class="folio prompt">
+  <h1>¿Quién ha usado un asistente<br>de IA esta semana?</h1>
+  <div>A mano alzada 🙋</div>
+</section>
+
+<!--
+30 s · Levanta tú también la mano para dar ejemplo. Menciona ChatGPT, Gemini, Copilot y Claude como ejemplos, sin recomendar ninguno.
+
+[click] Baja la mano y pide que la mantengan solo quienes lo usaron para trabajar o para estudiar. Comenta lo que ves sin juzgar: «Bastantes» o «Pocos todavía, y es normal».
+
+Esto te sirve para ajustar el nivel. Si casi nadie lo usa, en las demos pasa más despacio por los conceptos básicos.
+-->
+
+---
+title: ¿Por qué formarse en IA?
+---
+
+<section class="folio prompt">
+  <h1>¿Por qué creéis que<br>hay que formarse en<br>inteligencia artificial?</h1>
+  <i class="dado i-ph-dice-five" aria-hidden="true"></i>
+</section>
+
+<!--
+2 min · 🎲 MOMENTO DADO. Deja cinco segundos de silencio. Si nadie habla, lanza el dado a alguien de las primeras filas. Después pide que lo pase a otra persona de una fila distinta. Recoge dos o tres respuestas como máximo.
+
+Todas las respuestas valen. Agradece cada una y usa «sí, y…» en lugar de «sí, pero…». Intenta escuchar a alguien que trabaje en una empresa y a alguien que esté estudiando.
+
+Respuestas que suelen salir: para no quedarse atrás, porque lo piden en las empresas, por curiosidad, por miedo a que sustituya puestos o para ahorrar tiempo. Repite la idea clave de cada respuesta en voz alta para que se oiga en toda la sala.
+
+Transición: «Todas son buenas razones. Yo añadiría una más, y os la enseño con lo que leemos cada día».
+-->
+
+---
+title: Mucho ruido
+clicks: 5
+---
+
+<section class="folio ruido">
+  <div>Lo que leemos sobre IA · Titulares reales</div>
+  <nav class="leyenda">
+    <span class="apo" :class="{on: $clicks >= 1}">Apocalipsis</span>
+    <span class="emp" :class="{on: $clicks >= 2}">Miedo al paro</span>
+    <span class="uto" :class="{on: $clicks >= 3}">Utopía sin trabajo</span>
+    <span class="agr" :class="{on: $clicks >= 4}">Euforia en el campo</span>
+  </nav>
+  <ul>
+    <li v-click="1" class="apo">El «padrino» de la IA deja Google y avisa de los peligros de esta tecnología<small>Público · 2 may 2023</small></li>
+    <li v-click="1" class="apo">Elon Musk solicita en una carta «apocalíptica» que se suspendan los experimentos con IA: «No estamos preparados»<small>The Objective · 30 mar 2023</small></li>
+    <li v-click="2" class="emp">La Inteligencia Artificial destruirá uno de cada cuatro empleos actuales en España<small>Vozpópuli · 6 abr 2023</small></li>
+    <li v-click="3" class="uto">Adiós definitivo al trabajo: Elon Musk vaticina que la IA eliminará la obligación del empleo en apenas 20 años<small>Vandal · El Español · 1 dic 2025</small></li>
+    <li v-click="3" class="uto">Bill Gates pensaba hace un año que la IA reduciría nuestra semana laboral a 3 días. Ha subido la apuesta<small>Genbeta · 28 oct 2025</small></li>
+    <li v-click="4" class="agr">Óscar López: «Más de la mitad de la industria agroalimentaria española aplica la IA para optimizar sus cosechas»<small>La Moncloa, nota de prensa · 1 jul 2026</small></li>
+  </ul>
+  <h1 v-click="5" class="sello">FOMO · Incertidumbre · Fatiga</h1>
+</section>
+
+<!--
+1 min · Titulares reales, literales y con su fecha. Fuentes en fuentes-cadena.md. Vamos de lo más apocalíptico a lo más eufórico.
+
+[click] Apocalipsis. En 2023, uno de los pioneros de la IA deja Google para hablar de sus riesgos, y una carta pide parar los experimentos. «¿Os acordáis de estas noticias?».
+
+[click] Miedo al paro. Uno de cada cuatro empleos en España. Pregunta: «¿Alguien sabe de dónde sale la cifra?». Probablemente nadie, y esa es la idea.
+
+[click] Justo lo contrario: no hará falta trabajar o trabajaremos dos días a la semana. Fíjate en «Ha subido la apuesta»: un año antes eran tres días.
+
+[click] Y en nuestro sector, el propio Gobierno dice que más de la mitad de la industria agroalimentaria ya usa IA. ¿Se corresponde con lo que veis en vuestras empresas? No hace falta contestar.
+
+[click] El resultado: miedo a quedarse fuera, incertidumbre y cansancio. Unos te dicen que te vas al paro y otros que te jubilas mañana. Mucha gente desconecta justo por eso.
+-->
+
+---
+title: Criterio y personas de confianza
+clicks: 2
+---
+
+<section class="folio prompt criterio">
+  <div>Por qué formarse</div>
+  <h1>Para que no<br>te la cuelen.</h1>
+  <article v-click="1"><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Formación</strong><span>Para distinguir lo útil del humo</span></article>
+  <article v-click="2"><i class="i-ph-users-three" aria-hidden="true"></i><strong>Personas de confianza</strong><span>Con criterio profesional que respetamos</span></article>
+</section>
+
+<!--
+45 s · Con tanta información, tanto ruido y tanto contenido hecho para atraer clics o vender ideas, cada vez es más importante formarse.
+
+[click] La formación no consiste en saberlo todo. Consiste en poder distinguir una promesa de una evidencia y en saber qué preguntar.
+
+[click] Igual de importante es rodearse de personas en las que confiar: profesionales cuyo criterio respetamos y que nos dicen también lo que no queremos oír. Nadie puede verificarlo todo solo.
+
+Anuncia el cierre: «Al final de la charla volveré a esta idea».
+-->
+
+---
+title: Quién soy y qué no soy
+clicks: 2
+---
+
+<section class="folio local quien">
+  <div>Raúl Jiménez Ortega</div>
+  <h1>Con qué os puedo ayudar.<br>Y con qué no.</h1>
+  <article v-click="1"><strong>Sé de</strong><span>Tecnología, datos geográficos e IA<small>Ingeniero informático · Principal Product Engineer en Esri, empresa de software de mapas y SIG</small></span></article>
+  <article v-click="2"><strong>No sé de</strong><span>Agronomía ni gestión agroalimentaria<small>Eso lo sabéis vosotros mucho mejor que yo</small></span></article>
+</section>
+
+<!--
+1 min · Llevo años trabajando con tecnología, datos geográficos e inteligencia artificial.
+
+[click] Trabajo en Esri, que hace software de mapas. Usaré algunas herramientas suyas porque las conozco bien, pero también datos públicos y herramientas de otras empresas. Esto no es una presentación comercial.
+
+[click] No soy agrónomo. Cuando hable de una finca o de un almacén, me fiaré de vuestra experiencia. Me encantaría que esta charla sirviera para combinar lo que sabemos cada uno. La IA llega a casi todos los rincones de una empresa, así que voy a centrarme en algo que conozco bien y que en un sector tan ligado al territorio importa mucho: los datos y, sobre todo, los datos geográficos.
+-->
+
+---
+title: Hoja de ruta
+---
+
+<section class="folio pilares">
+  <div>Hoja de ruta</div>
+  <ol>
+    <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
+    <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
+  </ol>
+</section>
+
+<!--
+30 s · Tres pilares. Primero, los datos: los vuestros y los que están a vuestra disposición. Después, las herramientas: la IA de siempre, los mapas y la IA generativa, con tres pruebas en directo. Por último, el criterio: cómo experimentar sin riesgos innecesarios.
+
+Esta imagen volverá a aparecer para que sepamos en qué punto estamos.
+-->
+
+---
+title: Pilar 1 · Datos
+---
+
+<section class="folio pilares activo-1">
+  <div>Pilar 1</div>
+  <ol>
+    <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
+    <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
+  </ol>
+</section>
+
+<!--
+5 s · Pasa directamente. Empezamos por los datos.
+-->
+
+---
+title: ¿Qué datos generáis?
+---
+
+<section class="folio prompt">
+  <div>Pilar 1 · Datos</div>
+  <h1>¿Qué datos genera<br>vuestro trabajo cada día<br>sin que os deis cuenta?</h1>
+  <i class="dado i-ph-dice-five" aria-hidden="true"></i>
+</section>
+
+<!--
+1 min 30 s · 🎲 MOMENTO DADO. Si cuesta arrancar, da pistas: albaranes, pesadas, partes de trabajo, fotos del móvil, mensajes de WhatsApp, lecturas de contadores o rutas de una furgoneta.
+
+Recoge dos respuestas. Pregunta a quien responda: «¿Dónde se guarda? ¿Alguien lo vuelve a mirar?».
+
+No hace falta empezar comprando inteligencia artificial. Se puede empezar por identificar y ordenar los datos que ya tenemos.
+-->
+
+---
+title: Formas del dato
+clicks: 1
+---
+
+<section class="folio formas">
+  <div>Pilar 1 · Datos</div>
+  <h1>El dato tiene muchas formas</h1>
+  <ul>
+    <li><i class="i-ph-table" aria-hidden="true"></i>Tablas<small>Pedidos, costes, pesadas</small></li>
+    <li><i class="i-ph-file-text" aria-hidden="true"></i>Documentos<small>Contratos, certificaciones</small></li>
+    <li><i class="i-ph-image" aria-hidden="true"></i>Imágenes<small>Fotos, cámaras, ortofotos</small></li>
+    <li><i class="i-ph-chart-line-up" aria-hidden="true"></i>Series temporales<small>Agua, energía, temperatura</small></li>
+    <li><i class="i-ph-microphone" aria-hidden="true"></i>Audio<small>Notas de campo dictadas</small></li>
+    <li><i class="i-ph-polygon" aria-hidden="true"></i>Geometrías<small>Parcelas, rutas, redes</small></li>
+  </ul>
+  <p v-click="1">Casi todos tienen un «dónde» y un «cuándo».</p>
+</section>
+
+<!--
+1 min · Recorre los seis tipos rápidamente y no leas los ejemplos uno por uno.
+
+[click] Lo geográfico no es un formato aparte. Un albarán tiene una dirección, una foto tiene coordenadas y una lectura de contador tiene una hora y un lugar. Esa componente espacial y temporal es la que nos permite cruzar fuentes distintas.
+-->
+
+---
+title: Muchos datos no son buenos datos
+clicks: 3
+---
+
+<section class="folio clockline">
+  <div>Pilar 1 · Datos · Ejemplo ficticio</div>
+  <h1>¿Por qué llegó tarde el pedido?</h1>
+  <ol>
+    <li>06:30<span>«Listo» en el almacén</span></li>
+    <li v-click="2">07:20<span>Sale el camión</span></li>
+    <li>08:10<span>Entrega (prevista a las 08:00)</span></li>
+  </ol>
+  <p v-if="$clicks === 1">¿Fueron 100 minutos de viaje?</p>
+  <p v-click="3">50 min de espera + 50 min de trayecto.</p>
+</section>
+
+<!--
+2 min 30 s · Ejemplo ficticio. Un pedido debía entregarse a las ocho. El almacén lo marca como «listo» a las 06:30 y el cliente firma a las 08:10.
+
+[click] ¿Ha sido culpa del transportista? Escucha una o dos respuestas rápidas a mano alzada.
+
+[click] El registro del muelle dice que el camión salió a las 07:20. Para cruzar las fuentes hay que identificar el mismo pedido y saber qué significa cada hora.
+
+[click] Cincuenta minutos de espera y cincuenta de trayecto. Si entrenamos un modelo con «listo» como si fuera «salida», aprenderá un viaje que nunca existió.
+
+Mensaje: tener muchos datos no significa tener buenos datos. La IA no compensa la falta de calidad ni sustituye el conocimiento del negocio. «¿En vuestra empresa hay dos personas que usan la misma palabra para momentos distintos?».
+-->
+
+---
+title: Propios, públicos y de terceros
+clicks: 3
+---
+
+<section class="folio local">
+  <div>Pilar 1 · Datos</div>
+  <h1>No todos los datos<br>tienen que ser tuyos</h1>
+  <article v-click="1"><strong>Propios</strong><span>Pedidos, partes, sensores, fotos<small>¿Quién los guarda y con qué permiso se pueden usar?</small></span></article>
+  <article v-click="2"><strong>Públicos</strong><span>IGN, SIGPAC, AEMET, IFAPA, Copernicus, INE…<small>Público ≠ gratuito ≠ abierto: revisad licencia, fecha y cobertura</small></span></article>
+  <article v-click="3"><strong>De terceros</strong><span>Drones, imágenes comerciales, APIs<small>Acordad qué incluye, cuándo se actualiza y cuánto cuesta</small></span></article>
+</section>
+
+<!--
+1 min 30 s · [click] Los datos propios suelen estar repartidos entre hojas de cálculo, PDF y el móvil de alguien.
+
+[click] Hay mucha información pública que quizá no conocéis. Está todo en la página de recursos. Que sea pública no significa que se pueda reutilizar para cualquier fin.
+
+[click] A veces compensa pagar a quien captura datos: empresas de drones, sensores o cartografía. Muchas están aquí en Almería.
+
+Combinar fuentes puede generar un valor que ninguna tiene por separado. Vamos a verlo sobre el mapa.
+-->
+
+---
+title: El mismo territorio, capas nuevas
+clicks: 2
+---
+
+<section class="mapstage">
+  <Poniente :step="$clicks" />
+  <div class="mapCaption" v-if="$clicks !== 1">{{ $clicks === 0 ? 'Ortofoto del IGN · ¿Qué preguntas le haríais a este mapa?' : 'Cada capa responde a una pregunta. Juntas, a preguntas nuevas.' }}</div>
+</section>
+
+<!--
+3 min · Volvemos a la portada, pero ahora es un mapa vivo. La ortofoto del PNOA es una fotografía aérea corregida para usarla como mapa. ¿Qué preguntas le haríais? Recoge una.
+
+[click] Superpón la red viaria. Acabamos de usar un SIG, un sistema de información geográfica: una herramienta para organizar, relacionar y analizar información que tiene una localización. Pide que alguien busque una salida de la A-7.
+
+[click] Ejemplos de preguntas que un SIG responde sin IA: dónde están mis clientes, cuáles están expuestos a un riesgo de inundación, qué hay cerca o cómo ordenar las visitas. Un cruce espacial o el cálculo de una ruta no necesitan inteligencia artificial.
+
+Sin conexión: vuelve a la portada y describe las capas.
+
+Fuentes · https://pnoa.ign.es/pnoa-imagen/visualizadores-y-servicios-web y https://www.ign.es/web/ide-area-nodo-ide-ign
+-->
+
+---
+title: Pilar 2 · Herramientas
+---
+
+<section class="folio pilares activo-2">
+  <div>Pilar 2</div>
+  <ol>
+    <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
+    <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
+  </ol>
+</section>
+
+<!--
+5 s · Ya sabemos qué datos tenemos y cuáles hay disponibles. ¿Qué podemos hacer con ellos?
+-->
+
+---
+title: La IA no nació con ChatGPT
+clicks: 4
+---
+
+<section class="folio verbos">
+  <div>Pilar 2 · Herramientas</div>
+  <h1>La IA no nació con ChatGPT</h1>
+  <ul>
+    <li v-click="1">Detectar</li>
+    <li v-click="2">Clasificar</li>
+    <li v-click="3">Predecir</li>
+    <li v-click="4">Encontrar patrones</li>
+  </ul>
+</section>
+
+<!--
+1 min · Lleva años haciendo cosas con verbos sencillos.
+
+[click] Detectar una plaga en una foto. [click] Clasificar los tomates por calibre o defectos. [click] Predecir los kilos que entrarán la semana que viene. [click] Encontrar patrones en los consumos de agua o en los retrasos.
+
+Ojo: la IA no es lo mismo que los sensores, los robots, los mapas o la automatización. Se pueden combinar sin ser lo mismo.
+-->
+
+---
+title: Qué se ha probado en Almería
+clicks: 2
+---
+
+<section class="folio local">
+  <div>Pilar 2 · Herramientas · Almería</div>
+  <h1>¿Qué se ha probado aquí?</h1>
+  <article v-click="1"><strong>En la finca</strong><span>Contar frutos con cámaras<small>Grodi · Ensayo presentado en Las Palmerillas</small></span></article>
+  <article v-click="2"><strong>En la central</strong><span>Planificar la producción<small>CASI y CIT COEXPHAL · Proyecto de I+D anunciado en 2026</small></span></article>
+</section>
+
+<!--
+2 min · [click] Grodi describe un robot, Vega 11, que recorre el invernadero sobre raíles y toma imágenes. En Las Palmerillas se presentaron pruebas de recuento en tomate y pimiento. ¿Qué pasa si una hoja tapa un tomate o si sale en dos fotos? Yo pediría un recuento manual para contrastar.
+
+[click] CASI anunció un proyecto coordinado por CIT COEXPHAL, con la participación de Seyte, para conectar el control de producción con su sistema de gestión y usar IA en la planificación de tareas. La noticia anuncia objetivos. No acredita ahorros.
+
+Si hay alguien de estas organizaciones en la sala, invítale a comentarlo.
+
+Grodi · https://groditech.com/soluciones-invernadero/
+Ensayo · https://www.hortidaily.es/article/9851498/muestran-avances-en-fertirriego-control-de-plagas-y-estimacion-de-cosechas/
+CASI · https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/
+-->
+
+---
+title: Qué ve el satélite y qué infiere la IA
+clicks: 3
+---
+
+<section class="folio geo">
+  <div>Pilar 2 · GeoAI · Almería · Imágenes de 2022 · Estudio de 2026</div>
+  <h1>¿Dónde hay invernaderos?</h1>
+  <figure>
+    <div><i role="img" aria-label="Observación de Sentinel-2"></i>Satélite</div>
+    <div v-click="1"><i role="img" aria-label="Detalle reconstruido por el modelo"></i>Reconstrucción</div>
+    <div v-click="2"><i role="img" aria-label="Cubiertas detectadas en amarillo"></i>Detección</div>
+  </figure>
+  <p v-click="3">¿Qué comprobaríais sobre el terreno?</p>
+  <small>Bai et al. (2026) · Fig. 16, detalles de la zona I · CC BY 4.0</small>
+</section>
+
+<!--
+2 min 30 s · IA + SIG = GeoAI. Esta figura es de un equipo de la Universidad de Zhejiang y muestra una zona de Almería. La imagen de Sentinel-2 es de 2022.
+
+[click] El modelo reconstruye detalles a partir de la imagen de satélite. Parece más nítida, pero parte de lo que vemos es una inferencia aprendida, no algo que el satélite captó.
+
+[click] En amarillo, lo que el sistema identifica como invernaderos. El resultado puede convertirse en otra capa del mapa. No dice qué se cultiva debajo ni si las cubiertas siguen ahí hoy.
+
+[click] ¿Cómo lo contrastamos? Con una muestra de imágenes independientes de la misma época y comprobando el estado actual. Para una empresa de riego o de plásticos, una capa así puede ser el punto de partida de un estudio de mercado.
+
+Fuente · https://www.mdpi.com/2072-4292/18/18/3108 · https://creativecommons.org/licenses/by/4.0/
+-->
+
+---
+title: Qué cambia con la IA generativa
+clicks: 1
+---
+
+<section class="folio prompt">
+  <div>Pilar 2 · IA generativa</div>
+  <h1>Lo nuevo no es<br>lo que se puede hacer.</h1>
+  <p v-click="1">Es quién puede hacerlo.</p>
+</section>
+
+<!--
+1 min · Muchas de estas cosas ya se podían hacer, pero hacía falta saber programar o contratar a alguien. Ahora podemos pedirlas en lenguaje cotidiano: generar texto, imágenes o código, conversar con documentos y datos, investigar y prototipar.
+
+[click] Las barreras bajan. Eso no convierte a nadie en experto: democratizar el acceso a la tecnología no es democratizar la experiencia profesional. La IA tradicional y la generativa conviven. Si José Saldaña ha hablado de esto esta mañana, enlaza aquí con alguna idea concreta suya.
+-->
+
+---
+title: Explorar, asistir, delegar
+clicks: 3
+---
+
+<section class="folio prompt local">
+  <div>Pilar 2 · Tres formas de usar la IA · Ejemplo ficticio</div>
+  <h1>Un cliente alemán<br>pide una certificación.</h1>
+  <article v-click="1"><strong>Explorar</strong><span>¿Qué piden en Alemania?</span></article>
+  <article v-click="2"><strong>Asistir</strong><span>Redacta la respuesta y la reviso.</span></article>
+  <article v-click="3"><strong>Delegar</strong><span>Responde tú a sus correos.</span></article>
+</section>
+
+<!--
+2 min · [click] Explorar: investigar, aprender, generar y cuestionar ideas. Mejor con información pública o inventada. Hay que comprobar las fuentes, porque la IA puede equivocarse.
+
+[click] Asistir: redactar, resumir o preparar un presupuesto. Una persona revisa y valida el resultado antes de usarlo.
+
+[click] Delegar: la IA actúa por nosotros con acceso al correo, a documentos o a sistemas. Pregunta a mano alzada: «¿Quién le dejaría responder?». Aquí los riesgos crecen: hacen falta permisos limitados, supervisión y, a veces, asesoramiento técnico y jurídico.
+
+Las demos de hoy son del primer nivel: explorar.
+
+Referencia · Decálogo de la AEPD sobre la delegación de tareas en asistentes: https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-un-decalogo-para-delegar-tareas-en-asistentes (pendiente de verificar)
+-->
+
+---
+title: ¿Qué os gustaría llevaros?
+---
+
+<section class="folio prompt">
+  <div>Antes de las demos</div>
+  <h1>Si hoy pudierais llevaros<br>una sola cosa que probar,<br>¿qué sería?</h1>
+  <i class="dado i-ph-dice-five" aria-hidden="true"></i>
+</section>
+
+<!--
+30 s · 🎲 MOMENTO DADO, rápido: una o dos respuestas. Apúntalas mentalmente y, si encaja, conecta alguna con las demos o con el cierre.
+
+Transición: «Vamos a probar tres cosas con un mismo caso».
+-->
+
+---
+title: El caso de las demos
+---
+
+<section class="folio prompt">
+  <div>Experimentemos juntos · Caso ficticio</div>
+  <h1>Una cooperativa quiere<br>vender cestas de verdura<br>directamente al consumidor.</h1>
+  <p>¿Por dónde empezamos?</p>
+</section>
+
+<!--
+30 s · ⚠️ PROVISIONAL. Caso, herramientas y orden pendientes de verificar.
+
+Es un caso inventado, pero es una pregunta de negocio realista: abrir un canal corto de venta. Vamos a hacer tres cosas: investigar, buscar zonas y explorar el territorio.
+-->
+
+---
+title: Demo 1 · Investigar con fuentes
+---
+
+<section class="folio demo">
+  <div>Demo 1 de 3 · 4 min</div>
+  <h1>Investigar con fuentes</h1>
+  <dl>
+    <dt>Pregunta</dt><dd>¿Qué ha funcionado en otros canales cortos de venta y qué preguntaría a un proveedor?</dd>
+    <dt>Herramienta</dt><dd>NotebookLM (Google) con documentos públicos</dd>
+    <dt>¿Lo puedes repetir?</dt><dd class="si">Sí, con una cuenta de Google y sin programar</dd>
+  </dl>
+</section>
+
+<!--
+4 min · ⚠️ PROVISIONAL. Pendiente: seleccionar los documentos públicos, preparar el cuaderno, comprobar los límites actuales y grabar una copia de seguridad en vídeo.
+
+Guion: enseña las fuentes cargadas, haz una pregunta, abre una cita y comprueba que dice lo que el resumen afirma. Busca una afirmación sin respaldo.
+
+Mensaje: la IA apoyada en fuentes ayuda a investigar, pero no garantiza conclusiones correctas. No subáis documentos internos o confidenciales.
+-->
+
+---
+title: Demo 2 · Preguntar a los datos de población
+---
+
+<section class="folio demo">
+  <div>Demo 2 de 3 · 3 min</div>
+  <h1>¿En qué zonas buscar clientes?</h1>
+  <dl>
+    <dt>Pregunta</dt><dd>Comparar hogares y población de varias zonas en lenguaje natural</dd>
+    <dt>Herramienta</dt><dd>Asistente de IA conectado a servicios de localización (MCP)</dd>
+    <dt>¿Lo puedes repetir?</dt><dd class="no">Demostración especializada: requiere una cuenta y configuración previa</dd>
+  </dl>
+</section>
+
+<!--
+3 min · ⚠️ PROVISIONAL. Pendiente: verificar qué datos demográficos hay para España, el acceso, el coste y la API key. Prepara una respuesta de referencia para validar el resultado.
+
+Mensaje: el lenguaje natural da acceso a información especializada. Los datos demográficos generan hipótesis, no demanda real.
+-->
+
+---
+title: Demo 3 · Conversar con un mapa
+---
+
+<section class="folio demo">
+  <div>Demo 3 de 3 · 3 min</div>
+  <h1>Conversar con un mapa</h1>
+  <dl>
+    <dt>Pregunta</dt><dd>¿Qué hay cerca? ¿Qué zonas cumplen varias condiciones?</dd>
+    <dt>Herramienta</dt><dd>Mapa web de Almería con capas públicas y un asistente</dd>
+    <dt>¿Lo puedes repetir?</dt><dd class="no">Inspiración: hacerlo en producción requiere profesionales</dd>
+  </dl>
+</section>
+
+<!--
+3 min · ⚠️ PROVISIONAL. Pendiente: elegir las capas, comprobar las capacidades del asistente (arcgis-assistant o Data Explorer), los permisos y si se puede compartir públicamente. Prepara capturas por si falla.
+
+Mensaje: la misma pregunta se puede responder con un SIG convencional. Comprueba siempre la respuesta con un método independiente.
+-->
+
+---
+title: Pilar 3 · Criterio
+---
+
+<section class="folio pilares activo-3">
+  <div>Pilar 3</div>
+  <ol>
+    <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
+    <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
+  </ol>
+</section>
+
+<!--
+5 s · Y ahora, lo que hace que todo esto funcione: el criterio.
+-->
+
+---
+title: ¿Qué os frena?
+---
+
+<section class="folio prompt">
+  <div>Pilar 3 · Criterio</div>
+  <h1>¿Qué es lo que más<br>os frena o inquieta<br>a la hora de usar IA?</h1>
+  <i class="dado i-ph-dice-five" aria-hidden="true"></i>
+</section>
+
+<!--
+1 min 30 s · 🎲 MOMENTO DADO. Recoge dos o tres respuestas. Respuestas probables: privacidad, no fiarse de lo que dice, no saber por dónde empezar, el coste o el miedo a equivocarse.
+
+Conecta cada respuesta con una de las cuatro precauciones de la siguiente diapositiva. Si alguien plantea algo que no tiene respuesta fácil, dilo y recógelo para el café.
+-->
+
+---
+title: Cuatro precauciones
+clicks: 4
+---
+
+<section class="folio formas precauciones">
+  <div>Pilar 3 · Criterio</div>
+  <h1>Experimentar con cabeza</h1>
+  <ul>
+    <li v-click="1"><i class="i-ph-lock-key" aria-hidden="true"></i>Privacidad<small>Nada de datos personales ni sensibles sin evaluar antes</small></li>
+    <li v-click="2"><i class="i-ph-shield-check" aria-hidden="true"></i>Permisos<small>Cuidado con dar acceso a correo o sistemas</small></li>
+    <li v-click="3"><i class="i-ph-check-circle" aria-hidden="true"></i>Verificación<small>Puede inventar o calcular mal</small></li>
+    <li v-click="4"><i class="i-ph-handshake" aria-hidden="true"></i>Profesionales<small>Un prototipo no está listo para producción</small></li>
+  </ul>
+</section>
+
+<!--
+2 min · No es una clase de derecho ni un mensaje de miedo.
+
+[click] RGPD y confidencialidad: antes de introducir datos de clientes, empleados o información comercial, evaluad al proveedor y sus condiciones. Un proveedor extranjero no es automáticamente ilegal.
+
+[click] Seguridad: cuanto más puede hacer un agente, más hay que limitar lo que puede tocar y más hay que supervisarlo.
+
+[click] Fiabilidad: comprobad las fuentes y los resultados con otro método.
+
+[click] Para lo que afecta a clientes, a la seguridad alimentaria o a decisiones agronómicas, contad con profesionales. Que podamos hacer algo nosotros mismos no significa que debamos hacerlo sin ayuda. Antes de invertir: problema claro, datos adecuados, prueba de bajo riesgo y medición frente a la alternativa de siempre.
+-->
+
+---
+title: Lo que nos llevamos
+clicks: 3
+---
+
+<section class="folio verbos llevamos">
+  <div>Resumen</div>
+  <h1>Lo que nos llevamos</h1>
+  <ul>
+    <li v-click="1">Empieza por tus datos.</li>
+    <li v-click="2">Mira también los que no son tuyos.</li>
+    <li v-click="3">Prueba poco, verifica mucho.</li>
+  </ul>
+</section>
+
+<!--
+1 min · Di lo que has dicho.
+
+[click] No hace falta empezar comprando IA. Identificad y ordenad lo que ya tenéis y aseguraos de que es bueno.
+
+[click] Hay muchos datos públicos aprovechables, y el «dónde» y el «cuándo» permiten combinarlos.
+
+[click] Experimentad con bajo riesgo, comprobad los resultados y medid el valor antes de automatizar nada crítico.
+-->
+
+---
+title: Vuelta al ruido
+---
+
+<section class="folio prompt criterio">
+  <div>Volviendo al principio</div>
+  <h1>Ninguna IA sustituye<br>a las personas<br>en las que confías.</h1>
+</section>
+
+<!--
+30 s · Cierra el círculo del inicio. Al principio hablamos de titulares que asustan o prometen demasiado. Formarse ayuda, pero lo que más ayuda es tener cerca a gente con criterio: alguien que sepa de agronomía, alguien que sepa de datos, alguien que sepa de derecho. Personas que se respetan profesionalmente y se dicen las cosas claras.
+
+Por eso me gustaría que hoy no fuera solo una charla.
+-->
+
+---
+title: Sigamos conversando
+---
+
+<section class="folio cover final">
+  <h1>¿Qué problema te gustaría resolver?</h1>
+  <p>Compartir conocimiento · Explorar ideas · Aprender juntos</p>
+  <footer>Raúl Jiménez Ortega <span>rauljimenez.info</span></footer>
+  <small>Poniente almeriense · Ortofoto PNOA © IGN</small>
+</section>
+
+<!--
+1 min 30 s · Me encantaría conocer mejor los retos y las experiencias del sector agroalimentario almeriense. Si tenéis una necesidad, una idea o simplemente curiosidad, tomemos un café. Me interesa especialmente juntar a gente del campo y de la tecnología para que se conozcan.
+
+Preguntas para llevarse: ¿qué información os gustaría tener y no tenéis? ¿Qué datos recogéis pero no aprovecháis? ¿Qué decisión os gustaría mejorar?
+
+QR: pendiente. Solo se añadirá cuando exista una página de recursos real en la web.
+
+Enlaza con la ponencia de George Mandalin si encaja: el turismo y el comercio también son territorio y datos.
+-->

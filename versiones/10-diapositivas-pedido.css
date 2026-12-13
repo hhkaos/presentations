@@ -1,0 +1,49 @@
+@import '@fontsource-variable/dm-sans';
+
+.folio, .atlas {
+  position:absolute; inset:0; overflow:hidden; background:white; color:#161617;
+  font:500 22px/1.3 -apple-system,BlinkMacSystemFont,'DM Sans Variable',sans-serif;
+  letter-spacing:-.03em;
+}
+.folio {padding:70px; display:flex; flex-direction:column; justify-content:center}
+.folio h1,.folio p {margin:0; color:inherit; line-height:1.04; letter-spacing:-.055em; font-weight:650}
+.folio h1 {font-size:67px}
+.folio > div {color:#64646a; margin-bottom:31px}
+.folio p {font-size:34px; line-height:1.18; letter-spacing:-.035em; font-weight:500; margin-top:39px; color:#0066c5}
+.cover {color:white; justify-content:flex-start; background:linear-gradient(180deg,#000 1%,#000e 25%,#0008 53%,transparent 84%),url('/poniente.jpg') center/cover}
+.cover h1 {font-size:76px}
+.cover footer {margin-top:32px}
+.cover span {margin-left:14px; color:#ddd; font-size:17px}
+.cover small {position:absolute; bottom:9px; right:12px; font-size:11px; background:#0009; padding:3px 7px; letter-spacing:0}
+.prompt {background:#080809;color:white}
+.prompt > div {color:#aaaab1}
+.prompt p {font-size:30px;color:#99ccff;max-width:780px}
+.folio .slidev-vclick-hidden {opacity:0}
+.folio p.follow {margin-top:12px}
+.journey ol {display:flex;list-style:none;padding:0;margin:62px 0 0;gap:0}
+.journey li {position:relative;flex:1;margin:0;padding:24px 0 0;border-top:2px solid #c8d6e8;font-size:30px;font-weight:650}
+.journey li::before {content:'';position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:#0066c5}
+.journey span {display:block;color:#0066c5;font-size:21px;font-weight:500;letter-spacing:-.02em}
+.slidev-layout .folio h1 + p {margin-top:30px;opacity:1}
+.slidev-layout .folio h1 + p.slidev-vclick-hidden {opacity:0}
+.folio.local h1,.clockline h1,.geo h1 {font-size:57px}
+.local article {display:grid;grid-template-columns:235px auto;align-items:baseline;border-top:1px solid #8885;padding-top:15px;margin-top:22px;font-size:28px}
+.local strong {color:#0066c5;font-weight:600}
+.local small {display:block;font-size:18px;color:#56565c;margin-top:5px;letter-spacing:-.02em}
+.prompt strong {color:#99ccff}
+.clockline ol {display:flex;justify-content:space-between;margin:52px 0 0;padding:0;list-style:none}
+.clockline li {font-size:66px;line-height:1;font-weight:600;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.clockline li:nth-child(2) {color:#0066c5}
+.clockline span {display:block;font-size:23px;margin-top:12px;letter-spacing:-.02em;font-weight:500}
+.clockline {justify-content:flex-start}
+.clockline p {position:absolute;bottom:65px;font-size:32px}
+.mapCaption {position:absolute;left:50%;transform:translateX(-50%);bottom:54px;padding:12px 20px;font:550 22px/1.3 'DM Sans Variable',sans-serif;letter-spacing:-.02em;white-space:nowrap;background:#101012ee;color:white;border-radius:12px;pointer-events:none}
+.geo {padding:35px 65px;justify-content:flex-start}
+.geo > div {margin-bottom:14px}
+.geo figure {display:flex;gap:32px;margin:26px 0 0}
+.geo figure div {width:238px;text-align:center}
+.geo i {display:block;width:238px;height:228px;background:url('/casos/invernaderos-2026.png') -667px -40px/1485px auto no-repeat;margin-bottom:8px}
+.geo figure div:nth-child(2) i {background-position:-914px -40px}
+.geo figure div:nth-child(3) i {background-position:-1162px -40px}
+.geo p {margin-top:20px;font-size:27px}
+.geo small {position:absolute;bottom:14px;font-size:13px;color:#626267;letter-spacing:0}
