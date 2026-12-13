@@ -62,54 +62,57 @@ Transición: «Todas son buenas razones. Yo añadiría una más, y os la enseño
 
 ---
 title: Mucho ruido
-clicks: 6
+clicks: 7
 ---
 
-<section class="folio ruido" :class="{sellado: $clicks >= 6}">
+<section class="folio ruido" :class="{sellado: $clicks >= 6, centro: $clicks >= 7}">
   <div>Lo que leemos sobre IA · Titulares reales</div>
-  <nav class="leyenda">
-    <span class="apo" :class="{on: $clicks >= 1}">Apocalipsis</span>
-    <span class="emp" :class="{on: $clicks >= 2}">Trabajo: ¿paro o paraíso?</span>
-    <span class="agr" :class="{on: $clicks >= 3}">Campo: adáptate o quédate atrás</span>
-    <span class="rie" :class="{on: $clicks >= 4}">Multas y fugas de datos</span>
+  <p v-click="5" class="pregunta">¿Cuál es grano y cuál es paja?</p>
+  <nav class="espectro">
+    <span class="c1" :class="{on: $clicks >= 1}">Pánico</span>
+    <span class="c2" :class="{on: $clicks >= 2}">Miedo</span>
+    <span class="c0"></span>
+    <span class="c3" :class="{on: $clicks >= 3}">Presión</span>
+    <span class="c4" :class="{on: $clicks >= 4}">Euforia</span>
+    <i class="barra"></i>
   </nav>
   <ul>
-    <li v-click="1" class="apo" data-sello="Opinión">El «padrino» de la IA deja Google y avisa de los peligros de esta tecnología<small>Público · 2 may 2023</small></li>
-    <li v-click="1" class="apo" data-sello="Opinión con cifra">«Están jugando con nuestras vidas»: un investigador de Anthropic cree que hay un 10% de posibilidades de que la IA acabe con la humanidad<small>Xataka · 10 sep 2026</small></li>
-    <li v-click="2" class="emp" data-sello="Extrapolación">La Inteligencia Artificial destruirá uno de cada cuatro empleos actuales en España<small>Vozpópuli · 6 abr 2023</small></li>
-    <li v-click="2" class="emp" data-sello="Predicción">Adiós definitivo al trabajo: Elon Musk vaticina que la IA eliminará la obligación del empleo en apenas 20 años<small>Vandal · El Español · 1 dic 2025</small></li>
-    <li v-click="3" class="agr" data-sello="Declaración oficial">Óscar López: «Más de la mitad de la industria agroalimentaria española aplica la IA para optimizar sus cosechas»<small>La Moncloa, nota de prensa · 1 jul 2026</small></li>
-    <li v-click="3" class="agr" data-sello="Hecho" data-tipo="hecho">Swanlaab, Axon y el CDTI invierten 2,5 millones en Grodi para robotizar los invernaderos<small>El Español · Invertia · 25 feb 2026</small></li>
-    <li v-click="4" class="rie" data-sello="Hecho" data-tipo="hecho">Samsung prohíbe uso de IA a personal tras subida de código clave a ChatGPT<small>Bloomberg Línea · 2 may 2023</small></li>
-    <li v-click="4" class="rie" data-sello="Máximo legal">Multas de hasta 35 millones por incumplir la Ley de IA: lo que deben revisar ya las pymes españolas<small>WWWhat's New · 9 feb 2026</small></li>
+    <li v-click="1" class="c1" data-sello="Opinión de experto">El «padrino» de la IA deja Google y avisa de los peligros de esta tecnología<em>Geoffrey Hinton, pionero de la IA · Nobel de Física en 2024</em><small>Público · 2 may 2023</small></li>
+    <li v-click="1" class="c1" data-sello="Estimación discutida">La inteligencia artificial consume mucha agua: sólo diez consultas a ChatGPT pueden bastar para gastar hasta un litro<small>Genbeta · 11 sep 2023</small></li>
+    <li v-click="2" class="c2" data-sello="Extrapolación">La Inteligencia Artificial destruirá uno de cada cuatro empleos actuales en España<small>Vozpópuli · 6 abr 2023</small></li>
+    <li v-click="2" class="c2" data-sello="Estudio de parte">Ocho de cada diez empleados comparten secretos de sus empresas en promps de ChatGPT<small>Escudo Digital · 12 oct 2025</small></li>
+    <li v-click="3" class="c3" data-sello="Declaración oficial">Óscar López: «Más de la mitad de la industria agroalimentaria española aplica la IA para optimizar sus cosechas»<small>La Moncloa, nota de prensa · 1 jul 2026</small></li>
+    <li v-click="3" class="c3" data-sello="Máximo legal">Multas de hasta 35 millones por incumplir la Ley de IA: lo que deben revisar ya las pymes españolas<small>WWWhat's New · 9 feb 2026</small></li>
+    <li v-click="4" class="c4" data-sello="Predicción">Adiós definitivo al trabajo: Elon Musk vaticina que la IA eliminará la obligación del empleo en apenas 20 años<small>Vandal · El Español · 1 dic 2025</small></li>
+    <li v-click="4" class="c4" data-sello="Hecho" data-tipo="hecho">Swanlaab, Axon y el CDTI invierten 2,5 millones en Grodi para robotizar los invernaderos<small>El Español · Invertia · 25 feb 2026</small></li>
+    <div class="banda" v-click="7"><strong>Criterio</strong><span>Curiosidad informada</span></div>
   </ul>
-  <p v-click="5" class="pregunta">¿Cuál es grano y cuál es paja?</p>
 </section>
 
 <!--
-2 min 30 s · Titulares reales, literales y fechados. Fuentes en fuentes-cadena.md. Van de lo apocalíptico a lo cotidiano. Lee solo el grupo, no cada titular.
+2 min 30 s · Titulares reales, literales y fechados. Fuentes en fuentes-cadena.md. Recorremos las emociones de izquierda a derecha, del pánico a la euforia. Lee solo la emoción de cada columna, no cada titular.
 
-[click] Apocalipsis. Un premio Nobel que deja Google para avisar de los riesgos y un investigador de una empresa de IA que da un 10 % de probabilidades al fin de la humanidad.
+[click] Pánico. Geoffrey Hinton es uno de los pioneros de las redes neuronales y en 2024 recibió el Nobel de Física. En 2023 dejó Google para poder hablar de los riesgos. Al lado, la IA se bebe nuestra agua. En Almería esa palabra pesa.
 
-[click] Trabajo. Uno dice que te vas al paro y otro que no tendrás que volver a trabajar. Las dos cosas a la vez.
+[click] Miedo. Uno de cada cuatro empleos en España, y ocho de cada diez empleados que pasan secretos de su empresa a ChatGPT. ¿Cuántos de vosotros habéis pegado alguna vez un correo de un cliente en un chat?
 
-[click] Nuestro sector. Más de la mitad de la industria ya usa IA y llega dinero para robotizar invernaderos aquí al lado. Si no te subes, te quedas fuera… o eso parece.
+[click] Presión. Más de la mitad de la industria agroalimentaria ya usa IA y llegan multas de hasta 35 millones «que deben revisar ya las pymes». Adáptate o quédate atrás.
 
-[click] Riesgos. Una gran empresa prohíbe ChatGPT después de que se filtrara código y multas de hasta 35 millones.
+[click] Euforia. No tendremos que trabajar y llega dinero para robotizar invernaderos aquí al lado.
 
-[click] 🎲 «¿Cuál os creéis? ¿Cuál es grano y cuál es paja?». Mano alzada rápida con dos titulares, por ejemplo el de Samsung y el de Vozpópuli. Si sobra tiempo, lanza el dado: «¿Cuál te ha preocupado más?».
+[click] 🎲 «¿Cuál os creéis? ¿Cuál es grano y cuál es paja?». Mano alzada con dos titulares, por ejemplo el del agua y el de Grodi.
 
-[click] Aparecen los sellos. Todos son titulares reales. Lo que cambia es qué hay detrás:
-· Hecho: ocurrió y se puede comprobar (Grodi, Samsung).
-· Opinión: alguien con prestigio, pero opinando (Hinton). Lo del investigador es una estimación personal, y el titular redondea «más del 10 %» a «un 10 %».
-· Extrapolación: el informe de Goldman Sachs hablaba de empleos «expuestos» y no daba el dato de España. Lo calculó el periódico.
+[click] Aparecen los sellos. Todos son titulares reales; lo que cambia es qué hay detrás:
+· Hecho: Grodi. Es el único hecho puro del muro.
+· Opinión de experto: Hinton. Merece escucharse, pero es una opinión.
+· Estimación discutida: el dato del agua sale de un estudio de 2023 sobre GPT-3. Otras estimaciones dan cifras muy distintas según el centro de datos y el método.
+· Extrapolación: el informe de Goldman Sachs no daba el dato de España. Lo calculó el periódico.
+· Estudio de parte: lo firma una empresa que vende seguridad. Además, el estudio dice 77 % y el titular, «ocho de cada diez».
+· Declaración oficial: ¿cómo se ha medido?
+· Máximo legal: es el tope para las infracciones más graves, no lo que le pasa a una pyme.
 · Predicción: nadie sabe qué pasará dentro de 20 años.
-· Declaración oficial: ¿cómo se ha medido? El mismo Gobierno dijo en 2025 que solo el 11,3 % de las empresas españolas usa IA (pendiente de verificar en la nota de Planas).
-· Máximo legal: es el tope para las infracciones más graves, no lo que le pasa a una pyme por usar ChatGPT.
 
-Remate: el grano y la paja no se distinguen por verdadero o falso, sino por saber qué tipo de afirmación es. ¿Quién lo dice? ¿En qué se basa? ¿Qué gana? El resultado del ruido es miedo a quedarse fuera, incertidumbre y cansancio.
-
-Aviso: el ponente trabaja con herramientas de varias empresas. El titular de Anthropic se elige por su eco mediático, no para señalar a ninguna empresa.
+[click] ¿Dónde queremos estar? En medio, pero no por tibieza: con curiosidad informada. Ni pánico ni euforia: criterio. El grano y la paja no se distinguen por verdadero o falso, sino por saber qué tipo de afirmación tienes delante. ¿Quién lo dice? ¿En qué se basa? ¿Qué gana?
 -->
 
 ---

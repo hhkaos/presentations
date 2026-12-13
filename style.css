@@ -51,26 +51,27 @@
 /* Dado: marca de pregunta abierta */
 .folio .dado {position:absolute;right:62px;bottom:52px;width:64px;height:64px;color:#99ccff;opacity:.85}
 
-/* Muro de titulares */
-.ruido {justify-content:flex-start;padding:30px 60px;background:#f3f3f1}
-.ruido > div {margin-bottom:10px}
-.ruido .leyenda {display:flex;gap:20px;margin-bottom:14px;font-size:16px;font-weight:600;letter-spacing:-.01em}
-.ruido .leyenda span {display:flex;align-items:center;gap:7px;opacity:.25;transition:opacity .4s}
-.ruido .leyenda span.on {opacity:1}
-.ruido .leyenda span::before {content:'';width:13px;height:13px;border-radius:3px;background:var(--c)}
-.ruido ul {list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}
-.ruido li {position:relative;margin:0;padding:9px 14px;background:white;border-left:6px solid var(--c);font:600 15.5px/1.22 Georgia,'Times New Roman',serif;letter-spacing:-.01em;box-shadow:0 2px 10px #0001}
-.ruido li small {display:block;margin-top:4px;font:500 12px/1.2 'DM Sans Variable',sans-serif;color:#707076;letter-spacing:0}
-.ruido .apo {--c:#c62828}
-.ruido .emp {--c:#ef6c00}
-.ruido .agr {--c:#2e7d32}
-.ruido .rie {--c:#1565c0}
-.ruido li:nth-child(odd) {transform:rotate(-.4deg)}
-.ruido li:nth-child(even) {transform:rotate(.3deg)}
-.ruido p.pregunta {position:absolute;right:60px;top:26px;margin:0;font-size:26px;color:#0066c5}
-.ruido li::after {content:attr(data-sello);position:absolute;right:10px;bottom:-9px;padding:3px 9px;border:2px solid #b26a00;border-radius:4px;background:#fff8e8;color:#b26a00;font:700 12px/1 'DM Sans Variable',sans-serif;letter-spacing:.06em;text-transform:uppercase;transform:rotate(-3deg) scale(.6);opacity:0;transition:all .35s}
+/* Muro de titulares: espectro de emociones */
+.ruido {justify-content:flex-start;padding:26px 46px;background:#f3f3f1;--cols:1fr 1fr 92px 1fr 1fr}
+.ruido > div {margin-bottom:6px}
+.ruido .c1 {--c:#c62828} .ruido .c2 {--c:#ef6c00} .ruido .c3 {--c:#c9a400} .ruido .c4 {--c:#2e7d32}
+.ruido p.pregunta {position:absolute;right:46px;top:18px;margin:0;font-size:26px;color:#0066c5}
+.ruido .espectro {position:relative;display:grid;grid-template-columns:var(--cols);column-gap:12px;margin-bottom:12px;padding-bottom:10px;font-size:17px;font-weight:650;letter-spacing:-.01em}
+.ruido .espectro span {text-align:center;color:var(--c);opacity:.2;transition:opacity .4s}
+.ruido .espectro span.on {opacity:1}
+.ruido .espectro .barra {position:absolute;left:0;right:0;bottom:0;height:6px;border-radius:3px;background:linear-gradient(90deg,#c62828,#ef6c00 30%,#bbb 47%,#bbb 53%,#c9a400 70%,#2e7d32)}
+.ruido ul {position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:var(--cols);grid-auto-flow:column;grid-template-rows:1fr 1fr;gap:12px;flex:1}
+.ruido li {position:relative;margin:0;padding:9px 11px 14px;background:white;border-top:6px solid var(--c);font:600 14.5px/1.22 Georgia,'Times New Roman',serif;letter-spacing:-.01em;box-shadow:0 2px 10px #0001;transition:opacity .4s}
+.ruido li.c1 {grid-column:1} .ruido li.c2 {grid-column:2} .ruido li.c3 {grid-column:4} .ruido li.c4 {grid-column:5}
+.ruido li em {display:block;margin-top:6px;font:italic 600 12px/1.25 'DM Sans Variable',sans-serif;color:#0066c5;letter-spacing:0}
+.ruido li small {display:block;margin-top:5px;font:500 11.5px/1.2 'DM Sans Variable',sans-serif;color:#707076;letter-spacing:0}
+.ruido li::after {content:attr(data-sello);position:absolute;right:8px;bottom:-10px;padding:3px 7px;border:2px solid #b26a00;border-radius:4px;background:#fff8e8;color:#b26a00;font:700 11px/1 'DM Sans Variable',sans-serif;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;transform:rotate(-3deg) scale(.6);opacity:0;transition:all .35s}
 .ruido li[data-tipo=hecho]::after {border-color:#1f8a4c;background:#eaf7ef;color:#1f8a4c}
 .ruido.sellado li::after {opacity:1;transform:rotate(-3deg) scale(1)}
+.ruido .banda {grid-column:3;grid-row:1 / span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border-radius:10px;background:#0066c5;color:white;text-align:center}
+.ruido .banda strong {writing-mode:vertical-rl;transform:rotate(180deg);font-size:30px;letter-spacing:-.02em}
+.ruido .banda span {writing-mode:vertical-rl;transform:rotate(180deg);font-size:14px;opacity:.85}
+.ruido.centro li {opacity:.45}
 
 /* Criterio */
 .criterio article {display:grid;grid-template-columns:48px 330px auto;align-items:center;border-top:1px solid #fff3;padding-top:16px;margin-top:24px;font-size:26px}
