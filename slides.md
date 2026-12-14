@@ -245,12 +245,12 @@ clicks: 3
 
 <section class="folio prompt">
   <div>Bloque 1 · Capacidades</div>
-  <h1 style="font-size:3.2rem">No os traigo un catálogo de casos.<br><span v-click="1">Os traigo un mapa</span> <span v-click="2">(mental)</span></h1>
+  <h1 style="font-size:3.2rem">Esto no es un catálogo exhaustivo.<br><span v-click="1">Os traigo un mapa</span> <span v-click="2">(mental)</span></h1>
   <p v-click="3">Para ordenar capacidades y aplicaciones.<br>Y saber por dónde tirar cuando queráis profundizar.</p>
 </section>
 
 <!--
-30 s · Casos de uso hay cientos, están grabados en vídeo y caducan cada pocos meses. No tiene sentido repetirlos.
+30 s · Casos de uso hay cientos, están grabados en vídeo y caducan cada pocos meses. Veréis ejemplos, pero son eso: ejemplos, elegidos para que se entienda cada capacidad en distintas partes de la cadena.
 
 [click] Lo que os quiero dar es una forma de ordenarlos.
 
@@ -299,7 +299,7 @@ Hay más (emociones, por ejemplo el análisis de sentimiento en reseñas), pero 
 
 ---
 title: Percibir
-clicks: 5
+clicks: 4
 ---
 
 <section class="folio cap-medio">
@@ -309,14 +309,13 @@ clicks: 5
     <figure><Cuerpo on="percibir" /></figure>
   </aside>
   <div class="escenario">
-    <div :class="{on: $clicks===0}"><video src="/capturas/grodi-robot.mp4" poster="/capturas/grodi-robot.jpg" autoplay loop muted playsinline></video><p><strong>Contar y clasificar frutos</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
-    <div :class="{on: $clicks===1}"><video src="/capturas/ar-gafas.mp4" poster="/capturas/ar-gafas.jpg" autoplay loop muted playsinline></video><p><strong>Reconocer insectos en la hoja</strong><span>AR-Entomozoom · Hispatec y Tecnova · <a href="https://ar-entomozoom.com" target="_blank">ar-entomozoom.com</a></span></p></div>
-    <div :class="{on: $clicks===2}" class="contener marca" style="background:#2f5d3a"><img src="/capturas/agualytics.jpg" alt="Imagen de marca de Agualytics" /><p><strong>Identificar plagas y malas hierbas en fotos de campo</strong><span>Agualytics · Seleccionado por Cajamar Innova 2026 · <a href="https://www.plataformatierra.es/actualidad/tres-proyectos-resolver-retos-tecnologicos-plagas-cosecha-agua" target="_blank">plataformatierra.es</a></span></p></div>
-    <div :class="{on: $clicks===3}"><img src="/capturas/agrisens-trampa.jpg" alt="Trampa digital de AgriSens colgada entre tomateras" /><p><strong>Contar insectos en trampas</strong><span>AgriSens · <a href="https://agrisens.es" target="_blank">agrisens.es</a></span></p></div>
-    <div :class="{on: $clicks===4}"><img src="/capturas/icoel-linea.jpg" alt="Línea de calibrado y clasificación de Icoel" /><p><strong>Clasificar tomates por calidad en la central</strong><span>CASI · Línea de Icoel y Tomra · <a href="https://www.freshplaza.com/europe/article/9879984/icoel-and-tomra-partner-for-a-new-line-in-almeria/" target="_blank">freshplaza.com</a></span></p></div>
-    <div :class="{on: $clicks===5}"><img src="/casos/poniente-cultivos.jpg" alt="Invernaderos del Poniente coloreados según el cultivo detectado" /><ul class="leyenda"><li style="--c:#8a2be2">Berenjena</li><li style="--c:#f2e600">Pepino</li><li style="--c:#3ddc1f">Pimiento</li><li style="--c:#ff1a1a">Tomate</li></ul><p><strong>Detectar invernaderos y clasificar el cultivo desde el satélite</strong><span>Imágenes multiespectrales · Aguilar et al. 2015, con la UAL · <a href="https://doi.org/10.3390/rs70607378" target="_blank">doi.org/10.3390/rs70607378</a></span></p></div>
+    <div :class="{on: $clicks===0}"><video src="/capturas/grodi-robot.mp4" poster="/capturas/grodi-robot.jpg" autoplay loop muted playsinline></video><span class="eslabon">Producción</span><p><strong>Contar y clasificar frutos</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
+    <div :class="{on: $clicks===1}"><video src="/capturas/ar-gafas.mp4" poster="/capturas/ar-gafas.jpg" autoplay loop muted playsinline></video><span class="eslabon">Producción</span><p><strong>Reconocer insectos en la hoja</strong><span>AR-Entomozoom · Hispatec y Tecnova · <a href="https://ar-entomozoom.com" target="_blank">ar-entomozoom.com</a></span></p></div>
+    <div :class="{on: $clicks===2}"><img src="/capturas/agrisens-trampa.jpg" alt="Trampa digital de AgriSens colgada entre tomateras" /><span class="eslabon">Producción</span><p><strong>Contar insectos en trampas</strong><span>AgriSens · <a href="https://agrisens.es" target="_blank">agrisens.es</a></span></p></div>
+    <div :class="{on: $clicks===3}"><img src="/capturas/icoel-linea.jpg" alt="Línea de calibrado y clasificación de Icoel" /><span class="eslabon">Central</span><p><strong>Clasificar tomates por calidad en la central</strong><span>CASI · Línea de Icoel y Tomra · <a href="https://www.freshplaza.com/europe/article/9879984/icoel-and-tomra-partner-for-a-new-line-in-almeria/" target="_blank">freshplaza.com</a></span></p></div>
+    <div :class="{on: $clicks===4}"><img src="/casos/poniente-cultivos.jpg" alt="Invernaderos del Poniente coloreados según el cultivo detectado" /><ul class="leyenda"><li style="--c:#8a2be2">Berenjena</li><li style="--c:#f2e600">Pepino</li><li style="--c:#3ddc1f">Pimiento</li><li style="--c:#ff1a1a">Tomate</li></ul><span class="eslabon">Producción</span><p><strong>Detectar invernaderos y clasificar el cultivo desde el satélite</strong><span>Imágenes multiespectrales · Aguilar et al. 2015, con la UAL · <a href="https://doi.org/10.3390/rs70607378" target="_blank">doi.org/10.3390/rs70607378</a></span></p></div>
   </div>
-  <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur · Plataforma Tierra (CC BY 4.0) · Agualytics · Icoel · Aguilar et al. 2015 (CC BY 4.0)</footer>
+  <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur · Plataforma Tierra (CC BY 4.0) · Icoel · Aguilar et al. 2015 (CC BY 4.0)</footer>
 </section>
 
 <!--
@@ -325,8 +324,6 @@ clicks: 5
 Grodi, de aquí: el robot Vega 11 va colgado de un raíl por el invernadero, fotografía cada planta y cuenta los frutos. En el piloto de Cajamar en Las Palmerillas: 94 % de acierto contando tomates y 86 % en pimiento, porque las hojas tapan y la forma es irregular. ¿Qué pasa si una hoja tapa un tomate? Por eso se contrasta con un recuento manual.
 
 [click] AR-Entomozoom, de Hispatec y Tecnova. Ojo, aquí hay dos tecnologías distintas. La IA es la que reconoce el insecto en la imagen: para eso la entrenaron con más de 10.000 fotos de cada insecto. Las gafas de realidad aumentada son solo la pantalla: muestran el resultado encima de la planta. Lo mismo se podría ver en el móvil. Que vayan juntas no significa que sean lo mismo. Demostración en campo en 2024.
-
-[click] Agualytics: un asistente con visión artificial que identifica en tiempo real plagas y malas hierbas a partir de fotos tomadas en el campo, para que el técnico o el agricultor decidan allí mismo. Es uno de los tres proyectos seleccionados por Cajamar Innova en 2026 para trabajar con ellos: todavía no hay resultados.
 
 [click] AgriSens: una trampa con cámara que fotografía la placa adhesiva, cuenta las capturas de Tuta absoluta y avisa según la intensidad de la plaga. Probada en Las Palmerillas; en la encuesta de la jornada fue de las tecnologías con más intención de adopción.
 
@@ -342,7 +339,6 @@ Vídeo AR-Entomozoom · https://www.youtube.com/watch?v=4O5E20-eN_U
 Icoel y Tomra para CASI (FreshPlaza, 5/10/2026) · https://www.freshplaza.com/europe/article/9879984/icoel-and-tomra-partner-for-a-new-line-in-almeria/
 Tomra LUCAi · https://www.tomra.com/food/tomra-food-technology/lucai
 Aguilar et al. 2015 · https://doi.org/10.3390/rs70607378
-Agualytics (Plataforma Tierra, 22/04/2026) · https://www.plataformatierra.es/actualidad/tres-proyectos-resolver-retos-tecnologicos-plagas-cosecha-agua
 -->
 
 ---
@@ -358,12 +354,12 @@ clicks: 6
   </aside>
   <div class="escenario">
     <div :class="{on: $clicks===0}" class="mensaje"><p><strong>El sensor no es IA.</strong><span>La IA está en interpretar lo que mide.</span></p></div>
-    <div :class="{on: $clicks===1}"><img src="/capturas/ikos-sensores.jpg" alt="Sensores de Ikos clavados junto a plantas de pimiento" /><p><strong>Decidir cuándo y cuánto regar según los sensores</strong><span>Ikos · Adra · <a href="https://ikosadvanced.com" target="_blank">ikosadvanced.com</a></span></p></div>
-    <div :class="{on: $clicks===2}"><img src="/capturas/fertirriego-visita.jpg" alt="Visita a un invernadero de la estación experimental Las Palmerillas" /><span class="etiqueta">Sin IA (por ahora)</span><p><strong>Ajustar riego y abono a lo que pide el cultivo</strong><span>Plataforma Tierra y UAL · Misma cosecha, −22 % de agua y −33 % de nitrógeno · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
-    <div :class="{on: $clicks===3}"><img src="/capturas/pomix-oidio.jpg" alt="Hoja de calabacín con oídio" /><p><strong>Avisar del riesgo de oídio</strong><span>POMIX · Ikos · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
-    <div :class="{on: $clicks===4}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><p><strong>Anticipar plagas con datos de sensores de humedad, temperatura, luz y CO₂</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
-    <div :class="{on: $clicks===5}"><img src="/capturas/grodi-tablet.jpg" alt="Tablet con datos de calibre y producción por planta" /><p><strong>Estimar la producción de cada planta</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
-    <div :class="{on: $clicks===6}" class="contener"><img src="/capturas/casi-proyecto.jpg" alt="Infografía del proyecto de I+D de CASI para planificar la central con IA" /><p><strong>Planificar el trabajo en la central</strong><span>CASI y CIT COEXPHAL · Proyecto anunciado · <a href="https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/" target="_blank">casi.es</a></span></p></div>
+    <div :class="{on: $clicks===1}"><img src="/capturas/ikos-sensores.jpg" alt="Sensores de Ikos clavados junto a plantas de pimiento" /><span class="eslabon">Producción</span><p><strong>Decidir cuándo y cuánto regar según los sensores</strong><span>Ikos · Adra · <a href="https://ikosadvanced.com" target="_blank">ikosadvanced.com</a></span></p></div>
+    <div :class="{on: $clicks===2}"><img src="/capturas/fertirriego-visita.jpg" alt="Visita a un invernadero de la estación experimental Las Palmerillas" /><span class="etiqueta">Sin IA (por ahora)</span><span class="eslabon">Producción</span><p><strong>Ajustar riego y abono a lo que pide el cultivo</strong><span>Plataforma Tierra y UAL · Misma cosecha, −22 % de agua y −33 % de nitrógeno · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
+    <div :class="{on: $clicks===3}"><img src="/capturas/pomix-oidio.jpg" alt="Hoja de calabacín con oídio" /><span class="eslabon">Producción</span><p><strong>Avisar del riesgo de oídio</strong><span>POMIX · Ikos · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
+    <div :class="{on: $clicks===4}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><span class="eslabon">Producción</span><p><strong>Anticipar plagas con datos de sensores de humedad, temperatura, luz y CO₂</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
+    <div :class="{on: $clicks===5}"><img src="/capturas/grodi-tablet.jpg" alt="Tablet con datos de calibre y producción por planta" /><span class="eslabon">Producción</span><p><strong>Estimar la producción de cada planta</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
+    <div :class="{on: $clicks===6}" class="contener"><img src="/capturas/casi-proyecto.jpg" alt="Infografía del proyecto de I+D de CASI para planificar la central con IA" /><span class="eslabon">Central</span><p><strong>Planificar el trabajo en la central</strong><span>CASI y CIT COEXPHAL · Proyecto anunciado · <a href="https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/" target="_blank">casi.es</a></span></p></div>
   </div>
   <footer>Imágenes: Portalfruticola · Plataforma Tierra (CC BY 4.0) · FHAlmería · Cámaras Andalucía · CASI</footer>
 </section>
@@ -414,9 +410,9 @@ clicks: 2
         <div class="ia">Apuntado en el cuaderno de campo. ¿Te paso el plan de riego de mañana?</div>
       </div>
       <span class="etiqueta">Ilustración</span>
-      <p><strong>Rellenar el cuaderno de campo con notas de voz por WhatsApp</strong><span>Hispatec · Margaret · <a href="https://www.hispatec.com" target="_blank">hispatec.com</a></span></p>
+      <span class="eslabon">Producción</span><p><strong>Rellenar el cuaderno de campo con notas de voz por WhatsApp</strong><span>Hispatec · Margaret · <a href="https://www.hispatec.com" target="_blank">hispatec.com</a></span></p>
     </div>
-    <div :class="{on: $clicks===2}" class="contener marca" style="background:#2148e8"><img src="/capturas/manycontacts.jpg" alt="Logotipo de ManyContacts" /><p><strong>Atender a clientes por WhatsApp con IA</strong><span>ManyContacts · David Lorenzo · <a href="https://www.manycontacts.com" target="_blank">manycontacts.com</a></span></p></div>
+    <div :class="{on: $clicks===2}" class="contener marca" style="background:#2148e8"><img src="/capturas/manycontacts.jpg" alt="Logotipo de ManyContacts" /><span class="eslabon">Comercialización</span><p><strong>Atender a clientes por WhatsApp con IA</strong><span>ManyContacts · David Lorenzo · <a href="https://www.manycontacts.com" target="_blank">manycontacts.com</a></span></p></div>
   </div>
   <footer>Imagen: ManyContacts</footer>
 </section>
@@ -449,10 +445,10 @@ clicks: 4
   </aside>
   <div class="escenario">
     <div :class="{on: $clicks===0}" class="mensaje"><p><strong>Lo más difícil.</strong><span>En el mundo físico, un error se paga.</span></p></div>
-    <div :class="{on: $clicks===1}" class="ilustracion"><i class="grande i-ph-spray-bottle" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><p><strong>Pulverizar la dosis justa según la planta</strong><span>UAL · Sensor LiDAR · Finca UAL-Anecoop</span></p></div>
-    <div :class="{on: $clicks===2}"><img src="/capturas/ual-robot-invernadero.jpg" alt="Robot de la Universidad de Almería entre filas de tomate en un invernadero" /><p><strong>Recolectar tomates con visión y un brazo robótico</strong><span>UAL · Investigación · <a href="https://www.cde.ual.es/wp-content/uploads/2017/05/Presentación-Robótica-agrícola-F-Rodríguez-2017.pdf" target="_blank">ual.es</a></span></p></div>
-    <div :class="{on: $clicks===3}" class="ilustracion"><i class="grande i-ph-package" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><p><strong>Mover cajas y paletizar en la central</strong><span>Vicasol · Vehículos sin conductor · <a href="https://www.aenverde.es/un-vistazo-a-la-transformacion-digital-del-campo-almeriense" target="_blank">aenverde.es</a></span></p></div>
-    <div :class="{on: $clicks===4}" class="ilustracion"><i class="grande i-ph-robot" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><p><strong>Despaletizar cajas de 17 kg con un robot humanoide</strong><span>La Palma · Carchuna (Granada) · <a href="https://www.hortidaily.es/article/9902119/la-falta-de-mano-de-obra-acelera-la-robotizacion-del-invernadero-mediterraneo/" target="_blank">hortidaily.es</a></span></p></div>
+    <div :class="{on: $clicks===1}" class="ilustracion"><i class="grande i-ph-spray-bottle" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><span class="eslabon">Producción</span><p><strong>Pulverizar la dosis justa según la planta</strong><span>UAL · Sensor LiDAR · Finca UAL-Anecoop</span></p></div>
+    <div :class="{on: $clicks===2}"><img src="/capturas/ual-robot-invernadero.jpg" alt="Robot de la Universidad de Almería entre filas de tomate en un invernadero" /><span class="eslabon">Producción</span><p><strong>Recolectar tomates con visión y un brazo robótico</strong><span>UAL · Investigación · <a href="https://www.cde.ual.es/wp-content/uploads/2017/05/Presentación-Robótica-agrícola-F-Rodríguez-2017.pdf" target="_blank">ual.es</a></span></p></div>
+    <div :class="{on: $clicks===3}" class="ilustracion"><i class="grande i-ph-package" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><span class="eslabon">Central</span><p><strong>Mover cajas y paletizar en la central</strong><span>Vicasol · Vehículos sin conductor · <a href="https://www.aenverde.es/un-vistazo-a-la-transformacion-digital-del-campo-almeriense" target="_blank">aenverde.es</a></span></p></div>
+    <div :class="{on: $clicks===4}" class="ilustracion"><i class="grande i-ph-robot" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><span class="eslabon">Central</span><p><strong>Despaletizar cajas de 17 kg con un robot humanoide</strong><span>La Palma · Carchuna (Granada) · <a href="https://www.hortidaily.es/article/9902119/la-falta-de-mano-de-obra-acelera-la-robotizacion-del-invernadero-mediterraneo/" target="_blank">hortidaily.es</a></span></p></div>
   </div>
   <footer>Imagen: Universidad de Almería (presentación de robótica agrícola, 2017)</footer>
 </section>
@@ -486,7 +482,7 @@ clicks: 3
   <h1>El mapa completo.</h1>
   <div class="rejilla">
     <b></b><b>Producción</b><b v-click="1">Central y transformación</b><b v-click="2">Logística</b><b v-click="3">Comercialización</b>
-    <strong><i class="i-ph-eye" aria-hidden="true"></i>Percibir</strong><p><span>Contar y clasificar frutos<small>Grodi</small></span><span>Identificar plagas en fotos<small>Agualytics</small></span><span>Contar insectos en trampas<small>AgriSens</small></span></p><p v-click="1"><span>Clasificar por color, tamaño y calidad<small>Vicasol</small></span><span>Evaluar la aceituna al llegar a la almazara<small>Va_Olives · Jaén</small></span></p><p v-click="2"><span class="idea">Vigilar carga y frío con cámaras y sensores<small>Idea</small></span></p><p v-click="3"><span>Leer albaranes y pedidos en papel o PDF<small>Hispatec · Anunciado</small></span></p>
+    <strong><i class="i-ph-eye" aria-hidden="true"></i>Percibir</strong><p><span>Contar y clasificar frutos<small>Grodi</small></span><span>Contar insectos en trampas<small>AgriSens</small></span></p><p v-click="1"><span>Clasificar por color, tamaño y calidad<small>Vicasol</small></span><span>Evaluar la aceituna al llegar a la almazara<small>Va_Olives · Jaén</small></span></p><p v-click="2"><span class="idea">Vigilar carga y frío con cámaras y sensores<small>Idea</small></span></p><p v-click="3"><span>Leer albaranes y pedidos en papel o PDF<small>Hispatec · Anunciado</small></span></p>
     <strong><i class="i-ph-brain" aria-hidden="true"></i>Pensar</strong><p><span>Ajustar riego y abono<small>Plataforma Tierra y UAL</small></span><span>Avisar del oídio<small>POMIX · Ikos</small></span></p><p v-click="1"><span>Ordenar la fabricación de pedidos<small>Hispatec · Anunciado</small></span><span>Planificar la central<small>CASI · Proyecto</small></span></p><p v-click="2"><span class="idea">Rutas de reparto<small>Idea</small></span><span class="idea">Dónde abrir un almacén<small>Idea</small></span></p><p v-click="3"><span>Ajustar el pedido de fresco a la venta<small>Plusfresc · 12.000 kg salvados</small></span></p>
     <strong><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Comunicar</strong><p><span>Cuaderno de campo por WhatsApp<small>Hispatec</small></span></p><p v-click="1"><span class="idea">Resumir normas y fichas técnicas<small>Idea</small></span></p><p v-click="2"><span class="idea">Avisar al cliente de una incidencia<small>Idea</small></span></p><p v-click="3"><span>Atender clientes por WhatsApp<small>ManyContacts</small></span><span class="idea">Traducir fichas para exportar<small>Idea</small></span></p>
     <strong><i class="i-ph-hand-grabbing" aria-hidden="true"></i>Actuar</strong><p><span>Pulverizar la dosis justa<small>UAL</small></span><span>Recolectar tomates<small>UAL · Investigación</small></span></p><p v-click="1"><span>Mover cajas y paletizar<small>Vicasol</small></span><span>Despaletizar con un robot humanoide<small>La Palma · Granada</small></span></p><p v-click="2"><em>—</em></p><p v-click="3"><em>—</em></p>

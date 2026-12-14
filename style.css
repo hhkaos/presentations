@@ -300,3 +300,5 @@
 .cap-medio .escenario .chat .yo {align-self:flex-end;background:#dcf8c6;color:#161617}
 .cap-medio .escenario .chat .ia {align-self:flex-start;background:white;color:#161617}
 .cap-medio .escenario .chat i {vertical-align:-3px;color:#0066c5}
+.cap-medio .escenario .eslabon {position:absolute;top:14px;right:14px;z-index:2;padding:6px 12px;border-radius:4px;background:#0066c5;color:white;font-size:15px;font-weight:650;letter-spacing:-.01em;box-shadow:0 2px 8px rgba(0,0,0,.25);outline:2px solid white}
+.cap-medio .escenario ul.leyenda {top:56px}
