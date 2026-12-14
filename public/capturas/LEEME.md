@@ -20,3 +20,7 @@ Los fotogramas y clips de esta carpeta proceden de vídeos públicos de YouTube.
 | `agualytics.jpg` | Imagen de marca de Agualytics | agualytics.com (og:image) |
 | `manycontacts.jpg` | Logotipo de ManyContacts | manycontacts.com (og:image) |
 | `ual-robot-invernadero.jpg` | Robot de la UAL en un invernadero de tomate | «La oportunidad de utilizar robots en agricultura», F. Rodríguez Díaz, Universidad de Almería, 2017 · https://www.cde.ual.es/wp-content/uploads/2017/05/Presentación-Robótica-agrícola-F-Rodríguez-2017.pdf |
+
+| la-palma-rafi.jpg | Robot humanoide «Rafi» de La Palma en Fruit Attraction 2026 (recorte) | Plataforma Tierra (Cajamar), CC BY 4.0 · https://www.plataformatierra.es/innovacion/dato-robot-robotizacion-invernadero-ya-ha |
+
+Las imágenes de `public/ilustraciones/` (pulverizador.svg, paletizado.svg) son ilustraciones propias y llevan la etiqueta «Ilustración» en la diapositiva.

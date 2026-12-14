@@ -445,12 +445,12 @@ clicks: 4
   </aside>
   <div class="escenario">
     <div :class="{on: $clicks===0}" class="mensaje"><p><strong>Lo más difícil.</strong><span>En el mundo físico, un error se paga.</span></p></div>
-    <div :class="{on: $clicks===1}" class="ilustracion"><i class="grande i-ph-spray-bottle" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><span class="eslabon">Producción</span><p><strong>Pulverizar la dosis justa según la planta</strong><span>UAL · Sensor LiDAR · Finca UAL-Anecoop</span></p></div>
+    <div :class="{on: $clicks===1}"><img src="/ilustraciones/pulverizador.svg" alt="Ilustración: pulverizador con sensor LiDAR que da más producto a las plantas más grandes" /><span class="etiqueta">Ilustración</span><span class="eslabon">Producción</span><p><strong>Pulverizar la dosis justa según la planta</strong><span>UAL · Sensor LiDAR · Finca UAL-Anecoop</span></p></div>
     <div :class="{on: $clicks===2}"><img src="/capturas/ual-robot-invernadero.jpg" alt="Robot de la Universidad de Almería entre filas de tomate en un invernadero" /><span class="eslabon">Producción</span><p><strong>Recolectar tomates con visión y un brazo robótico</strong><span>UAL · Investigación · <a href="https://www.cde.ual.es/wp-content/uploads/2017/05/Presentación-Robótica-agrícola-F-Rodríguez-2017.pdf" target="_blank">ual.es</a></span></p></div>
-    <div :class="{on: $clicks===3}" class="ilustracion"><i class="grande i-ph-package" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><span class="eslabon">Central</span><p><strong>Mover cajas y paletizar en la central</strong><span>Vicasol · Vehículos sin conductor · <a href="https://www.aenverde.es/un-vistazo-a-la-transformacion-digital-del-campo-almeriense" target="_blank">aenverde.es</a></span></p></div>
-    <div :class="{on: $clicks===4}" class="ilustracion"><i class="grande i-ph-robot" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><span class="eslabon">Central</span><p><strong>Despaletizar cajas de 17 kg con un robot humanoide</strong><span>La Palma · Carchuna (Granada) · <a href="https://www.hortidaily.es/article/9902119/la-falta-de-mano-de-obra-acelera-la-robotizacion-del-invernadero-mediterraneo/" target="_blank">hortidaily.es</a></span></p></div>
+    <div :class="{on: $clicks===3}"><img src="/ilustraciones/paletizado.svg" alt="Ilustración: cajas en una cinta, un vehículo sin conductor y un paletizador automático" /><span class="etiqueta">Ilustración</span><span class="eslabon">Central</span><p><strong>Mover cajas y paletizar en la central</strong><span>Vicasol · Vehículos sin conductor · <a href="https://www.aenverde.es/un-vistazo-a-la-transformacion-digital-del-campo-almeriense" target="_blank">aenverde.es</a></span></p></div>
+    <div :class="{on: $clicks===4}"><img src="/capturas/la-palma-rafi.jpg" alt="Rafi, el robot humanoide de la cooperativa La Palma, en el estand de Cajamar en Fruit Attraction 2026" /><span class="eslabon">Central</span><p><strong>Despaletizar cajas de 17 kg con un robot humanoide</strong><span>La Palma · Robot «Rafi» · Carchuna (Granada) · <a href="https://www.plataformatierra.es/innovacion/dato-robot-robotizacion-invernadero-ya-ha" target="_blank">plataformatierra.es</a></span></p></div>
   </div>
-  <footer>Imagen: Universidad de Almería (presentación de robótica agrícola, 2017)</footer>
+  <footer>Imágenes: Universidad de Almería (2017) · Plataforma Tierra (CC BY 4.0) · Ilustraciones propias</footer>
 </section>
 
 <!--
@@ -462,14 +462,16 @@ clicks: 4
 
 [click] Fuera del campo, donde más avanza: Vicasol clasifica con IA y mueve las cajas con vehículos sin conductor hasta un paletizador automático. Ya no hay manipulación manual de cargas en esas líneas.
 
-[click] Y en Carchuna (Granada), la cooperativa La Palma enseñó en Fruit Attraction un robot humanoide que despaletiza cajas de 17 kilos. El motivo: falta mano de obra.
+[click] Y en Carchuna (Granada), la cooperativa La Palma presentó en Fruit Attraction a Rafi, un robot humanoide que desarrolla con una ingeniería gaditana. Ya despaletiza cajas de 17 kilos de forma autónoma y las coloca en las líneas de calibrado; tiene ruedas en vez de piernas. El motivo, según su presidente: falta mano de obra. «No viene a destruir empleo. Viene a hacer lo que el humano no quiere hacer.»
+
+Las dos imágenes anteriores (pulverizador y paletizado) son ilustraciones propias: no hay fotos públicas de esos casos.
 
 Fuentes:
 UAL pulverizador (RBVM, ahora da error 404) · https://ingmec.ual.es/ojs/index.php/RBVM25/article/download/20/24/285
 UAL robot recolector (CISCI 2024, ahora da error 404) · https://ingmec.ual.es/ojs/index.php/RBVM25/article/view/62
 Foto UAL · https://www.cde.ual.es/wp-content/uploads/2017/05/Presentación-Robótica-agrícola-F-Rodríguez-2017.pdf
 Vicasol · https://www.aenverde.es/un-vistazo-a-la-transformacion-digital-del-campo-almeriense
-La Palma · https://www.hortidaily.es/article/9902119/la-falta-de-mano-de-obra-acelera-la-robotizacion-del-invernadero-mediterraneo/
+La Palma · https://www.plataformatierra.es/innovacion/dato-robot-robotizacion-invernadero-ya-ha (fuente original, CC BY 4.0; Hortidaily la reproduce)
 -->
 
 ---
@@ -507,7 +509,7 @@ Fuentes:
 Vicasol · https://www.aenverde.es/un-vistazo-a-la-transformacion-digital-del-campo-almeriense
 Va_Olives (2018) · https://www.agronewscastillayleon.com/desarrollan-un-sistema-de-vision-artificial-para-la-clasificacion-de-la-aceituna-y-la-mejora-de-la
 Hispatec Margaret Planner y Documents (anunciado, sept. 2026) · https://ecomercioagrario.com/hispatec-lleva-la-inteligencia-artificial-a-las-tareas-diarias-de-las-empresas-hortofruticolas/
-La Palma, robot Rafi · https://www.hortidaily.es/article/9902119/la-falta-de-mano-de-obra-acelera-la-robotizacion-del-invernadero-mediterraneo/
+La Palma, robot Rafi · https://www.plataformatierra.es/innovacion/dato-robot-robotizacion-invernadero-ya-ha
 Plusfresc (Alimarket, 28/09/2026) · https://www.alimarket.es/alimentacion/noticia/431746/plusfresc-salva-12-000-kg-de-producto-fresco-con-un-sistema-de-aprovisionamiento-basado-en-ia
 Tendencias de logística (Fruit Logistica Trend Report 2026) · https://www.diarioelcanal.com/la-ia-comienza-a-ser-una-realidad-en-todas-las-fases-de-la-cadena-de-valor-hortofruticola/
 Resto: en las notas de cada capacidad.
