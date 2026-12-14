@@ -160,23 +160,31 @@ Anuncia el cierre: «Al final de la charla volveré a esta idea».
 -->
 
 ---
-title: Quién soy y qué no soy
-clicks: 2
+title: Quién soy
+clicks: 4
 ---
 
 <section class="folio local quien">
-  <div>Raúl Jiménez Ortega</div>
-  <h1>Con qué os puedo ayudar.<br>Y con qué no.</h1>
-  <article v-click="1"><strong>Sé de</strong><span>Tecnología, datos geográficos e IA<small>Ingeniero informático · Principal Product Engineer en Esri, empresa de software de mapas y SIG</small></span></article>
-  <article v-click="2"><strong>No sé de</strong><span>Agronomía ni gestión agroalimentaria<small>Eso lo sabéis vosotros mucho mejor que yo</small></span></article>
+  <div>Raúl Jiménez Ortega · Vecino de Almería</div>
+  <h1>Mi terreno: datos, mapas e IA.</h1>
+  <article v-click="1"><strong>Trayectoria</strong><span>25 años en tecnología<small>Ingeniero informático (UGR) y MBA · Autónomo, pymes, Esri España y hoy Esri Inc.</small></span></article>
+  <article v-click="2"><strong>Esri</strong><span>Software de mapas y análisis espacial desde 1969<small>5.500 empleados · Presencia en más de 100 países · Cientos de miles de organizaciones: agricultura, agua, logística, administraciones…</small></span></article>
+  <article v-click="3"><strong>Agritech</strong><span>Dirigí el programa de startups de Esri<small>Trabajé con Hispatec, oSIGris, ASAJA y startups de agricultura de precisión</small></span></article>
+  <article v-click="4"><strong>Vuestro terreno</strong><span>El sector agroalimentario<small>No soy especialista en agronomía: eso lo ponéis vosotros</small></span></article>
 </section>
 
 <!--
-1 min · Llevo años trabajando con tecnología, datos geográficos e inteligencia artificial.
+1 min · Vivo aquí, en Almería, aunque trabajo en remoto para Estados Unidos.
 
-[click] Trabajo en Esri, que hace software de mapas. Usaré algunas herramientas suyas porque las conozco bien, pero también datos públicos y herramientas de otras empresas. Esto no es una presentación comercial.
+[click] Llevo 25 años en tecnología. Soy ingeniero informático y también hice un MBA, porque me interesa la tecnología cuando resuelve problemas de negocio. He sido autónomo y he dirigido equipos en pymes, así que conozco vuestra realidad desde dentro.
 
-[click] No soy agrónomo. Cuando hable de una finca o de un almacén, me fiaré de vuestra experiencia. Me encantaría que esta charla sirviera para combinar lo que sabemos cada uno. La IA llega a casi todos los rincones de una empresa, así que voy a centrarme en algo que conozco bien y que en un sector tan ligado al territorio importa mucho: los datos y, sobre todo, los datos geográficos.
+[click] Trabajo en Esri, que hace software de mapas y análisis de datos geográficos. Gancho: «¿Os acordáis del mapa del COVID de la Universidad Johns Hopkins, el que veíamos todos en 2020? Se hizo con nuestro software». Lo usan empresas y administraciones de agricultura, agua o logística. Usaré herramientas de Esri porque las conozco bien, pero también datos públicos y herramientas de otras empresas. Esto no es una presentación comercial.
+
+[click] En Esri dirigí el programa de startups y trabajé de cerca con empresas que usaban datos para la agricultura de precisión, como Hispatec, aquí en Almería.
+
+[click] Pero no soy agrónomo. Vosotros conocéis el sector mucho mejor que yo. Me encantaría que esta charla sirviera para combinar lo que sabemos cada uno. Voy a centrarme en lo que conozco bien y que importa mucho en un sector tan ligado al territorio: los datos y, sobre todo, los datos geográficos.
+
+Fuentes Esri · ficha oficial (fundación, empleados, organizaciones): https://www.esri.com/en-us/about/media-relations/fact-sheet · presencia en más de 100 países (nota de prensa de 2022): https://esri.com/about/newsroom/?p=487942 · mapa de Johns Hopkins hecho con ArcGIS: https://coronavirus.jhu.edu/map-faq y https://www.esri.com/about/newsroom/arcuser/johns-hopkins-covid-19-dashboard
 -->
 
 ---
