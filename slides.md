@@ -322,7 +322,7 @@ clicks: 3
   <ul class="razones">
     <li v-click="1">Sin datos, no hay IA.</li>
     <li v-click="2">Basura entra, basura sale.</li>
-    <li v-click="3">Lo que le das decide lo que te devuelve.</li>
+    <li v-click="3">Sin contexto, se lo inventa.</li>
   </ul>
 </section>
 
@@ -333,7 +333,7 @@ clicks: 3
 
 [click] En informática se dice desde hace décadas: «garbage in, garbage out», basura entra, basura sale. Si los datos son malos, el resultado será malo, por muy avanzada que sea la IA.
 
-[click] Con la IA generativa pasa lo mismo a pequeña escala: el contexto que le das (documentos, datos, instrucciones) decide en buena parte la calidad de la respuesta. Por eso NotebookLM funciona mejor con buenas fuentes. Vamos a ver qué datos tenéis ya.
+[click] Y en la IA generativa hay algo más: el contexto. Si le preguntas algo sin darle información (documentos, datos, para qué lo quieres), rellena los huecos con lo que le parece más probable, y lo dice con la misma seguridad que si fuera cierto. Por eso en la demo le dábamos fuentes: responde sobre ellas y te cita de dónde lo saca. Vamos a ver qué datos tenéis ya.
 -->
 
 ---
