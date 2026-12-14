@@ -117,27 +117,38 @@ clicks: 7
 -->
 
 ---
-title: Criterio y profesionales de confianza
-clicks: 4
+title: La IA también te la puede colar
+clicks: 1
+---
+
+<section class="folio prompt">
+  <div>Y no solo los titulares</div>
+  <h1>¿Habéis pillado a ChatGPT<br>en un error sobre algo<br>que domináis?</h1>
+  <p v-click="1">Si no sabes del tema, todo suena bien.</p>
+</section>
+
+<!--
+45 s · Mano alzada. Deja unos segundos. Si alguien levanta la mano, pregúntale brevemente qué error era. Casi siempre los detectamos cuando sabemos del tema.
+
+[click] El ruido no solo viene de los titulares. Si le preguntas a una IA sobre algo que no dominas, la respuesta suena convincente aunque esté mal. A mucha gente ya se la están colando sin que se dé cuenta.
+-->
+
+---
+title: Mi consejo
+clicks: 2
 ---
 
 <section class="folio prompt ecuacion">
-  <div>Qué hacer</div>
-  <h1>Para que no te la cuelen.</h1>
-  <p v-click="1" class="duda">¿Habéis pillado a ChatGPT en un error sobre algo que domináis?</p>
-  <p v-click="2">Si no sabes del tema, todo suena bien.</p>
+  <div>Mi consejo</div>
+  <h1>Para que no te la cuelen:</h1>
   <ol class="acciones">
-    <li v-click="3"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Fórmate</strong><span>Lo básico de la IA:<br>qué puede y qué no</span></li>
-    <li v-click="4"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Rodéate de profesionales</strong><span>Con experiencia en IA<br>o en cualquier otra área</span></li>
+    <li v-click="1"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Fórmate</strong><span>Lo básico de la IA:<br>qué puede y qué no</span></li>
+    <li v-click="2"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Rodéate de profesionales</strong><span>Con experiencia en IA<br>o en cualquier otra área</span></li>
   </ol>
 </section>
 
 <!--
-1 min · Volvemos a la pregunta del principio: ¿por qué formarse? Con tanta información, tanto ruido y tanto contenido hecho para atraer clics o vender ideas: para que no te la cuelen.
-
-[click] Mano alzada. Deja unos segundos. Si alguien levanta la mano, pregúntale brevemente qué error era. Casi siempre los detectamos cuando sabemos del tema.
-
-[click] Y no solo pasa con los titulares. Si le preguntas a una IA sobre algo que no dominas, la respuesta suena convincente aunque esté mal. A mucha gente ya se la están colando sin que se dé cuenta.
+1 min · Vale para los titulares y vale para la IA. Y responde a la pregunta del principio: ¿por qué formarse? Para que no te la cuelen.
 
 [click] Formarse no es convertirse en experto. Es entender lo básico: qué es la IA generativa, qué otros tipos de IA existen, qué pueden hacer y, sobre todo, qué no pueden hacer, y qué riesgos tienen. Igual que en el colegio aprendimos matemáticas para que no nos engañen con las cuentas, ahora necesitamos unos conceptos básicos de IA para tener un criterio mínimo. Como ya no estamos en el colegio, nos toca aprender por nuestra cuenta. Eso es lo que vamos a hacer hoy.
 

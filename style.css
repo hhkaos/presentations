@@ -130,7 +130,7 @@
 .slidev-layout .ecuacion p {max-width:none}
 .slidev-layout .ecuacion p.duda {color:#ddd;font-size:26px;margin-top:22px}
 .slidev-layout .ecuacion p.duda + p {margin-top:10px}
-.ecuacion {justify-content:flex-start;padding-top:46px}
+.ecuacion {justify-content:center}
 .ecuacion > div {margin-bottom:20px}
 .ecuacion li {display:flex;flex-direction:column;align-items:center;text-align:center;margin:0;width:300px}
 .ecuacion li i {width:72px;height:72px;color:#99ccff;margin-bottom:14px}
@@ -139,7 +139,7 @@
 .ecuacion li.op {width:auto;font-size:56px;font-weight:300;color:#666;margin-top:8px}
 .ecuacion li.res i {color:#4da3ff}
 .ecuacion li.res strong {font-size:44px;color:#4da3ff}
-.ecuacion ol.acciones {justify-content:flex-start;gap:90px;margin-top:44px}
+.ecuacion ol.acciones {justify-content:flex-start;gap:90px;margin-top:64px}
 .ecuacion ol.acciones li {flex-direction:row;align-items:flex-start;text-align:left;width:440px;gap:22px}
 .ecuacion ol.acciones li i {flex:none;width:64px;height:64px;margin:0}
 .ecuacion ol.acciones li strong {display:block;font-size:34px;line-height:1.05}
