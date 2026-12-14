@@ -142,7 +142,7 @@ clicks: 2
   <div>Mi consejo</div>
   <h1>Para que no te la cuelen:</h1>
   <ol class="acciones">
-    <li v-click="1"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Fórmate</strong><span>Lo básico de la IA:<br>posibilidades, límites y riesgos</span></li>
+    <li v-click="1"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Fórmate</strong><span>Lo básico de la IA,<br>no solo de la generativa:<br>posibilidades, límites y riesgos</span></li>
     <li v-click="2"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Rodéate de profesionales</strong><span>Con experiencia en IA<br>o en cualquier otra área</span></li>
   </ol>
 </section>
