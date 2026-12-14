@@ -40,7 +40,7 @@ clicks: 1
 
 Opcional, si hay buen ambiente: «¿Y a quién le da un poco de vergüenza reconocer que lo usa en el trabajo?». La pregunta es del debate «Parcela» de Interalmería TV (septiembre de 2026). Suele provocar risas y abre la conversación sobre la confianza.
 
-Esto te sirve para ajustar el nivel. Si casi nadie lo usa, en las demos pasa más despacio por los conceptos básicos.
+Esto te sirve para ajustar el nivel. Si casi nadie lo usa, en la demo pasa más despacio por los conceptos básicos.
 -->
 
 ---
@@ -209,13 +209,13 @@ title: Qué vamos a ver
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI, IA generativa y skills</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
 
 <!--
-30 s · Cuatro pasos. Primero, dónde se usa ya la IA en el sector y cómo investigarlo vosotros mismos. Después, los datos: los vuestros y los que están a vuestra disposición. Luego, las herramientas: la IA de siempre, los mapas y la IA generativa, con pruebas en directo. Por último, el criterio: cómo experimentar sin riesgos innecesarios.
+30 s · Cuatro pasos. Primero, qué sabe hacer la IA, con casos de aquí, y cómo investigarlo vosotros mismos. Después, los datos: los vuestros y los que están a vuestra disposición. Luego, las herramientas: la IA de siempre, los mapas y la IA generativa. Por último, el criterio: cómo experimentar sin riesgos innecesarios.
 
 Esta imagen volverá a aparecer para que sepamos en qué punto estamos.
 -->
@@ -229,7 +229,7 @@ title: Bloque 1 · Capacidades
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI, IA generativa y skills</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
@@ -256,54 +256,255 @@ clicks: 1
 -->
 
 ---
-title: Lo que la IA imita
-clicks: 7
+title: La IA imita capacidades humanas
+clicks: 5
 ---
 
-<section class="folio cuerpo" :class="{pines: $clicks >= 7}">
-  <div>Bloque 1 · Capacidades · Casos de Almería</div>
-  <h1>La IA imita capacidades humanas.</h1>
-  <ol>
-    <li v-click="1"><p><span class="pin">Grodi · Vega 11<small>Cuenta frutos y estima madurez</small></span><span class="pin">AgriSens<small>Trampa que cuenta Tuta</small></span></p><b><i class="i-ph-eye"></i>Ver</b><p><span>AR-Entomozoom<small>Gafas que señalan plagas · Hispatec y Tecnova</small></span><span>Satélite<small>Detectar invernaderos · Bai et al. 2026</small></span></p></li>
-    <li v-click="2"><p><span>Eurosol y Savian<small>Sensores de clima en Níjar</small></span></p><b><i class="i-ph-thermometer"></i>Sentir</b><p><span>Ikos<small>Sensores en la planta: clima y salinidad</small></span></p></li>
-    <li v-click="3"><p><span class="pin">POMIX · Ikos<small>Avisa del riesgo de oídio</small></span><span>CASI y CIT COEXPHAL<small>Planificar la producción</small></span></p><b><i class="i-ph-brain"></i>Pensar</b><p><span>LIFE ACCLIMATE · UAL<small>Riego con modelos predictivos</small></span></p></li>
-    <li v-click="4"><p><span>Hispatec · Margaret<small>Asistente por WhatsApp y voz</small></span></p><b><i class="i-ph-chat-circle-text"></i>Hablar</b><p><span>Agualytics<small>Asistente de plagas y enfermedades</small></span><span>ManyContacts<small>Atender clientes por WhatsApp con IA</small></span></p></li>
-    <li v-click="5"><p><span>UAL · Pulverizador<small>Dosis según la planta, con IA y LiDAR</small></span></p><b><i class="i-ph-hand-grabbing"></i>Actuar</b><p><span>UAL · Robot recolector<small>Visión y brazo para tomate · Investigación</small></span></p></li>
-    <li v-click="6" class="apagado"><p><span>Sin casos locales<small>Detección acústica: en investigación</small></span></p><b><i class="i-ph-ear"></i>Oír · Oler</b><p><span>Sin casos locales<small>Narices electrónicas: en investigación</small></span></p></li>
-  </ol>
-  <footer v-click="7"><i class="i-ph-map-pin"></i>Probado en Las Palmerillas (Cajamar), El Ejido</footer>
+<section class="folio imita">
+  <figure><Cuerpo :on="['','ver','sentir','pensar','hablar','actuar'][$clicks]" /></figure>
+  <div class="texto">
+    <div>Bloque 1 · Capacidades</div>
+    <h1>La IA imita<br>capacidades humanas.</h1>
+    <ol>
+      <li v-click="1"><i class="i-ph-eye"></i><strong>Ver</strong><span>los ojos</span></li>
+      <li v-click="2"><i class="i-ph-thermometer"></i><strong>Sentir</strong><span>la piel</span></li>
+      <li v-click="3"><i class="i-ph-brain"></i><strong>Pensar</strong><span>el cerebro</span></li>
+      <li v-click="4"><i class="i-ph-chat-circle-text"></i><strong>Hablar</strong><span>la boca</span></li>
+      <li v-click="5"><i class="i-ph-hand-grabbing"></i><strong>Actuar</strong><span>las manos</span></li>
+    </ol>
+  </div>
 </section>
 
 <!--
-3 min · Esta es la idea que quiero que os llevéis: la IA intenta imitar capacidades humanas. Cuando os pregunten «¿para qué sirve la IA en el campo?», pensad en el cuerpo: ¿necesito ojos, sentidos, cabeza, voz o manos? Y todo lo que veis aquí está en Almería.
+1 min · Esta es la idea que quiero que os llevéis. La IA intenta imitar capacidades humanas. Cuando os pregunten «¿para qué sirve la IA en el campo?», pensad en el cuerpo: ¿necesito ojos, piel, cabeza, voz o manos?
 
-[click] VER. Es lo más maduro. Grodi: un robot que va sobre un raíl por el invernadero, fotografía cada planta y cuenta los frutos. En el piloto de Cajamar: 94 % de acierto contando tomates, 86 % en pimiento (las hojas tapan y la forma es irregular). AgriSens: una trampa adhesiva con cámara que cuenta capturas de Tuta. AR-Entomozoom: gafas de realidad aumentada que señalan las zonas con plaga (Hispatec y Tecnova, demostración en campo en 2024). Y desde el cielo: el estudio que veremos después, que detecta invernaderos en imágenes de satélite.
+[click] Ver: cámaras y algoritmos que reconocen lo que miran.
 
-[click] SENTIR. Como la piel: temperatura, humedad, salinidad. Eurosol, en su finca de Níjar, con sensores de clima que intentan anticipar brotes de plagas (es I+D: «aún queda un largo camino», dicen ellos). Ikos, almeriense, con sensores pegados a la planta. Ojo: el sensor no es IA. La IA está en interpretar lo que mide.
+[click] Sentir: sensores que, como la piel, notan temperatura, humedad o salinidad.
 
-[click] PENSAR: predecir, decidir, planificar. POMIX, de Ikos: con temperatura y humedad avisa de cuándo hay condiciones para el oídio; en el calabacín de Las Palmerillas, el aviso coincidió con la aparición real de la enfermedad. CASI y CIT COEXPHAL: IA para planificar el trabajo en las centrales (proyecto anunciado, sin resultados todavía). LIFE ACCLIMATE, coordinado por la UAL: modelos predictivos para el riego; su objetivo es ahorrar un 25 % de agua (objetivo, no resultado medido).
+[click] Pensar: predecir, decidir, planificar.
 
-[click] HABLAR: el lenguaje, la IA generativa. Hispatec, de aquí, con Margaret: el agricultor manda una nota de voz por WhatsApp, se apunta en el cuaderno de campo y el plan de riego le vuelve por el mismo chat, sin abrir ninguna aplicación. Como dicen ellos, el lenguaje natural «es un acelerador en la adopción». Agualytics, asistente para diagnosticar plagas, premiado en Cajamar Innova Retos 2026. Y fuera del campo: ManyContacts, de David Lorenzo, almeriense, para que el equipo y agentes de IA atiendan juntos a los clientes por WhatsApp (sirve a una comercializadora o a una cooperativa igual que a cualquier empresa).
+[click] Hablar: entender y generar lenguaje. Aquí está la IA generativa.
 
-[click] ACTUAR: las manos. Lo más difícil. En la UAL hay un pulverizador que ajusta la dosis a la planta (probado en la finca UAL-Anecoop) y un robot que detecta y recolecta tomates (investigación).
+[click] Actuar: mover cosas en el mundo físico. Robots.
 
-[click] Y lo que falta. Oír y oler: hay investigación (narices electrónicas para la madurez, detección de insectos por el sonido), pero no he encontrado casos aquí. 🎲 «¿Dónde os gustaría tener unos ojos, una nariz o unas manos que no se cansan?».
+Hay más capacidades humanas (oír, oler, emociones, aprender), pero con estas cinco os situáis. Vamos una por una, con casos de aquí.
+-->
+
+---
+title: Ver
+clicks: 4
+---
+
+<section class="folio capacidad con-medios">
+  <figure><Cuerpo on="ver" /></figure>
+  <div class="texto">
+    <div>Capacidades · 1 de 5</div>
+    <h1><i class="i-ph-eye"></i>Ver</h1>
+    <ul>
+      <li v-click="1"><strong>Contar frutos y estimar la madurez</strong><small>Grodi · Vega 11 · 📍 Las Palmerillas: 94 % de acierto en tomate</small></li>
+      <li v-click="2"><strong>Señalar plagas con gafas de realidad aumentada</strong><small>AR-Entomozoom · Hispatec y Tecnova</small></li>
+      <li v-click="3"><strong>Contar insectos en trampas</strong><small>AgriSens · 📍 Las Palmerillas</small></li>
+      <li v-click="4"><strong>Detectar invernaderos desde el satélite</strong><small>Bai et al. 2026 · Lo veremos en el bloque 3</small></li>
+    </ul>
+  </div>
+  <div class="medios">
+    <video v-click="1" src="/capturas/grodi-robot.mp4" poster="/capturas/grodi-robot.jpg" autoplay loop muted playsinline></video>
+    <video v-click="2" src="/capturas/ar-gafas.mp4" poster="/capturas/ar-gafas.jpg" autoplay loop muted playsinline></video>
+  </div>
+  <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur</footer>
+</section>
+
+<!--
+2 min · Es lo más maduro.
+
+[click] Grodi, de aquí: un robot que va colgado de un raíl por el invernadero, fotografía cada planta y cuenta los frutos. En el piloto de Cajamar en Las Palmerillas: 94 % de acierto contando tomates y 86 % en pimiento, porque las hojas tapan y la forma es irregular. ¿Qué pasa si una hoja tapa un tomate? Por eso se contrasta con un recuento manual.
+
+[click] AR-Entomozoom, de Hispatec y Tecnova: gafas de realidad aumentada que señalan las plantas con plaga y proponen el tratamiento. Y con el móvil y una lente, identificar el insecto en la hoja. Demostración en campo en 2024.
+
+[click] AgriSens: una trampa adhesiva con cámara que cuenta las capturas de Tuta absoluta y avisa. Probada en Las Palmerillas.
+
+[click] Y desde el cielo: detectar invernaderos en imágenes de satélite. Lo veremos en el bloque de herramientas.
+
+Fuentes:
+Living Labs Cajamar · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
+AR-Entomozoom · https://ar-entomozoom.com/
+Vídeo Grodi · https://www.youtube.com/watch?v=sUpR-0dj5aM
+Vídeo AR-Entomozoom · https://www.youtube.com/watch?v=4O5E20-eN_U
+-->
+
+---
+title: Sentir
+clicks: 3
+---
+
+<section class="folio capacidad">
+  <figure><Cuerpo on="sentir" /></figure>
+  <div class="texto">
+    <div>Capacidades · 2 de 5</div>
+    <h1><i class="i-ph-thermometer"></i>Sentir</h1>
+    <ul>
+      <li v-click="1"><strong>Vigilar el clima del invernadero para anticipar plagas</strong><small>Eurosol y Savian Robotics · Níjar · I+D</small></li>
+      <li v-click="2"><strong>Medir humedad, salinidad y transpiración en la planta</strong><small>Ikos · Almería</small></li>
+    </ul>
+    <p class="aviso" v-click="3">El sensor no es IA. La IA está en interpretar lo que mide.</p>
+  </div>
+</section>
+
+<!--
+1 min · Como la piel: temperatura, humedad, salinidad.
+
+[click] Eurosol, en su finca de Níjar, con Savian Robotics: sensores de humedad, temperatura, luz y CO₂ que intentan anticipar brotes de plagas. Es I+D: «los primeros resultados son prometedores, pero aún queda un largo camino», dicen ellos.
+
+[click] Ikos, almeriense: un dispositivo con varios sensores pegado a la planta que mide salinidad, temperatura, humedad y déficit de presión de vapor.
+
+[click] Ojo con esto: un termómetro no es inteligencia artificial. La IA aparece cuando se interpreta lo que mide para avisar o decidir. Eso es lo siguiente: pensar.
+
+Fuentes:
+Eurosol · https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura
+Ikos · https://www.portalfruticola.com/noticias/2023/05/10/tecnologia-de-ultima-generacion-para-el-ahorro-de-agua
+-->
+
+---
+title: Pensar
+clicks: 4
+---
+
+<section class="folio capacidad con-medios">
+  <figure><Cuerpo on="pensar" /></figure>
+  <div class="texto">
+    <div>Capacidades · 3 de 5</div>
+    <h1><i class="i-ph-brain"></i>Pensar</h1>
+    <ul>
+      <li v-click="1"><strong>Avisar del riesgo de oídio</strong><small>POMIX · Ikos · 📍 Las Palmerillas</small></li>
+      <li v-click="2"><strong>Estimar la producción de cada planta</strong><small>Grodi · Vega 11</small></li>
+      <li v-click="3"><strong>Planificar el trabajo en la central</strong><small>CASI y CIT COEXPHAL · Proyecto anunciado en 2026</small></li>
+      <li v-click="4"><strong>Regar con modelos predictivos</strong><small>LIFE ACCLIMATE · UAL · Objetivo: −25 % de agua</small></li>
+    </ul>
+  </div>
+  <div class="medios">
+    <img v-click="2" src="/capturas/grodi-tablet.jpg" alt="Tablet con datos de calibre y producción por planta" />
+    <img v-click="2" src="/capturas/ar-informe.jpg" alt="Informe de detecciones y prescripción en las gafas de realidad aumentada" />
+  </div>
+  <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur</footer>
+</section>
+
+<!--
+2 min · Predecir, decidir, planificar. Es lo que convierte lo que se ve y se siente en una recomendación.
+
+[click] POMIX, de Ikos: con la temperatura y la humedad del invernadero avisa de cuándo hay condiciones para el oídio. En el calabacín de Las Palmerillas, el aviso coincidió con la aparición real de la enfermedad. No hay cifra de acierto todavía.
+
+[click] Grodi otra vez: con lo que ve, estima el calibre y la producción de cada planta. Y las gafas de AR-Entomozoom no solo ven la plaga: proponen el tratamiento. Ver y pensar van juntos.
+
+[click] CASI y CIT COEXPHAL anunciaron un proyecto para usar IA en la planificación de tareas de la central. La noticia anuncia objetivos; no hay resultados todavía.
+
+[click] LIFE ACCLIMATE, coordinado por la UAL: modelos predictivos para el riego y la fertirrigación. Su objetivo es ahorrar un 25 % de agua: es un objetivo, no un resultado medido.
+
+Fuentes:
+Living Labs Cajamar (POMIX) · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
+CASI · https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/
+LIFE ACCLIMATE · https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-resiliencia-ante-condiciones-cambiantes-provocadas-por-cambio-climatico.html
+-->
+
+---
+title: Hablar
+clicks: 4
+---
+
+<section class="folio capacidad">
+  <figure><Cuerpo on="hablar" /></figure>
+  <div class="texto">
+    <div>Capacidades · 4 de 5</div>
+    <h1><i class="i-ph-chat-circle-text"></i>Hablar</h1>
+    <ul>
+      <li v-click="1"><strong>Rellenar el cuaderno de campo con notas de voz por WhatsApp</strong><small>Hispatec · Margaret</small></li>
+      <li v-click="2"><strong>Diagnosticar plagas conversando</strong><small>Agualytics · Premio Cajamar Innova Retos 2026</small></li>
+      <li v-click="3"><strong>Atender a clientes por WhatsApp con IA</strong><small>ManyContacts · David Lorenzo</small></li>
+    </ul>
+    <p class="aviso" v-click="4">Sin aprender otra aplicación: el lenguaje es la interfaz.</p>
+  </div>
+</section>
+
+<!--
+1 min 30 s · Entender y generar lenguaje. Aquí entra la IA generativa.
+
+[click] Hispatec, de aquí, con Margaret: el agricultor manda una nota de voz por WhatsApp, se apunta en el cuaderno de campo y el plan de riego le vuelve por el mismo chat, sin abrir ninguna aplicación. Como dicen ellos, el lenguaje natural «es un acelerador en la adopción».
+
+[click] Agualytics: un asistente para diagnosticar plagas y enfermedades, premiado en Cajamar Innova Retos 2026.
+
+[click] Y fuera del campo: ManyContacts, de David Lorenzo, almeriense, para que el equipo y agentes de IA atiendan juntos a los clientes por WhatsApp. Sirve a una comercializadora o a una cooperativa igual que a cualquier empresa.
+
+[click] La barrera de muchas tecnologías es tener que aprender otra aplicación. Con el lenguaje natural, por voz o por texto, esa barrera baja.
+
+Fuentes:
+Hispatec por WhatsApp · Seminario Redagrícola (min 55:34) · https://www.youtube.com/watch?v=D2gF4VY9U8o
+Hispatec Margaret · https://www.alimarket.es/alimentacion/noticia/408579/hispatec-avanza-en-la-aplicacion-de-la-ia-al-sector-agro-con-la-comercializacion-de-margaret-professional-assistant
+Agualytics · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
+ManyContacts · https://www.manycontacts.com/ (origen almeriense: dato del ponente; la web no lo indica)
+-->
+
+---
+title: Actuar
+clicks: 3
+---
+
+<section class="folio capacidad">
+  <figure><Cuerpo on="actuar" /></figure>
+  <div class="texto">
+    <div>Capacidades · 5 de 5</div>
+    <h1><i class="i-ph-hand-grabbing"></i>Actuar</h1>
+    <ul>
+      <li v-click="1"><strong>Pulverizar la dosis justa según la planta</strong><small>UAL · Con LiDAR · Finca UAL-Anecoop</small></li>
+      <li v-click="2"><strong>Recolectar tomates con visión y un brazo robótico</strong><small>UAL · Investigación</small></li>
+    </ul>
+    <p class="aviso" v-click="3">Lo más difícil: en el mundo físico, un error se paga.</p>
+  </div>
+</section>
+
+<!--
+1 min · Las manos. Lo más difícil.
+
+[click] En la UAL se ha probado un pulverizador que ajusta la dosis a la masa de la planta, con un sensor LiDAR y algoritmos de IA, en la finca UAL-Anecoop.
+
+[click] Y un robot que detecta los tomates con visión artificial y los recoge con un brazo. Es investigación.
+
+[click] Equivocarse al contar un tomate cuesta poco; equivocarse al pulverizar o al arrancar un fruto, mucho más. Por eso va más despacio.
+
+Fuentes:
+UAL pulverizador · https://ingmec.ual.es/ojs/index.php/RBVM25/article/download/20/24/285
+UAL robot recolector · https://ingmec.ual.es/ojs/index.php/RBVM25/article/view/62
+-->
+
+---
+title: El mapa completo
+clicks: 1
+---
+
+<section class="folio cuerpo" :class="{pines: $clicks >= 1}">
+  <div>Bloque 1 · Capacidades · Casos de Almería</div>
+  <h1>El mapa completo.</h1>
+  <ol>
+    <li><p><span class="pin">Contar frutos<small>Grodi · Vega 11</small></span><span class="pin">Contar insectos en trampas<small>AgriSens</small></span></p><b><i class="i-ph-eye"></i>Ver</b><p><span>Señalar plagas con gafas<small>AR-Entomozoom</small></span><span>Invernaderos desde el satélite<small>Bai et al. 2026</small></span></p></li>
+    <li><p><span>Clima para anticipar plagas<small>Eurosol y Savian</small></span></p><b><i class="i-ph-thermometer"></i>Sentir</b><p><span>Sensores en la planta<small>Ikos</small></span></p></li>
+    <li><p><span class="pin">Avisar del oídio<small>POMIX · Ikos</small></span><span>Planificar la central<small>CASI y CIT COEXPHAL</small></span></p><b><i class="i-ph-brain"></i>Pensar</b><p><span>Regar con predicciones<small>LIFE ACCLIMATE · UAL</small></span></p></li>
+    <li><p><span>Cuaderno de campo por WhatsApp<small>Hispatec · Margaret</small></span></p><b><i class="i-ph-chat-circle-text"></i>Hablar</b><p><span>Diagnosticar plagas conversando<small>Agualytics</small></span><span>Atender clientes por WhatsApp<small>ManyContacts</small></span></p></li>
+    <li><p><span>Pulverizar la dosis justa<small>UAL</small></span></p><b><i class="i-ph-hand-grabbing"></i>Actuar</b><p><span>Recolectar tomates<small>UAL · Investigación</small></span></p></li>
+    <li class="apagado"><p><span>Insectos por el sonido<small>En investigación · Sin casos locales</small></span></p><b><i class="i-ph-ear"></i>Oír · Oler</b><p><span>Madurez por el olor<small>En investigación · Sin casos locales</small></span></p></li>
+  </ol>
+  <footer v-click="1"><i class="i-ph-map-pin"></i>Probado en Las Palmerillas (Cajamar), El Ejido</footer>
+</section>
+
+<!--
+1 min 30 s · El mapa completo. No hace falta recordar los nombres de las empresas: lo importante es la pregunta. ¿Qué necesito: ojos, piel, cabeza, voz o manos?
+
+Y lo que falta: oír y oler. Hay investigación (detectar insectos por el sonido, narices electrónicas para la madurez), pero no he encontrado casos aquí.
+
+🎲 «¿Dónde os gustaría tener unos ojos, una nariz o unas manos que no se cansan?».
 
 [click] Y casi la mitad de lo que veis se ha probado aquí al lado: en Las Palmerillas, la estación experimental de Cajamar en El Ejido. No hay que irse a Silicon Valley.
 
-Fuentes:
-Living Labs Cajamar (Grodi, AgriSens, POMIX) · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
-AR-Entomozoom · https://ar-entomozoom.com/
-Biyectiva y UAL (alternativa para «Ver») · https://biyectiva.com/2026/07/23/sistema-de-ia-para-la-deteccion-autonoma-de-plagas-en-invernaderos-universidad-de-almeria/
-Eurosol · https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura
-Ikos · https://www.portalfruticola.com/noticias/2023/05/10/tecnologia-de-ultima-generacion-para-el-ahorro-de-agua
-CASI · https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/
-LIFE ACCLIMATE · https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-resiliencia-ante-condiciones-cambiantes-provocadas-por-cambio-climatico.html
-Hispatec Margaret · https://www.alimarket.es/alimentacion/noticia/408579/hispatec-avanza-en-la-aplicacion-de-la-ia-al-sector-agro-con-la-comercializacion-de-margaret-professional-assistant
-Hispatec por WhatsApp · Seminario Redagrícola «Cómo incorporar la IA en tu empresa agrícola» (min 55:34) · https://www.youtube.com/watch?v=D2gF4VY9U8o
-ManyContacts · https://www.manycontacts.com/ (origen almeriense: dato del ponente; la web no lo indica)
-UAL pulverizador · https://ingmec.ual.es/ojs/index.php/RBVM25/article/download/20/24/285
-UAL robot recolector · https://ingmec.ual.es/ojs/index.php/RBVM25/article/view/62
+Fuentes: en las notas de cada capacidad. Además:
+Biyectiva y UAL (otro caso de «Ver») · https://biyectiva.com/2026/07/23/sistema-de-ia-para-la-deteccion-autonoma-de-plagas-en-invernaderos-universidad-de-almeria/
 -->
 
 ---
@@ -312,7 +513,7 @@ clicks: 1
 ---
 
 <section class="folio demo">
-  <div>Demo 1) Investigar con IA</div>
+  <div>Demo · Investigar con IA</div>
   <h1>Gemini Notebook</h1>
   <p><a href="https://notebook.google/">notebook.google</a></p>
   <div v-click="1">
@@ -354,7 +555,7 @@ title: Bloque 2 · Datos
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI, IA generativa y skills</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
@@ -434,35 +635,6 @@ clicks: 1
 -->
 
 ---
-title: Muchos datos no son buenos datos
-clicks: 3
----
-
-<section class="folio clockline">
-  <div>Bloque 2 · Datos · Ejemplo ficticio</div>
-  <h1>¿Por qué llegó tarde el pedido?</h1>
-  <ol>
-    <li>06:30<span>«Listo» en el almacén</span></li>
-    <li v-click="2">07:20<span>Sale el camión</span></li>
-    <li>08:10<span>Entrega (prevista a las 08:00)</span></li>
-  </ol>
-  <p v-if="$clicks === 1">¿Fueron 100 minutos de viaje?</p>
-  <p v-click="3">50 min de espera + 50 min de trayecto.</p>
-</section>
-
-<!--
-2 min 30 s · Ejemplo ficticio. Un pedido debía entregarse a las ocho. El almacén lo marca como «listo» a las 06:30 y el cliente firma a las 08:10.
-
-[click] ¿Ha sido culpa del transportista? Escucha una o dos respuestas rápidas a mano alzada.
-
-[click] El registro del muelle dice que el camión salió a las 07:20. Para cruzar las fuentes hay que identificar el mismo pedido y saber qué significa cada hora.
-
-[click] Cincuenta minutos de espera y cincuenta de trayecto. Si entrenamos un modelo con «listo» como si fuera «salida», aprenderá un viaje que nunca existió.
-
-Mensaje: tener muchos datos no significa tener buenos datos. La IA no compensa la falta de calidad ni sustituye el conocimiento del negocio. «¿En vuestra empresa hay dos personas que usan la misma palabra para momentos distintos?».
--->
-
----
 title: Propios, públicos y de terceros
 clicks: 3
 ---
@@ -516,7 +688,7 @@ title: Bloque 3 · Herramientas
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI, IA generativa y skills</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
@@ -550,32 +722,32 @@ Ojo: la IA no es lo mismo que los sensores, los robots, los mapas o la automatiz
 -->
 
 ---
-title: Qué ve el satélite y qué infiere la IA
-clicks: 3
+title: GeoAI
+clicks: 1
 ---
 
-<section class="folio geo">
-  <div>Bloque 3 · GeoAI · Almería · Imágenes de 2022 · Estudio de 2026</div>
-  <h1>¿Dónde hay invernaderos?</h1>
+<section class="folio geo2">
+  <div>Bloque 3 · GeoAI · Ver desde el cielo</div>
+  <h1>¿Dónde hay invernaderos?<br>¿Y qué se cultiva?</h1>
   <figure>
-    <div><i role="img" aria-label="Observación de Sentinel-2"></i>Satélite</div>
-    <div v-click="1"><i role="img" aria-label="Detalle reconstruido por el modelo"></i>Reconstrucción</div>
-    <div v-click="2"><i role="img" aria-label="Cubiertas detectadas en amarillo"></i>Detección</div>
+    <div><img class="det" src="/casos/invernaderos-2026.png" alt="Zona de Almería: imagen de satélite, reconstrucción y cubiertas de invernadero detectadas en amarillo" /><span>Detectar cubiertas<small>Bai et al. (2026) · Fig. 16 · CC BY 4.0</small></span></div>
+    <div v-click="1"><img src="/casos/poniente.png" alt="Mapa del Poniente con los invernaderos clasificados por cultivo: berenjena, pepino, pimiento y tomate" /><span>Clasificar cultivos<small>Aguilar et al. (2015), con la UAL · Fig. 2 · CC BY 4.0</small></span></div>
   </figure>
-  <p v-click="3">¿Qué comprobaríais sobre el terreno?</p>
-  <small>Bai et al. (2026) · Fig. 16, detalles de la zona I · CC BY 4.0</small>
 </section>
 
 <!--
-2 min 30 s · IA + SIG = GeoAI. Esta figura es de un equipo de la Universidad de Zhejiang y muestra una zona de Almería. La imagen de Sentinel-2 es de 2022.
+2 min · IA + mapas = GeoAI. Es la capacidad de «ver», pero desde el cielo.
 
-[click] El modelo reconstruye detalles a partir de la imagen de satélite. Parece más nítida, pero parte de lo que vemos es una inferencia aprendida, no algo que el satélite captó.
+A la izquierda, un estudio de 2026 de la Universidad de Zhejiang con una zona de Almería: imagen de satélite, una reconstrucción que el modelo hace más nítida (parte de lo que vemos es inferido, no captado) y, en amarillo, lo que identifica como cubierta de invernadero.
 
-[click] En amarillo, lo que el sistema identifica como invernaderos. El resultado puede convertirse en otra capa del mapa. No dice qué se cultiva debajo ni si las cubiertas siguen ahí hoy.
+[click] A la derecha, un estudio de 2015 con participación de la UAL: además de dónde están, intenta clasificar qué se cultiva debajo (berenjena, pepino, pimiento, tomate) a partir de imágenes de satélite y una muestra de invernaderos de referencia.
 
-[click] ¿Cómo lo contrastamos? Con una muestra de imágenes independientes de la misma época y comprobando el estado actual. Para una empresa de riego o de plásticos, una capa así puede ser el punto de partida de un estudio de mercado.
+¿Para qué sirve? Para una empresa de riego, de plásticos o de semillas, una capa así es el punto de partida de un estudio de mercado. ¿Qué comprobaríais sobre el terreno antes de fiaros?
 
-Fuente · https://www.mdpi.com/2072-4292/18/18/3108 · https://creativecommons.org/licenses/by/4.0/
+Fuentes:
+Bai et al. 2026 · https://www.mdpi.com/2072-4292/18/18/3108
+Aguilar et al. 2015 · https://doi.org/10.3390/rs70607378
+Licencia · https://creativecommons.org/licenses/by/4.0/
 -->
 
 ---
@@ -596,31 +768,6 @@ clicks: 1
 -->
 
 ---
-title: Explorar, asistir, delegar
-clicks: 3
----
-
-<section class="folio prompt local">
-  <div>Bloque 3 · Tres formas de usar la IA · Ejemplo ficticio</div>
-  <h1>Un cliente alemán<br>pide una certificación.</h1>
-  <article v-click="1"><strong>Explorar</strong><span>¿Qué piden en Alemania?</span></article>
-  <article v-click="2"><strong>Asistir</strong><span>Redacta la respuesta y la reviso.</span></article>
-  <article v-click="3"><strong>Delegar</strong><span>Responde tú a sus correos.</span></article>
-</section>
-
-<!--
-2 min · [click] Explorar: investigar, aprender, generar y cuestionar ideas. Mejor con información pública o inventada. Hay que comprobar las fuentes, porque la IA puede equivocarse.
-
-[click] Asistir: redactar, resumir o preparar un presupuesto. Una persona revisa y valida el resultado antes de usarlo.
-
-[click] Delegar: la IA actúa por nosotros con acceso al correo, a documentos o a sistemas. Pregunta a mano alzada: «¿Quién le dejaría responder?». Aquí los riesgos crecen: hacen falta permisos limitados, supervisión y, a veces, asesoramiento técnico y jurídico.
-
-Las demos de hoy son del primer nivel: explorar.
-
-Referencia · Decálogo de la AEPD sobre la delegación de tareas en asistentes: https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-un-decalogo-para-delegar-tareas-en-asistentes (pendiente de verificar)
--->
-
----
 title: Skills
 clicks: 3
 ---
@@ -634,11 +781,11 @@ clicks: 3
 </section>
 
 <!--
-1 min 30 s · Volvemos al cliente alemán. Si cada semana respondéis preguntas parecidas, no hace falta explicarle a la IA lo mismo cada vez.
+1 min 30 s · Un ejemplo: un cliente alemán os pregunta por vuestras certificaciones. Si cada semana respondéis preguntas parecidas, no hace falta explicarle a la IA lo mismo cada vez.
 
 [click] Una skill es como un procedimiento escrito para la IA: instrucciones, ejemplos de cómo lo hacéis y los documentos de referencia. Encapsula vuestro know-how para tareas repetitivas. Y se puede revisar y mejorar, como cualquier procedimiento.
 
-[click] Ejemplo: en qué idioma responder, con qué tono, qué certificados tenéis y dónde están, y qué no se puede prometer nunca (plazos, precios). Es «asistir»: la IA prepara, una persona revisa.
+[click] Ejemplo: en qué idioma responder, con qué tono, qué certificados tenéis y dónde están, y qué no se puede prometer nunca (plazos, precios). La IA prepara, una persona revisa.
 
 [click] Hoy las tres grandes lo llaman igual: skills. Claude las permite en el plan gratuito (hay que activar «Code execution and file creation» en Settings > Capabilities y crearlas en Customize > Skills). Google ha sustituido los Gems por skills en cuentas personales de mayores de 18 años. Los Gems pasaron a solo lectura el 17 de noviembre de 2026 y desaparecen el 17 de diciembre. OpenAI ha retirado los GPTs personalizados (11 de diciembre de 2026); las skills personales son de planes Business, Enterprise y Edu. En el plan gratuito, lo más parecido son los Proyectos: instrucciones propias y hasta 5 archivos.
 
@@ -655,78 +802,6 @@ ChatGPT skills · https://help.openai.com/articles/20001256
 -->
 
 ---
-title: ¿Qué os gustaría llevaros?
----
-
-<section class="folio prompt">
-  <div>Antes de las demos</div>
-  <h1>Si hoy pudierais llevaros<br>una sola cosa que probar,<br>¿qué sería?</h1>
-  <i class="dado i-ph-dice-five" aria-hidden="true"></i>
-</section>
-
-<!--
-30 s · 🎲 MOMENTO DADO, rápido: una o dos respuestas. Apúntalas mentalmente y, si encaja, conecta alguna con las demos o con el cierre.
-
-Transición: «Vamos a probar dos cosas más con un mismo caso».
--->
-
----
-title: El caso de las demos
----
-
-<section class="folio prompt">
-  <div>Experimentemos juntos · Caso ficticio</div>
-  <h1>Una cooperativa quiere<br>vender cestas de verdura<br>directamente al consumidor.</h1>
-  <p>¿Por dónde empezamos?</p>
-</section>
-
-<!--
-30 s · ⚠️ PROVISIONAL. Caso, herramientas y orden pendientes de verificar.
-
-Es un caso inventado, pero es una pregunta de negocio realista: abrir un canal corto de venta. Para investigar el mercado podríamos usar NotebookLM, como antes. Ahora vamos a buscar zonas y a explorar el territorio.
--->
-
----
-title: Demo 2 · Preguntar a los datos de población
----
-
-<section class="folio demo">
-  <div>Demo 2 de 3 · 3 min</div>
-  <h1>¿En qué zonas buscar clientes?</h1>
-  <dl>
-    <dt>Pregunta</dt><dd>Comparar hogares y población de varias zonas en lenguaje natural</dd>
-    <dt>Herramienta</dt><dd>Asistente de IA conectado a servicios de localización (MCP)</dd>
-    <dt>¿Lo puedes repetir?</dt><dd class="no">Demostración especializada: requiere una cuenta y configuración previa</dd>
-  </dl>
-</section>
-
-<!--
-3 min · ⚠️ PROVISIONAL. Pendiente: verificar qué datos demográficos hay para España, el acceso, el coste y la API key. Prepara una respuesta de referencia para validar el resultado.
-
-Mensaje: el lenguaje natural da acceso a información especializada. Los datos demográficos generan hipótesis, no demanda real.
--->
-
----
-title: Demo 3 · Conversar con un mapa
----
-
-<section class="folio demo">
-  <div>Demo 3 de 3 · 3 min</div>
-  <h1>Conversar con un mapa</h1>
-  <dl>
-    <dt>Pregunta</dt><dd>¿Qué hay cerca? ¿Qué zonas cumplen varias condiciones?</dd>
-    <dt>Herramienta</dt><dd>Mapa web de Almería con capas públicas y un asistente</dd>
-    <dt>¿Lo puedes repetir?</dt><dd class="no">Inspiración: hacerlo en producción requiere profesionales</dd>
-  </dl>
-</section>
-
-<!--
-3 min · ⚠️ PROVISIONAL. Pendiente: elegir las capas, comprobar las capacidades del asistente (arcgis-assistant o Data Explorer), los permisos y si se puede compartir públicamente. Prepara capturas por si falla.
-
-Mensaje: la misma pregunta se puede responder con un SIG convencional. Comprueba siempre la respuesta con un método independiente.
--->
-
----
 title: Bloque 4 · Criterio
 ---
 
@@ -735,7 +810,7 @@ title: Bloque 4 · Criterio
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI, IA generativa y skills</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>

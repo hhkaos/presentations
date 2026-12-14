@@ -194,3 +194,49 @@
 .cuerpo.pines span.pin::after {content:"📍";position:absolute;top:-10px;right:-8px;font-size:14px}
 
 .razones li small {display:block;font-size:20px;font-weight:500;letter-spacing:-.01em;color:#64646a;margin:2px 0 8px}
+
+/* Bloque 1: la IA imita capacidades humanas */
+.imita {display:grid;grid-template-columns:300px 1fr;gap:60px;align-items:center}
+.imita figure {margin:0;height:470px}
+.imita h1 {font-size:52px;margin:6px 0 24px}
+.imita ol {list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.slidev-layout .imita li {margin:0;display:flex;align-items:baseline;gap:14px;font-size:30px}
+.imita li i {font-size:30px;color:#0066c5;align-self:center}
+.imita li strong {font-weight:650;min-width:120px}
+.imita li span {color:#64646a;font-size:24px}
+
+/* Bloque 1: una diapositiva por capacidad */
+.capacidad {display:grid;grid-template-columns:170px 1fr 380px;gap:36px;align-items:center}
+.capacidad figure {margin:0;height:340px}
+.capacidad h1 {display:flex;align-items:center;gap:14px;font-size:64px;margin:4px 0 18px;color:#0066c5}
+.capacidad h1 i {font-size:56px}
+.capacidad ul {list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.slidev-layout .capacidad li {margin:0;line-height:1.2}
+.capacidad li strong {display:block;font-size:25px;font-weight:650;letter-spacing:-.02em}
+.capacidad li small {display:block;font-size:16px;color:#64646a;margin-top:3px}
+.slidev-layout .capacidad p.aviso {margin:22px 0 0;max-width:none;font-size:22px;font-weight:600;color:#0066c5;border-left:4px solid #0066c5;padding-left:14px}
+.capacidad .medios {display:grid;gap:10px;align-content:center}
+.capacidad .medios img,.capacidad .medios video {width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;display:block}
+.capacidad footer {position:absolute;bottom:14px;left:65px;font-size:12px;color:#86868b}
+.capacidad:not(:has(.medios)) {grid-template-columns:220px 1fr}
+.capacidad:not(:has(.medios)) figure {height:400px}
+
+/* Bloque 3: GeoAI con dos imágenes */
+.geo2 {justify-content:flex-start;padding:35px 65px}
+.geo2 h1 {font-size:46px;margin:6px 0 16px}
+.geo2 figure {display:grid;grid-template-columns:1.55fr 1fr;gap:28px;margin:0;align-items:start}
+.geo2 figure > div {display:flex;flex-direction:column;gap:8px}
+.geo2 img.det {height:auto;object-fit:contain;border:none}
+.geo2 img {width:100%;height:330px;object-fit:cover;object-position:center 30%;border:1px solid #d2d2d7}
+.geo2 span {font-size:20px;font-weight:650}
+.geo2 span small {display:block;font-size:12px;font-weight:400;color:#64646a;margin-top:2px}
+
+/* Ajustes de las diapositivas de capacidades */
+.folio.imita > div.texto,.folio.capacidad > div.texto {color:#161617;margin-bottom:0}
+.imita .texto > div:first-child,.capacidad .texto > div:first-child {color:#64646a;margin-bottom:8px}
+.capacidad.con-medios {grid-template-columns:130px 1fr 400px;gap:30px}
+.capacidad.con-medios figure {height:280px}
+.capacidad.con-medios li strong {font-size:22px}
+.capacidad.con-medios li small {font-size:14px}
+.capacidad.con-medios ul {gap:11px}
+.capacidad.con-medios h1 {font-size:56px}
