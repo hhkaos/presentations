@@ -161,37 +161,41 @@ Anuncia el cierre: «Al final de la charla volveré a esta idea».
 
 ---
 title: Sobre mí
-clicks: 4
+clicks: 6
 ---
 
 <section class="folio sobremi">
-  <figure class="foto"><span>Foto pendiente:<br>dando una charla<br><code>public/sobre-mi.jpg</code></span></figure>
+  <figure class="foto" role="img" aria-label="Raúl Jiménez dando una charla"></figure>
   <div class="texto">
     <div>Sobre mí</div>
     <h1>Mi terreno: datos, mapas e IA.</h1>
     <ol class="ruta" v-click="1">
-      <li>Ing. Informático (UGR)</li><li>Autónomo</li><li>Startups</li><li>Pymes</li><li>Esri España</li><li>Esri Inc.</li>
+      <li>Ing. Informático</li><li>Autónomo</li><li>Startups</li><li>Pymes</li><li>Esri</li>
     </ol>
-    <p class="nota" v-click="1">MBA · Esri: software de mapas desde 1969, 5.500 empleados, más de 100 países</p>
-    <article v-click="2"><strong>IA generativa</strong><span>Uso intensivo desde 2023 · formo a compañeros en Esri · charlas en California y Frankfurt</span></article>
-    <article v-click="3"><strong>Agritech</strong><span>Gestioné el programa de startups de Esri España: Hispatec, oSIGris, ASAJA…</span></article>
-    <article v-click="4"><strong>Vuestro terreno</strong><span>El sector agroalimentario. No soy especialista en agronomía: eso lo ponéis vosotros.</span></article>
-    <footer>rauljimenez.info</footer>
+    <p class="nota" v-click="2">Esri: software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar datos geolocalizados<br>5.500 empleados · Más de 100 países</p>
+    <article v-click="3"><strong>IA generativa</strong><span>Uso intensivo desde 2023 · formo a compañeros en Esri · charlas en California y Frankfurt</span></article>
+    <article v-click="4"><strong>Agritech</strong><span>Como responsable de innovación en Esri España, colaboré con empresas del sector como Hispatec, oSIGris o ASAJA</span></article>
+    <article v-click="5"><strong>Vuestro terreno</strong><span>El sector agroalimentario. No soy especialista en agronomía: eso lo ponéis vosotros.</span></article>
+    <footer v-click="6">rauljimenez.info</footer>
   </div>
 </section>
 
 <!--
 1 min · Vivo aquí, en Almería, aunque trabajo en remoto para Estados Unidos.
 
-[click] He tocado todos los palos: empecé como ingeniero informático, trabajé como autónomo, en startups y dirigiendo equipos en pymes, así que conozco vuestra realidad desde dentro. Luego, Esri España y ahora Esri en Estados Unidos. También hice un MBA, porque me interesa la tecnología cuando resuelve problemas de negocio. Esri hace software de mapas y análisis de datos geográficos. Gancho: «¿Os acordáis del mapa del COVID de la Universidad Johns Hopkins, el que veíamos todos en 2020? Se hizo con nuestro software». Usaré herramientas de Esri porque las conozco bien, pero también datos públicos y herramientas de otras empresas. Esto no es una presentación comercial.
+[click] He tocado todos los palos: soy ingeniero informático, he trabajado como autónomo, en startups y dirigiendo equipos en pymes, así que conozco vuestra realidad desde dentro. Hoy trabajo en Esri. También hice un MBA, porque me interesa la tecnología cuando resuelve problemas de negocio.
+
+[click] Esri hace software para trabajar con datos geográficos. Gancho: «¿Os acordáis del mapa del COVID de la Universidad Johns Hopkins, el que veíamos todos en 2020? Se hizo con nuestro software». Usaré herramientas de Esri porque las conozco bien, pero también datos públicos y herramientas de otras empresas. Esto no es una presentación comercial.
 
 [click] En IA no tengo formación reglada. Llevo usando la IA generativa desde 2023, y de forma intensiva desde hace algo más de un año. Hoy formo a compañeros en Esri sobre cómo usarla y doy charlas sobre el tema en California y Frankfurt. Justo lo que os decía antes: me he tenido que formar por mi cuenta.
 
-[click] En Esri España gestioné el programa de startups y trabajé de cerca con empresas que usaban datos para la agricultura de precisión, como Hispatec, aquí en Almería, oSIGris o ASAJA. Sigo en contacto con ese equipo.
+[click] Fui responsable de innovación en Esri España. Entre otras cosas gestionaba el programa de startups, y desde ese puesto tuve relación con empresas del sector que usaban datos para la agricultura de precisión, como Hispatec, aquí en Almería, oSIGris o ASAJA.
 
 [click] Pero no soy agrónomo. Vosotros conocéis el sector mucho mejor que yo. Me encantaría que esta charla sirviera para combinar lo que sabemos cada uno. Voy a centrarme en lo que conozco bien y que importa mucho en un sector tan ligado al territorio: los datos y, sobre todo, los datos geográficos.
 
-Fuentes Esri · ficha oficial (1969, 5.500 empleados): https://www.esri.com/en-us/about/media-relations/fact-sheet · presencia en más de 100 países (nota de prensa de 2022): https://esri.com/about/newsroom/?p=487942 · mapa de Johns Hopkins hecho con ArcGIS: https://coronavirus.jhu.edu/map-faq y https://www.esri.com/about/newsroom/arcuser/johns-hopkins-covid-19-dashboard
+[click] Si queréis saber más de mí, aquí está mi web.
+
+Fuentes Esri · ficha oficial («hundreds of thousands of organizations», 5.500 empleados): https://www.esri.com/en-us/about/media-relations/fact-sheet · más de 100 países (nota de prensa de 2022): https://esri.com/about/newsroom/?p=487942 · mapa de Johns Hopkins hecho con ArcGIS: https://coronavirus.jhu.edu/map-faq y https://www.esri.com/about/newsroom/arcuser/johns-hopkins-covid-19-dashboard
 -->
 
 ---
