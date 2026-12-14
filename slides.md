@@ -830,7 +830,7 @@ clicks: 2
   <div class="pantalla">
     <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-trigo.mp4" autoplay loop muted playsinline></video><p><strong>«¿Cuántos condados (~provincias) produjeron menos trigo en 2022 que en 2017?»</strong><span>Muéstralos en el mapa. Cual fue el que produjo más en 2022. Llévame allí. Qué diferencia hay con respecto a la media de 2022</span></p></div>
     <div :class="{on: $clicks===1}"><iframe v-if="$clicks===1" src="https://www.youtube-nocookie.com/embed/xode5ITR2XQ?autoplay=1&mute=1&rel=0" title="Buscador de gasolineras en España con chat #IA" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p><strong>«Muéstrame todas las gasolineras de Almería capital en el mapa y en una tabla»</strong><span>Buscador de gasolineras de España · Datos públicos · Plantilla Data Explorer, sin programar · Hecho por mí</span></p></div>
-    <div :class="{on: $clicks===2}"><video v-if="$clicks===2" src="/capturas/esri-geoai-cambios.mp4" autoplay loop muted playsinline></video><p><strong>Antes y después: ¿qué ha cambiado?</strong><span>Imágenes de radar de un glaciar · Modelo EO-DINO · ArcGIS Pro</span></p></div>
+    <div :class="{on: $clicks===2}"><video v-if="$clicks===2" src="/capturas/esri-geoai-cambios.mp4" autoplay loop muted playsinline></video><p><strong>Antes y después: identificar qué ha cambiado</strong><span>Imágenes de radar de un glaciar · Podrían ser las canteras de Macael ;P</span></p></div>
   </div>
   <footer>Vídeos: Esri, «What's new in geospatial AI» (noviembre de 2026) · Gasolineras: vídeo propio</footer>
 </section>
