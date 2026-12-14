@@ -346,9 +346,9 @@ clicks: 2
     <figure><Cuerpo on="sentir" /></figure>
   </aside>
   <div class="escenario">
-    <div :class="{on: $clicks===0}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><p><strong>Vigilar el clima del invernadero para anticipar plagas</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
-    <div :class="{on: $clicks===1}"><img src="/capturas/ikos-sensores.jpg" alt="Sensores de Ikos clavados junto a plantas de pimiento" /><p><strong>Medir humedad, salinidad y transpiración junto a la planta</strong><span>Ikos · Almería · <a href="https://ikosadvanced.com" target="_blank">ikosadvanced.com</a></span></p></div>
-    <div :class="{on: $clicks===2}" class="mensaje"><p><strong>El sensor no es IA.</strong><span>La IA está en interpretar lo que mide.</span></p></div>
+    <div :class="{on: $clicks===1}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><p><strong>Vigilar el clima del invernadero para anticipar plagas</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
+    <div :class="{on: $clicks===2}"><img src="/capturas/ikos-sensores.jpg" alt="Sensores de Ikos clavados junto a plantas de pimiento" /><p><strong>Medir humedad, salinidad y transpiración junto a la planta</strong><span>Ikos · Almería · <a href="https://ikosadvanced.com" target="_blank">ikosadvanced.com</a></span></p></div>
+    <div :class="{on: $clicks===0}" class="mensaje"><p><strong>El sensor no es IA.</strong><span>La IA está en interpretar lo que mide.</span></p></div>
   </div>
   <footer>Imágenes: FHAlmería · Portalfruticola</footer>
 </section>
@@ -356,11 +356,11 @@ clicks: 2
 <!--
 1 min · Como la piel: temperatura, humedad, salinidad.
 
-Eurosol, en su finca de Níjar, con Savian Robotics: sensores de humedad, temperatura, luz y CO₂ que intentan anticipar brotes de plagas. Es I+D: «los primeros resultados son prometedores, pero aún queda un largo camino», dicen ellos.
+Empieza por el aviso: un termómetro no es inteligencia artificial. La IA aparece cuando se interpreta lo que mide para avisar o decidir. Con eso en la cabeza, dos ejemplos.
 
-[click] Ikos, almeriense: un dispositivo con varios sensores pegado a la planta que mide salinidad, temperatura, humedad y déficit de presión de vapor.
+[click] Eurosol, en su finca de Níjar, con Savian Robotics: sensores de humedad, temperatura, luz y CO₂ que intentan anticipar brotes de plagas. Es I+D: «los primeros resultados son prometedores, pero aún queda un largo camino», dicen ellos.
 
-[click] Ojo con esto: un termómetro no es inteligencia artificial. La IA aparece cuando se interpreta lo que mide para avisar o decidir. Eso es lo siguiente: pensar.
+[click] Ikos, almeriense: un dispositivo con varios sensores pegado a la planta que mide salinidad, temperatura, humedad y déficit de presión de vapor. Los datos los mide el sensor; lo que hace la plataforma con ellos es lo siguiente: pensar.
 
 Fuentes:
 Eurosol · https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura
@@ -369,36 +369,32 @@ Ikos · https://www.portalfruticola.com/noticias/2023/05/10/tecnologia-de-ultima
 
 ---
 title: Pensar
-clicks: 4
+clicks: 3
 ---
 
-<section class="folio capacidad con-medios">
-  <figure><Cuerpo on="pensar" /></figure>
-  <div class="texto">
+<section class="folio cap-medio">
+  <aside>
     <div>Capacidades · 3 de 5</div>
-    <h1><i class="i-ph-brain"></i>Pensar</h1>
-    <ul>
-      <li v-click="1"><strong>Avisar del riesgo de oídio</strong><small>POMIX · Ikos · 📍 Las Palmerillas</small></li>
-      <li v-click="2"><strong>Estimar la producción de cada planta</strong><small>Grodi · Vega 11</small></li>
-      <li v-click="3"><strong>Planificar el trabajo en la central</strong><small>CASI y CIT COEXPHAL · Proyecto anunciado en 2026</small></li>
-      <li v-click="4"><strong>Regar con modelos predictivos</strong><small>LIFE ACCLIMATE · UAL · Objetivo: −25 % de agua</small></li>
-    </ul>
+    <h1><i class="i-ph-brain" aria-hidden="true"></i>Pensar</h1>
+    <figure><Cuerpo on="pensar" /></figure>
+  </aside>
+  <div class="escenario">
+    <div :class="{on: $clicks===0}"><img src="/capturas/pomix-oidio.jpg" alt="Hoja de calabacín con oídio" /><p><strong>Avisar del riesgo de oídio</strong><span>POMIX · Ikos · Las Palmerillas · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
+    <div :class="{on: $clicks===1}"><img src="/capturas/grodi-tablet.jpg" alt="Tablet con datos de calibre y producción por planta" /><p><strong>Estimar la producción de cada planta</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
+    <div :class="{on: $clicks===2}" class="contener"><img src="/capturas/casi-proyecto.jpg" alt="Infografía del proyecto de I+D de CASI para planificar la central con IA" /><p><strong>Planificar el trabajo en la central</strong><span>CASI y CIT COEXPHAL · Proyecto anunciado · <a href="https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/" target="_blank">casi.es</a></span></p></div>
+    <div :class="{on: $clicks===3}"><img src="/capturas/life-acclimate.jpg" alt="Trabajos en invernadero del proyecto LIFE ACCLIMATE" /><p><strong>Regar con modelos predictivos</strong><span>LIFE ACCLIMATE · UAL · Objetivo: −25 % de agua · <a href="https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-resiliencia-ante-condiciones-cambiantes-provocadas-por-cambio-climatico.html" target="_blank">interempresas.net</a></span></p></div>
   </div>
-  <div class="medios">
-    <img v-click="2" src="/capturas/grodi-tablet.jpg" alt="Tablet con datos de calibre y producción por planta" />
-    <img v-click="2" src="/capturas/ar-informe.jpg" alt="Informe de detecciones y prescripción en las gafas de realidad aumentada" />
-  </div>
-  <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur</footer>
+  <footer>Imágenes: Plataforma Tierra (CC BY 4.0) · Cámaras Andalucía · CASI · Interempresas</footer>
 </section>
 
 <!--
 2 min · Predecir, decidir, planificar. Es lo que convierte lo que se ve y se siente en una recomendación.
 
-[click] POMIX, de Ikos: con la temperatura y la humedad del invernadero avisa de cuándo hay condiciones para el oídio. En el calabacín de Las Palmerillas, el aviso coincidió con la aparición real de la enfermedad. No hay cifra de acierto todavía.
+POMIX, de Ikos: con la temperatura y la humedad del invernadero avisa de cuándo hay condiciones para el oídio. En el calabacín de Las Palmerillas, el aviso coincidió con la aparición real de la enfermedad. No hay cifra de acierto todavía.
 
-[click] Grodi otra vez: con lo que ve, estima el calibre y la producción de cada planta. Y las gafas de AR-Entomozoom no solo ven la plaga: proponen el tratamiento. Ver y pensar van juntos.
+[click] Grodi otra vez: con lo que ve, estima el calibre y la producción de cada planta. Lo mismo con AR-Entomozoom: además de reconocer la plaga, propone el tratamiento. Ver y pensar van juntos.
 
-[click] CASI y CIT COEXPHAL anunciaron un proyecto para usar IA en la planificación de tareas de la central. La noticia anuncia objetivos; no hay resultados todavía.
+[click] CASI y CIT COEXPHAL anunciaron un proyecto para usar IA en la planificación de tareas de la central. La noticia anuncia objetivos; no hay resultados todavía. Curiosidad: la infografía que publicó CASI está hecha con NotebookLM (lleva su marca abajo a la derecha). La misma herramienta que veremos en la demo.
 
 [click] LIFE ACCLIMATE, coordinado por la UAL: modelos predictivos para el riego y la fertirrigación. Su objetivo es ahorrar un 25 % de agua: es un objetivo, no un resultado medido.
 
