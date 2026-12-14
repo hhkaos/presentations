@@ -246,7 +246,7 @@ clicks: 3
 <section class="folio prompt">
   <div>Bloque 1 · Capacidades</div>
   <h1 style="font-size:3.2rem">No os traigo un catálogo de casos.<br><span v-click="1">Os traigo un mapa</span> <span v-click="2">(mental)</span></h1>
-  <p v-click="3">Para que cada uno busque lo que le interesa.</p>
+  <p v-click="3">Para ordenar capacidades y aplicaciones.<br>Y saber por dónde tirar cuando queráis profundizar.</p>
 </section>
 
 <!--
@@ -256,7 +256,7 @@ clicks: 3
 
 [click] Un mapa mental: algo que os quede en la cabeza y os sirva para situar cualquier caso nuevo que veáis.
 
-[click] Y después, una herramienta para investigar por vuestra cuenta lo que os interese.
+[click] El objetivo es poner estructura a las ideas: cualquier aplicación que veáis cae en una capacidad (ver, sentir, pensar, hablar, actuar). Y cuando queráis profundizar, el mapa os dice por dónde buscar: «¿qué hay de visión artificial para plagas?», «¿qué sensores…?». Para eso, al final del bloque, la herramienta de investigación.
 -->
 
 ---
