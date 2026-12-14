@@ -412,3 +412,8 @@
 .cap-medio h1 i {font-size:32px}
 .cap-medio aside > div {text-align:center}
 .cap-medio h1 {justify-content:center}
+.local .remate {margin-top:26px;font-size:40px;font-weight:650;letter-spacing:-.04em;color:#0066c5}
+.local.fuentes {padding-top:40px;padding-bottom:36px}
+.local.fuentes h1 {font-size:56px}
+.local.fuentes article {margin-top:14px;padding-top:12px}
+.local.fuentes .remate {margin-top:20px;font-size:36px}
