@@ -333,7 +333,9 @@ clicks: 3
 
 [click] En informática se dice desde hace décadas: «garbage in, garbage out», basura entra, basura sale. Si los datos son malos, el resultado será malo, por muy avanzada que sea la IA.
 
-[click] Y en la IA generativa hay algo más: el contexto. Si le preguntas algo sin darle información (documentos, datos, para qué lo quieres), rellena los huecos con lo que le parece más probable, y lo dice con la misma seguridad que si fuera cierto. Por eso en la demo le dábamos fuentes: responde sobre ellas y te cita de dónde lo saca. Vamos a ver qué datos tenéis ya.
+Antes del clic, la broma: «¿Sabéis qué es lo que peor se le da decir a la IA generativa?». Pausa, deja que alguien conteste. «"No lo sé"».
+
+[click] Y por eso: sin contexto, se lo inventa. En la IA generativa hay algo más que los datos: el contexto. Si le preguntas algo sin darle información (documentos, datos, para qué lo quieres), rellena los huecos con lo que le parece más probable, y lo dice con la misma seguridad que si fuera cierto. Por eso en la demo le dábamos fuentes: responde sobre ellas y te cita de dónde lo saca. Vamos a ver qué datos tenéis ya.
 -->
 
 ---
