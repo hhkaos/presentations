@@ -275,3 +275,20 @@
 .slidev-layout .cap-medio .escenario ul.leyenda li {margin:0;color:white;font-size:14px;line-height:1.2;display:flex;align-items:center;gap:8px}
 .cap-medio .escenario ul.leyenda li::before {content:"";width:14px;height:10px;background:var(--c)}
 .cap-medio .escenario .etiqueta {position:absolute;top:14px;left:14px;padding:6px 12px;border-radius:999px;background:white;color:#c2410c;font-size:16px;font-weight:650;letter-spacing:-.01em;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+
+/* Mapa completo: capacidad × cadena de valor */
+.tabla-cap {padding:22px 44px 30px 54px;justify-content:flex-start}
+.folio.tabla-cap > div:first-child {margin-bottom:2px;font-size:16px}
+.tabla-cap h1 {font-size:28px;margin:0 0 8px}
+.tabla-cap .rejilla {display:grid;grid-template-columns:112px repeat(4,minmax(0,1fr));gap:4px 7px;align-items:stretch}
+.tabla-cap .rejilla > b {font-size:13px;font-weight:650;color:#0066c5;border-bottom:2px solid #0066c5;padding-bottom:3px}
+.tabla-cap .rejilla > strong {display:flex;align-items:center;gap:6px;font-size:16px;font-weight:650;color:#0066c5}
+.tabla-cap .rejilla > strong i {font-size:22px;flex-shrink:0}
+.slidev-layout .tabla-cap .rejilla > p {margin:0;display:flex;flex-direction:column;gap:3px;font-size:11.5px;line-height:1.15;letter-spacing:-.01em;color:#161617;font-weight:600}
+.tabla-cap .rejilla span {background:#f2f6fb;border-left:3px solid #0066c5;padding:3px 6px;border-radius:2px}
+.tabla-cap .rejilla span small {display:block;font-weight:400;color:#55555b;font-size:10px;margin-top:0}
+.tabla-cap .rejilla span.idea {background:none;border:1px dashed #8a9bb0;border-left:3px dashed #8a9bb0;color:#3a3a40}
+.tabla-cap .rejilla em {color:#a8a8ae;font-style:normal;font-size:16px;padding-left:6px}
+.tabla-cap footer {position:absolute;right:44px;bottom:10px;display:flex;gap:12px;font-size:12px;color:#55555b}
+.tabla-cap footer span {padding:2px 8px;border-left:3px solid #0066c5;background:#f2f6fb}
+.tabla-cap footer span.idea {background:none;border:1px dashed #8a9bb0;border-left:3px dashed #8a9bb0}

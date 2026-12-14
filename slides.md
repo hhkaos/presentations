@@ -462,35 +462,44 @@ UAL robot recolector · https://ingmec.ual.es/ojs/index.php/RBVM25/article/view/
 
 ---
 title: El mapa completo
-clicks: 1
+clicks: 3
 ---
 
-<section class="folio cuerpo" :class="{pines: $clicks >= 1}">
-  <div>Bloque 1 · Capacidades · Casos de Almería</div>
+<section class="folio tabla-cap">
+  <div>Bloque 1 · Capacidades × cadena de valor</div>
   <h1>El mapa completo.</h1>
-  <ol>
-    <li><p><span class="pin">Contar y clasificar frutos<small>Grodi · Vega 11</small></span><span class="pin">Contar insectos en trampas<small>AgriSens</small></span></p><b><i class="i-ph-eye"></i>Percibir</b><p><span>Reconocer insectos<small>AR-Entomozoom</small></span><span>Clasificar tomates<small>CASI · Icoel y Tomra</small></span><span>Cultivos desde el satélite<small>Aguilar et al. · UAL</small></span></p></li>
-    <li><p><span class="pin">Avisar del oídio<small>POMIX · Ikos</small></span><span>Anticipar plagas con sensores<small>Eurosol y Savian</small></span></p><b><i class="i-ph-brain"></i>Pensar</b><p><span>Planificar la central<small>CASI y CIT COEXPHAL</small></span><span class="pin">Ajustar riego y abono<small>Plataforma Tierra · UAL</small></span></p></li>
-    <li><p><span>Cuaderno de campo por WhatsApp<small>Hispatec · Margaret</small></span></p><b><i class="i-ph-chat-circle-text"></i>Comunicar</b><p><span>Diagnosticar plagas conversando<small>Agualytics</small></span><span>Atender clientes por WhatsApp<small>ManyContacts</small></span></p></li>
-    <li><p><span>Pulverizar la dosis justa<small>UAL</small></span></p><b><i class="i-ph-hand-grabbing"></i>Actuar</b><p><span>Recolectar tomates<small>UAL · Investigación</small></span></p></li>
-    <li class="apagado"><p><span>Insectos por el sonido<small>En investigación · Sin casos locales</small></span></p><b><i class="i-ph-ear"></i>Oír · Oler</b><p><span>Madurez por el olor<small>En investigación · Sin casos locales</small></span></p></li>
-  </ol>
-  <footer v-click="1"><i class="i-ph-map-pin"></i>Probado en Las Palmerillas (Cajamar), El Ejido</footer>
+  <div class="rejilla">
+    <b></b><b>Producción</b><b v-click="1">Central y transformación</b><b v-click="2">Logística</b><b v-click="3">Comercialización</b>
+    <strong><i class="i-ph-eye" aria-hidden="true"></i>Percibir</strong><p><span>Contar y clasificar frutos<small>Grodi</small></span><span>Contar insectos en trampas<small>AgriSens</small></span></p><p v-click="1"><span>Clasificar por color, tamaño y calidad<small>Vicasol</small></span><span>Evaluar la aceituna al llegar a la almazara<small>Va_Olives · Jaén</small></span></p><p v-click="2"><span class="idea">Vigilar carga y frío con cámaras y sensores<small>Idea</small></span></p><p v-click="3"><span>Leer albaranes y pedidos en papel o PDF<small>Hispatec · Anunciado</small></span></p>
+    <strong><i class="i-ph-brain" aria-hidden="true"></i>Pensar</strong><p><span>Ajustar riego y abono<small>Plataforma Tierra y UAL</small></span><span>Avisar del oídio<small>POMIX · Ikos</small></span></p><p v-click="1"><span>Ordenar la fabricación de pedidos<small>Hispatec · Anunciado</small></span><span>Planificar la central<small>CASI · Proyecto</small></span></p><p v-click="2"><span class="idea">Rutas de reparto<small>Idea</small></span><span class="idea">Dónde abrir un almacén<small>Idea</small></span></p><p v-click="3"><span>Ajustar el pedido de fresco a la venta<small>Plusfresc · 12.000 kg salvados</small></span></p>
+    <strong><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Comunicar</strong><p><span>Cuaderno de campo por WhatsApp<small>Hispatec</small></span><span>Diagnosticar plagas conversando<small>Agualytics</small></span></p><p v-click="1"><span class="idea">Resumir normas y fichas técnicas<small>Idea</small></span></p><p v-click="2"><span class="idea">Avisar al cliente de una incidencia<small>Idea</small></span></p><p v-click="3"><span>Atender clientes por WhatsApp<small>ManyContacts</small></span><span class="idea">Traducir fichas para exportar<small>Idea</small></span></p>
+    <strong><i class="i-ph-hand-grabbing" aria-hidden="true"></i>Actuar</strong><p><span>Pulverizar la dosis justa<small>UAL</small></span><span>Recolectar tomates<small>UAL · Investigación</small></span></p><p v-click="1"><span>Mover cajas y paletizar<small>Vicasol</small></span><span>Despaletizar con un robot humanoide<small>La Palma · Granada</small></span></p><p v-click="2"><em>—</em></p><p v-click="3"><em>—</em></p>
+  </div>
+  <footer><span class="caso">Caso real</span><span class="idea">Idea para una pyme</span></footer>
 </section>
 
 <!--
-1 min 30 s · El mapa completo. No hace falta recordar los nombres de las empresas: lo importante es la pregunta. ¿Qué necesito: ojos u oídos, cabeza, voz o manos?
+2 min · El mapa completo. Hasta ahora casi todo era del invernadero: la primera columna. Pero la cadena sigue.
 
-Y lo que falta: oír y oler. Hay investigación (detectar insectos por el sonido, narices electrónicas para la madurez), pero no he encontrado casos aquí.
+[click] La central y la industria: Vicasol clasifica tomate y pepino por color, tamaño y calidad con IA, y mueve las cajas con vehículos sin conductor y un paletizador. En Jaén, el proyecto Va_Olives probó en la cooperativa San Sebastián, de La Guardia, un sistema de visión que evalúa la aceituna al llegar a la almazara (es de 2018: esto no es nuevo). Hispatec ha anunciado asistentes que ordenan la fabricación de pedidos y leen albaranes. Y en Carchuna (Granada), la cooperativa La Palma enseñó un robot humanoide que despaletiza cajas de 17 kilos.
 
-🎲 «¿Dónde os gustaría tener unos ojos, una nariz o unas manos que no se cansan?».
+[click] La logística: aquí no he encontrado casos locales documentados. Las grandes ferias dicen que la IA ya se usa para prever demanda y coordinar rutas, pero no os puedo poner un nombre de aquí con fuente. Así que son ideas: rutas de reparto, vigilar la cadena de frío, y elegir dónde abrir un almacén, que es justo lo que veremos con mapas en el bloque 3.
 
-[click] Y casi la mitad de lo que veis se ha probado aquí al lado: en Las Palmerillas, la estación experimental de Cajamar en El Ejido. No hay que irse a Silicon Valley.
+[click] La comercialización: Plusfresc, una cadena de supermercados, ajusta con IA el pedido de fresco a la venta real y dice haber salvado 12.000 kilos de producto. ManyContacts para atender clientes por WhatsApp. Y cosas que cualquiera puede hacer mañana con un asistente gratuito: traducir una ficha de producto, preparar una respuesta a un cliente.
 
-Fuentes: en las notas de cada capacidad. Además:
-Biyectiva y UAL (otro caso de «Percibir») · https://biyectiva.com/2026/07/23/sistema-de-ia-para-la-deteccion-autonoma-de-plagas-en-invernaderos-universidad-de-almeria/
+Fijaos en los huecos y en las ideas con borde discontinuo: ahí no hay que esperar a un robot ni a un proyecto europeo. Ahí está la oportunidad para una pyme.
+
+🎲 «¿En qué casilla estáis vosotros? ¿Qué pondríais en ella?».
+
+Fuentes:
+Vicasol · https://www.aenverde.es/un-vistazo-a-la-transformacion-digital-del-campo-almeriense
+Va_Olives (2018) · https://www.agronewscastillayleon.com/desarrollan-un-sistema-de-vision-artificial-para-la-clasificacion-de-la-aceituna-y-la-mejora-de-la
+Hispatec Margaret Planner y Documents (anunciado, sept. 2026) · https://ecomercioagrario.com/hispatec-lleva-la-inteligencia-artificial-a-las-tareas-diarias-de-las-empresas-hortofruticolas/
+La Palma, robot Rafi · https://www.hortidaily.es/article/9902119/la-falta-de-mano-de-obra-acelera-la-robotizacion-del-invernadero-mediterraneo/
+Plusfresc (Alimarket, 28/09/2026) · https://www.alimarket.es/alimentacion/noticia/431746/plusfresc-salva-12-000-kg-de-producto-fresco-con-un-sistema-de-aprovisionamiento-basado-en-ia
+Tendencias de logística (Fruit Logistica Trend Report 2026) · https://www.diarioelcanal.com/la-ia-comienza-a-ser-una-realidad-en-todas-las-fases-de-la-cadena-de-valor-hortofruticola/
+Resto: en las notas de cada capacidad.
 -->
-
 ---
 title: Demo 1 · Investigar casos de uso
 clicks: 1
