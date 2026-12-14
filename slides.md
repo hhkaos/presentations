@@ -125,8 +125,8 @@ clicks: 1
 
 <section class="folio prompt">
   <div>Y no solo los titulares</div>
-  <h1>¿Habéis pillado a ChatGPT<br>en un error sobre algo<br>que domináis?</h1>
-  <p v-click="1">Si no sabes del tema, todo suena bien.</p>
+  <h1>¿Habéis pillado a ChatGPT<br>equivocándose sobre algo<br>que domináis?</h1>
+  <p v-click="1">Si no sabes del tema... todo suena bien.</p>
 </section>
 
 <!--
@@ -142,10 +142,10 @@ clicks: 2
 
 <section class="folio prompt ecuacion">
   <div>Mi consejo</div>
-  <h1>Para que no te la cuelen:</h1>
+  <h1>Para que no nos la cuelen:</h1>
   <ol class="acciones">
-    <li v-click="1"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Fórmate</strong><span>Lo básico de la IA,<br>no solo de la generativa:<br>posibilidades, límites y riesgos</span></li>
-    <li v-click="2"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Rodéate de profesionales</strong><span>Con experiencia en IA<br>o en cualquier otra área</span></li>
+    <li v-click="1"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Formación</strong><span>Lo básico de la IA,<br>no solo de la generativa:<br>posibilidades, límites y riesgos</span></li>
+    <li v-click="2"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Rodearse de profesionales</strong><span>Con experiencia en IA<br>y en cualquier otra área</span></li>
   </ol>
 </section>
 
@@ -169,12 +169,12 @@ clicks: 6
 <section class="folio sobremi">
   <figure class="foto" role="img" aria-label="Raúl Jiménez dando una charla"></figure>
   <div class="texto">
-    <div>Sobre mí</div>
-    <h1>Mi terreno: datos, mapas e IA.</h1>
+    <div>Mi experiencia <small style="font-size:0.9rem; color:#aaa;margin-left:.5rem;">| Últimos 12 años</small></div>
+    <h1>Datos, mapas e IA</h1>
     <ol class="ruta" v-click="1">
       <li>Ing. Informático</li><li>Autónomo</li><li>Startups</li><li>Pymes</li><li>Esri</li>
     </ol>
-    <p class="nota" v-click="2">Esri: software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar datos geolocalizados<br>5.500 empleados · Más de 100 países</p>
+    <p class="nota" v-click="2">Esri: producimos software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar datos geolocalizados<br>5.500 empleados · Más de 100 países</p>
     <article v-click="3"><strong>IA generativa</strong><span>Uso intensivo desde 2023 · formo a compañeros en Esri · charlas en California y Frankfurt</span></article>
     <article v-click="4"><strong>Agritech</strong><span>Como responsable de innovación en Esri España, colaboré con empresas del sector como Hispatec, oSIGris o ASAJA</span></article>
     <article v-click="5"><strong>Vuestro terreno</strong><span>El sector agroalimentario. No soy especialista en agronomía: eso lo ponéis vosotros.</span></article>
