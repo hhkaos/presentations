@@ -256,18 +256,36 @@ clicks: 1
 
 ---
 title: Demo 1 · Investigar casos de uso
+clicks: 1
 ---
 
 <section class="folio demo">
   <div>Demo 1) Investigar con IA</div>
   <h1>Gemini Notebook</h1>
   <p><a href="https://notebook.google/">notebook.google</a></p>
+  <ul class="usos" v-click="1">
+    <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos de uso</strong><span>¿Quién usa ya IA en mi sector?</span></li>
+    <li><i class="i-ph-certificate" aria-hidden="true"></i><strong>Certificaciones</strong><span>¿Qué me piden GlobalG.A.P. o ecológico?</span></li>
+    <li><i class="i-ph-globe-hemisphere-west" aria-hidden="true"></i><strong>Mercados</strong><span>¿Qué se exporta, adónde y quién compite?</span></li>
+    <li><i class="i-ph-coins" aria-hidden="true"></i><strong>Ayudas</strong><span>¿Cumplo los requisitos de esta convocatoria?</span></li>
+    <li><i class="i-ph-handshake" aria-hidden="true"></i><strong>Proveedores</strong><span>Comparar fichas técnicas y ofertas</span></li>
+    <li><i class="i-ph-graduation-cap" aria-hidden="true"></i><strong>Estudiar</strong><span>Temario, apuntes o un proyecto de FP</span></li>
+  </ul>
 </section>
 
 <!--
 4 min · ⚠️ PROVISIONAL. Pendiente: elegir las fuentes públicas del cuaderno, comprobar las funciones y límites actuales de NotebookLM, preparar dos preguntas y grabar una copia en vídeo por si falla la conexión.
 
 Guion: «Así preparé yo esta parte de la charla». Enseña las fuentes cargadas (noticias, informes y webs públicas). Haz la pregunta en directo. Abre una cita y comprueba que dice lo que afirma la respuesta. Busca a propósito una afirmación sin respaldo o una cifra que convenga comprobar.
+
+[click] Para qué os puede servir. La idea es la misma en todos los casos: cargáis documentos públicos y fiables y le preguntáis a ellos, no a internet en general.
+- Casos de uso: noticias, informes sectoriales, webs de empresas.
+- Certificaciones: el pliego o la norma de GlobalG.A.P., IFS, BRCGS o del reglamento de producción ecológica. «¿Qué tengo que registrar?», «¿Qué cambia respecto a la versión anterior?».
+- Mercados: informes de ICEX, estadísticas de comercio exterior, estudios del observatorio de precios.
+- Ayudas: el texto de la convocatoria (BOE, BOJA). «¿Cumplo los requisitos?», «¿Qué documentación piden?». El plazo y los requisitos, comprobadlos siempre en el texto oficial.
+- Proveedores: fichas técnicas y ofertas de varios proveedores para compararlas.
+- Estudiar (pensando en los estudiantes de FP): temario, apuntes, documentación de un proyecto.
+Pregunta a la sala si da tiempo: «¿Para qué lo usaríais vosotros?».
 
 Mensaje: vosotros podéis hacer lo mismo con lo que os interese: vuestro cultivo, vuestro mercado o un proveedor. La IA apoyada en fuentes ayuda a investigar, pero no garantiza conclusiones correctas: la cita hay que abrirla. No subáis documentos internos o confidenciales.
 -->
