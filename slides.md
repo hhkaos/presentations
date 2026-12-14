@@ -860,7 +860,7 @@ clicks: 1
 <section class="folio recurso">
   <div class="texto">
     <div>Bloque 3 · Recurso</div>
-    <h1>Los datos, para que juguéis.</h1>
+    <h1>Algunos datos<br>Por si queréis jugar.</h1>
     <p class="sub">Un mapa con datos públicos de Almería, gratis y sin registrarse.</p>
     <ul>
       <li><i class="i-ph-drop" aria-hidden="true"></i>Nitratos en el agua</li>
@@ -868,7 +868,7 @@ clicks: 1
       <li><i class="i-ph-map-trifold" aria-hidden="true"></i>Usos del suelo y satélite</li>
       <li><i class="i-ph-users-three" aria-hidden="true"></i>Población y comercios</li>
     </ul>
-    <p class="remate" v-click="1">Con estos datos y los vuestros, una app como la de las gasolineras. Sin programar.</p>
+    <p class="remate" v-click="1">Con estos datos + los vuestros + IA imagina lo que podríais hacer... 🤔</p>
     <a class="abrir" href="https://www.arcgis.com/apps/mapviewer/index.html?webmap=c3cde22e6d2d48429c5910499bae041b" target="_blank"><i class="i-ph-arrow-square-out" aria-hidden="true"></i>Abrir el mapa</a>
   </div>
   <figure>
@@ -912,7 +912,7 @@ title: ¿Qué os frena?
 
 <section class="folio prompt">
   <div>Bloque 4 · Criterio</div>
-  <h1>¿Qué es lo que más<br>os frena o inquieta<br>a la hora de usar IA?</h1>
+  <h1>¿Hay algo que os<br>frene u os inquiete<br>a la hora de usar IA?</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
 
@@ -931,10 +931,10 @@ clicks: 4
   <div>Bloque 4 · Criterio</div>
   <h1>Experimentar con cabeza</h1>
   <ul>
-    <li v-click="1"><i class="i-ph-lock-key" aria-hidden="true"></i>Privacidad<small>Nada de datos personales ni sensibles sin evaluar antes</small></li>
-    <li v-click="2"><i class="i-ph-shield-check" aria-hidden="true"></i>Permisos<small>Cuidado con dar acceso a correo o sistemas</small></li>
-    <li v-click="3"><i class="i-ph-check-circle" aria-hidden="true"></i>Verificación<small>Puede inventar o calcular mal</small></li>
-    <li v-click="4"><i class="i-ph-handshake" aria-hidden="true"></i>Profesionales<small>Un prototipo no está listo para producción</small></li>
+    <li v-click="1"><i class="i-ph-lock-key" aria-hidden="true"></i>Privacidad<small>Mucho cuidado con dónde envías los datos personales, y/o sensibles</small></li>
+    <li v-click="2"><i class="i-ph-shield-check" aria-hidden="true"></i>Permisos<small>Da los mínimos privilegios posibles (a correos, PC, etc). Prueba en entornos seguros</small></li>
+    <li v-click="3"><i class="i-ph-check-circle" aria-hidden="true"></i>Verificación<small>Desconfía proporcionalmente a la importancia. La IA se equivoca (aunque sea convincente)</small></li>
+    <li v-click="4"><i class="i-ph-handshake" aria-hidden="true"></i>Profesionales<small>Prototipa tus ideas, pero confían en profesionales para las cosas serias</small></li>
   </ul>
 </section>
 
