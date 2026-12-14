@@ -789,9 +789,9 @@ clicks: 2
   <div>Bloque 3 · GeoAI · Inteligencia artificial aplicada a datos y mapas geo</div>
   <ul class="pestanas"><li :class="{on: $clicks===0}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Preguntar a un mapa</li><li :class="{on: $clicks===1}"><i class="i-ph-gas-pump" aria-hidden="true"></i>Buscador de gasolineras</li><li :class="{on: $clicks===2}"><i class="i-ph-arrows-left-right" aria-hidden="true"></i>Detectar cambios</li></ul>
   <div class="pantalla">
-    <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-trigo.mp4" autoplay loop muted playsinline></video><p><strong>«¿Cuántos condados (~provincias) produjeron menos trigo en 2022 que en 2017?»</strong><span>Muéstralos en el mapa. Cual fue el que produjo más en 2022. Llévame allí. Qué diferencia hay con respecto a la media de 2022</span></p></div>
+    <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-trigo.mp4" autoplay loop muted playsinline controls title="Doble clic: pantalla completa" @dblclick="$event.target.requestFullscreen()"></video><p><strong>«¿Cuántos condados (~provincias) produjeron menos trigo en 2022 que en 2017?»</strong><span>Muéstralos en el mapa. Cual fue el que produjo más en 2022. Llévame allí. Qué diferencia hay con respecto a la media de 2022</span></p></div>
     <div :class="{on: $clicks===1}"><iframe v-if="$clicks===1" src="https://www.youtube-nocookie.com/embed/xode5ITR2XQ?autoplay=1&mute=1&rel=0" title="Buscador de gasolineras en España con chat #IA" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p><strong>«Muéstrame todas las gasolineras de Almería capital en el mapa y en una tabla»</strong><span>Buscador de gasolineras de España · Datos públicos · Plantilla Data Explorer, sin programar · Hecho por mí</span></p></div>
-    <div :class="{on: $clicks===2}"><video v-if="$clicks===2" src="/capturas/esri-geoai-cambios.mp4" autoplay loop muted playsinline></video><p><strong>Antes y después: identificar qué ha cambiado</strong><span>Imágenes de radar de un glaciar · Podrían ser las canteras de Macael ;P</span></p></div>
+    <div :class="{on: $clicks===2}"><video v-if="$clicks===2" src="/capturas/esri-geoai-cambios.mp4" autoplay loop muted playsinline controls title="Doble clic: pantalla completa" @dblclick="$event.target.requestFullscreen()"></video><p><strong>Antes y después: identificar qué ha cambiado</strong><span>Imágenes de radar de un glaciar · Podrían ser las canteras de Macael ;P</span></p></div>
   </div>
   <footer>Vídeos: Esri, «What's new in geospatial AI» (noviembre de 2026) · Gasolineras: vídeo propio</footer>
 </section>
@@ -809,6 +809,8 @@ Vídeo · https://www.youtube.com/watch?v=xode5ITR2XQ (necesita conexión a inte
 [click] Detectar cambios: compara imágenes de dos fechas y señala lo que ha cambiado, no píxel a píxel sino por su significado. El ejemplo son glaciares con radar; aquí podrían ser invernaderos nuevos o abandonados, o daños tras una DANA o un temporal.
 
 Ojo: todo esto requiere licencias de ArcGIS, y lo que está en beta puede cambiar. Lo importante no es la herramienta, sino la idea: preguntarle a los datos en vuestro idioma. Y lo de siempre: la respuesta hay que comprobarla.
+
+Pantalla completa: doble clic sobre el vídeo (o el botón ⛶ de los controles, que aparecen al pasar el ratón). Esc para salir y seguir con las flechas.
 
 Fuente · https://www.esri.com/arcgis-blog/products/arcgis/geoai/whats-new-in-geospatial-ai-november-2026
 -->
