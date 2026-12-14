@@ -306,3 +306,10 @@
 /* «Y tú, mañana»: remate bajo la lista */
 .imita.tu {grid-template-rows:auto 1fr auto}
 .imita.tu .remate {grid-column:1 / -1;margin:6px 0 0;font-size:24px;font-weight:600;color:#0066c5;text-align:center}
+
+/* Un mapa, dos caminos */
+.caminos ol {list-style:none;margin:34px 0 0;padding:0;display:flex;gap:28px}
+.caminos li {flex:1;max-width:440px;display:grid;grid-template-columns:auto 1fr;column-gap:16px;padding:20px 24px;border:1px solid #33343a;border-radius:12px;background:#141518}
+.caminos li b {grid-row:1 / 3;font-size:40px;line-height:1;color:#99ccff;font-weight:500}
+.caminos li strong {font-size:28px;color:white;font-weight:650}
+.caminos li span {font-size:19px;color:#aaaab1;line-height:1.3;margin-top:4px}

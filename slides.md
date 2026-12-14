@@ -235,41 +235,20 @@ title: Bloque 1 · Capacidades
 </section>
 
 <!--
-5 s · Empezamos por los casos.
+5 s · Empezamos por las capacidades: qué sabe hacer la IA.
 -->
 
 ---
-title: Un mapa, no un catálogo
-clicks: 3
----
-
-<section class="folio prompt">
-  <div>Bloque 1 · Capacidades</div>
-  <h1 style="font-size:3.2rem">Esto no es un catálogo exhaustivo.<br><span v-click="1">Os traigo un mapa</span> <span v-click="2">(mental)</span></h1>
-  <p v-click="3">Para ordenar capacidades y aplicaciones.<br>Y saber por dónde tirar cuando queráis profundizar.</p>
-</section>
-
-<!--
-30 s · Casos de uso hay cientos, están grabados en vídeo y caducan cada pocos meses. Veréis ejemplos, pero son eso: ejemplos, elegidos para que se entienda cada capacidad en distintas partes de la cadena.
-
-[click] Lo que os quiero dar es una forma de ordenarlos.
-
-[click] Un mapa mental: algo que os quede en la cabeza y os sirva para situar cualquier caso nuevo que veáis.
-
-[click] El objetivo es poner estructura a las ideas: cualquier aplicación que veáis cae en una capacidad (percibir, pensar, comunicar, actuar). Y cuando queráis profundizar, el mapa os dice por dónde buscar: «¿qué hay de visión artificial para plagas?», «¿qué sensores…?». Para eso, al final del bloque, la herramienta de investigación.
--->
-
----
-title: Con la IA tratamos de imitar las capacidades humanas
-clicks: 5
+title: Con la IA imitamos capacidades humanas, o las potenciamos
+clicks: 6
 ---
 
 <section class="folio imita">
   <header>
     <div>Bloque 1 · Capacidades</div>
-    <h1>Con la IA tratamos de imitar las capacidades humanas.</h1>
+    <h1>Con la IA imitamos capacidades humanas<span v-click="6"><br>… o las potenciamos.</span></h1>
   </header>
-  <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
+  <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
   <ol>
     <li :class="{activa: $clicks===1, borrosa: $clicks<1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Percibir</strong><span>Ver, oír y sentir: detectar objetos · reconocer voces · leer sensores</span></li>
     <li :class="{activa: $clicks===2, borrosa: $clicks<2}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Predecir · recomendar · decidir · planificar</span></li>
@@ -294,7 +273,33 @@ clicks: 5
 
 Una regla para no liarse: ¿qué hay ahí? → percibir. ¿Qué va a pasar o qué hago? → pensar. ¿Cómo lo cuento o lo entiendo? → comunicar. ¿Lo hago? → actuar. Los sistemas reales encadenan varias: Grodi ve el fruto y estima la producción.
 
-Hay más (emociones, por ejemplo el análisis de sentimiento en reseñas), pero con estas cuatro os situáis. Vamos una por una, con casos de aquí.
+Hay más (emociones, por ejemplo el análisis de sentimiento en reseñas), pero con estas cuatro os situáis. [click] … o las potenciamos. La IA puede hacer una tarea en lugar de una persona (un robot que cuenta frutos) o ayudar a una persona a hacerla mejor (un asistente que te prepara una reunión). Las dos cosas caben en el mismo mapa.
+-->
+
+---
+title: Un mapa, no un catálogo
+clicks: 4
+---
+
+<section class="folio prompt caminos">
+  <div>Bloque 1 · Capacidades</div>
+  <h1 style="font-size:3.2rem">Esto no es un catálogo exhaustivo.<br><span v-click="1">Os traigo un mapa</span> <span v-click="2">(mental)</span></h1>
+  <ol>
+    <li v-click="3"><b>①</b><strong>En el sector</strong><span>Productos y proyectos que ya existen</span></li>
+    <li v-click="4"><b>②</b><strong>En tus manos</strong><span>Lo que puedes hacer tú mañana, sin gran inversión</span></li>
+  </ol>
+</section>
+
+<!--
+30 s · Casos de uso hay cientos, están grabados en vídeo y caducan cada pocos meses. Veréis ejemplos, pero son eso: ejemplos, elegidos para que se entienda cada capacidad en distintas partes de la cadena.
+
+[click] Lo que os quiero dar es una forma de ordenarlos.
+
+[click] Un mapa mental: algo que os quede en la cabeza y os sirva para situar cualquier caso nuevo. Cualquier aplicación cae en una capacidad (percibir, pensar, comunicar, actuar), y cuando queráis profundizar, el mapa os dice por dónde buscar.
+
+[click] Lo vamos a recorrer dos veces. Primero, en el sector: productos y proyectos que ya existen, de empresas y centros de investigación, muchos de aquí. Para usarlos hay que comprarlos, contratarlos o desarrollarlos.
+
+[click] Después, en vuestras manos: lo que podéis hacer mañana con un asistente gratuito y lo que ya sabéis. Sin gran inversión.
 -->
 
 ---
@@ -304,7 +309,7 @@ clicks: 4
 
 <section class="folio cap-medio">
   <aside>
-    <div>Capacidades · 1 de 4</div>
+    <div>① En el sector · 1 de 4</div>
     <h1><i class="i-ph-eye" aria-hidden="true"></i>Percibir</h1>
     <figure><Cuerpo on="percibir" /></figure>
   </aside>
@@ -348,7 +353,7 @@ clicks: 6
 
 <section class="folio cap-medio">
   <aside>
-    <div>Capacidades · 2 de 4</div>
+    <div>① En el sector · 2 de 4</div>
     <h1><i class="i-ph-brain" aria-hidden="true"></i>Pensar</h1>
     <figure><Cuerpo on="pensar" /></figure>
   </aside>
@@ -398,7 +403,7 @@ clicks: 2
 
 <section class="folio cap-medio">
   <aside>
-    <div>Capacidades · 3 de 4</div>
+    <div>① En el sector · 3 de 4</div>
     <h1 style="font-size:35px"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Comunicar</h1>
     <figure><Cuerpo on="comunicar" /></figure>
   </aside>
@@ -439,7 +444,7 @@ clicks: 4
 
 <section class="folio cap-medio">
   <aside>
-    <div>Capacidades · 4 de 4</div>
+    <div>① En el sector · 4 de 4</div>
     <h1><i class="i-ph-hand-grabbing" aria-hidden="true"></i>Actuar</h1>
     <figure><Cuerpo on="actuar" /></figure>
   </aside>
@@ -480,7 +485,7 @@ clicks: 3
 ---
 
 <section class="folio tabla-cap">
-  <div>Bloque 1 · Capacidades × cadena de valor</div>
+  <div>① En el sector · Capacidades × cadena de valor</div>
   <h1>El mapa completo.</h1>
   <div class="rejilla">
     <b></b><b>Producción</b><b v-click="1">Central y transformación</b><b v-click="2">Logística</b><b v-click="3">Comercialización</b>
@@ -520,7 +525,7 @@ clicks: 1
 ---
 
 <section class="folio prompt">
-  <div>Bloque 1 · Capacidades</div>
+  <div>② En tus manos</div>
   <h1>Lo nuevo no es<br>lo que se puede hacer.</h1>
   <p v-click="1">Es quién puede hacerlo.</p>
 </section>
@@ -538,7 +543,7 @@ clicks: 6
 
 <section class="folio imita tu">
   <header>
-    <div>Bloque 1 · Capacidades · Con un asistente gratuito</div>
+    <div>② En tus manos · Con un asistente gratuito</div>
     <h1>Esto lo hacen empresas. ¿Y tú, mañana?</h1>
   </header>
   <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
@@ -576,7 +581,7 @@ clicks: 1
 ---
 
 <section class="folio demo">
-  <div>Demo · Investigar con IA</div>
+  <div>② En tus manos · Demo · Investigar con IA</div>
   <h1>Gemini Notebook</h1>
   <p><a href="https://notebook.google/">notebook.google</a></p>
   <div v-click="1">
@@ -607,6 +612,40 @@ Primer ejemplo de potenciar: investigar. Guion: «Así preparé yo esta parte de
 Pregunta a la sala si da tiempo: «¿Para qué lo usaríais vosotros?».
 
 Mensaje: vosotros podéis hacer lo mismo con lo que os interese: vuestro cultivo, vuestro mercado o un proveedor. La IA apoyada en fuentes ayuda a investigar, pero no garantiza conclusiones correctas: la cita hay que abrirla. No subáis documentos internos o confidenciales.
+-->
+
+---
+title: Skills
+clicks: 3
+---
+
+<section class="folio prompt local">
+  <div>② En tus manos · Consejo práctico · Ejemplo ficticio</div>
+  <h1>¿Lo haces cada semana?<br>Enséñaselo una vez.</h1>
+  <article v-click="1"><strong>Qué es</strong><span>Instrucciones y documentos reutilizables.</span></article>
+  <article v-click="2"><strong>Ejemplo</strong><span>Responder a clientes: idioma, tono, qué no prometer.</span></article>
+  <article v-click="3"><strong>Dónde</strong><span>Claude · Gemini · ChatGPT<small>Gratis en Claude y Gemini (+18) · En ChatGPT, solo planes de empresa</small></span></article>
+</section>
+
+<!--
+1 min 30 s · Un consejo práctico para empezar mañana. Un ejemplo: un cliente alemán os pregunta por vuestras certificaciones. Si cada semana respondéis preguntas parecidas, no hace falta explicarle a la IA lo mismo cada vez.
+
+[click] Una skill es como un procedimiento escrito para la IA: instrucciones, ejemplos de cómo lo hacéis y los documentos de referencia. Encapsula vuestro know-how para tareas repetitivas. Y se puede revisar y mejorar, como cualquier procedimiento.
+
+[click] Ejemplo: en qué idioma responder, con qué tono, qué certificados tenéis y dónde están, y qué no se puede prometer nunca (plazos, precios). La IA prepara, una persona revisa.
+
+[click] Hoy las tres grandes lo llaman igual: skills. Claude las permite en el plan gratuito (hay que activar «Code execution and file creation» en Settings > Capabilities y crearlas en Customize > Skills). Google ha sustituido los Gems por skills en cuentas personales de mayores de 18 años. Los Gems pasaron a solo lectura el 17 de noviembre de 2026 y desaparecen el 17 de diciembre. OpenAI ha retirado los GPTs personalizados (11 de diciembre de 2026); las skills personales son de planes Business, Enterprise y Edu. En el plan gratuito, lo más parecido son los Proyectos: instrucciones propias y hasta 5 archivos.
+
+Aviso: esto cambia cada pocos meses. Es un buen ejemplo de ruido: hace un mes os habría hablado de Gems y GPTs. Lo importante es la idea, no el nombre.
+
+Cuidado con los datos: lo que pongáis en una skill (documentos, ejemplos) lo lee el proveedor. Nada confidencial si no tenéis un plan de empresa con garantías.
+
+Fuentes (comprobadas el 14 dic 2026):
+Claude · https://support.claude.com/en/articles/12512180-use-skills-in-claude
+Gemini · https://support.google.com/gemini/answer/18560919
+ChatGPT GPTs · https://help.openai.com/en/articles/8554407-gpts-faq
+ChatGPT Proyectos · https://help.openai.com/en/articles/10169521-projects-in-chatgpt
+ChatGPT skills · https://help.openai.com/articles/20001256
 -->
 
 ---
@@ -786,40 +825,6 @@ Fuentes:
 Bai et al. 2026 · https://www.mdpi.com/2072-4292/18/18/3108
 Aguilar et al. 2015 · https://doi.org/10.3390/rs70607378
 Licencia · https://creativecommons.org/licenses/by/4.0/
--->
-
----
-title: Skills
-clicks: 3
----
-
-<section class="folio prompt local">
-  <div>Bloque 3 · Skills · Ejemplo ficticio</div>
-  <h1>¿Lo haces cada semana?<br>Enséñaselo una vez.</h1>
-  <article v-click="1"><strong>Qué es</strong><span>Instrucciones y documentos reutilizables.</span></article>
-  <article v-click="2"><strong>Ejemplo</strong><span>Responder a clientes: idioma, tono, qué no prometer.</span></article>
-  <article v-click="3"><strong>Dónde</strong><span>Claude · Gemini · ChatGPT<small>Gratis en Claude y Gemini (+18) · En ChatGPT, solo planes de empresa</small></span></article>
-</section>
-
-<!--
-1 min 30 s · Un ejemplo: un cliente alemán os pregunta por vuestras certificaciones. Si cada semana respondéis preguntas parecidas, no hace falta explicarle a la IA lo mismo cada vez.
-
-[click] Una skill es como un procedimiento escrito para la IA: instrucciones, ejemplos de cómo lo hacéis y los documentos de referencia. Encapsula vuestro know-how para tareas repetitivas. Y se puede revisar y mejorar, como cualquier procedimiento.
-
-[click] Ejemplo: en qué idioma responder, con qué tono, qué certificados tenéis y dónde están, y qué no se puede prometer nunca (plazos, precios). La IA prepara, una persona revisa.
-
-[click] Hoy las tres grandes lo llaman igual: skills. Claude las permite en el plan gratuito (hay que activar «Code execution and file creation» en Settings > Capabilities y crearlas en Customize > Skills). Google ha sustituido los Gems por skills en cuentas personales de mayores de 18 años. Los Gems pasaron a solo lectura el 17 de noviembre de 2026 y desaparecen el 17 de diciembre. OpenAI ha retirado los GPTs personalizados (11 de diciembre de 2026); las skills personales son de planes Business, Enterprise y Edu. En el plan gratuito, lo más parecido son los Proyectos: instrucciones propias y hasta 5 archivos.
-
-Aviso: esto cambia cada pocos meses. Es un buen ejemplo de ruido: hace un mes os habría hablado de Gems y GPTs. Lo importante es la idea, no el nombre.
-
-Cuidado con los datos: lo que pongáis en una skill (documentos, ejemplos) lo lee el proveedor. Nada confidencial si no tenéis un plan de empresa con garantías.
-
-Fuentes (comprobadas el 14 dic 2026):
-Claude · https://support.claude.com/en/articles/12512180-use-skills-in-claude
-Gemini · https://support.google.com/gemini/answer/18560919
-ChatGPT GPTs · https://help.openai.com/en/articles/8554407-gpts-faq
-ChatGPT Proyectos · https://help.openai.com/en/articles/10169521-projects-in-chatgpt
-ChatGPT skills · https://help.openai.com/articles/20001256
 -->
 
 ---
