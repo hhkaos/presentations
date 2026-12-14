@@ -244,7 +244,8 @@ clicks: 1
 <section class="folio prompt">
   <div>Bloque 1 · Casos</div>
   <h1>No soy experto en casos<br>de uso de la IA en el campo.</h1>
-  <p v-click="1">Pero sé cómo investigarlos. Y vosotros también podéis.</p>
+  <p>Pero sé cómo investigarlos 😉.<br><br>
+  <span v-click="1">Y os cuento cómo podéis vosotros también.</span></p>
 </section>
 
 <!--
@@ -258,13 +259,9 @@ title: Demo 1 · Investigar casos de uso
 ---
 
 <section class="folio demo">
-  <div>Demo 1 de 3 · 4 min</div>
-  <h1>Investigar con fuentes</h1>
-  <dl>
-    <dt>Pregunta</dt><dd>¿Dónde se usa ya la IA en la cadena agroalimentaria? ¿Y en Almería?</dd>
-    <dt>Herramienta</dt><dd>NotebookLM (Google) con documentos públicos</dd>
-    <dt>¿Lo puedes repetir?</dt><dd class="si">Sí, con una cuenta de Google y sin programar</dd>
-  </dl>
+  <div>Demo 1) Investigar con IA</div>
+  <h1>Gemini Notebook</h1>
+  <p><a href="https://notebook.google/">notebook.google</a></p>
 </section>
 
 <!--
