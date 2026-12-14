@@ -621,17 +621,17 @@ clicks: 3
 <section class="folio prompt local">
   <div>② En tus manos · Consejo práctico · Ejemplo: Skills/Habilidades</div>
   <h1 style="font-size:3rem">¿Una tarea que se repite cada semana?<br>Escribe tu receta una vez.</h1>
-  <article v-click="1"><strong>Tu receta</strong><span>Pasos, criterios, excepciones y un par de ejemplos.</span></article>
-  <article v-click="2"><strong>Ejemplo</strong><span>Responder a clientes: idioma, tono, qué no prometer.</span></article>
+  <article v-click="1"><strong>Ejemplo</strong><span>Responder a clientes que preguntan por vuestras certificaciones.</span></article>
+  <article v-click="2"><strong>Tu receta</strong><span>Pasos, criterios (idioma, tono), excepciones (qué no prometer) y un par de ejemplos.</span></article>
   <article v-click="3"><strong>Dónde</strong><span>Claude · Gemini · ChatGPT<small>Gratis en Claude y Gemini (+18) · En ChatGPT, solo planes de empresa</small></span></article>
 </section>
 
 <!--
 1 min 30 s · Un consejo práctico para empezar mañana. Un ejemplo: un cliente alemán os pregunta por vuestras certificaciones. Si cada semana respondéis preguntas parecidas, no hace falta explicarle a la IA lo mismo cada vez.
 
-[click] Una skill es como una receta escrita para la IA: los pasos, vuestros criterios, las excepciones («si es un cliente nuevo, esto; si es habitual, lo otro»), un par de ejemplos de cómo lo resolvéis y los documentos de referencia. Encapsula vuestro know-how para tareas repetitivas. Y se puede revisar y mejorar, como cualquier procedimiento.
+[click] Ejemplo: responder a clientes que preguntan por vuestras certificaciones. Lo hacéis cada semana y cada vez hay que explicar lo mismo.
 
-[click] Ejemplo: en qué idioma responder, con qué tono, qué certificados tenéis y dónde están, y qué no se puede prometer nunca (plazos, precios). La IA prepara, una persona revisa.
+[click] Una skill es como una receta escrita para la IA: los pasos, vuestros criterios, las excepciones («si es un cliente nuevo, esto; si es habitual, lo otro»), un par de ejemplos de cómo lo resolvéis y los documentos de referencia. Encapsula vuestro know-how para tareas repetitivas. Y se puede revisar y mejorar, como cualquier procedimiento. En el ejemplo: en qué idioma responder, con qué tono, qué certificados tenéis y dónde están, y qué no se puede prometer nunca (plazos, precios). La IA prepara, una persona revisa.
 
 [click] Hoy las tres grandes lo llaman igual: skills. Claude las permite en el plan gratuito (hay que activar «Code execution and file creation» en Settings > Capabilities y crearlas en Customize > Skills). Google ha sustituido los Gems por skills en cuentas personales de mayores de 18 años. Los Gems pasaron a solo lectura el 17 de noviembre de 2026 y desaparecen el 17 de diciembre. OpenAI ha retirado los GPTs personalizados (11 de diciembre de 2026); las skills personales son de planes Business, Enterprise y Edu. En el plan gratuito, lo más parecido son los Proyectos: instrucciones propias y hasta 5 archivos.
 
