@@ -126,9 +126,9 @@ clicks: 4
   <h1>Para que no te la cuelen.</h1>
   <p v-click="1">Ni los titulares ni la propia IA: si no sabes del tema, todo suena bien.</p>
   <ol>
-    <li v-click="2"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Formación</strong><span>Saber qué preguntar</span></li>
+    <li v-click="2"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Formación</strong><span>Lo básico de la IA:<br>qué puede y qué no</span></li>
     <li v-click="3" class="op">+</li>
-    <li v-click="3"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Profesionales de confianza</strong><span>Con experiencia en IA<br>o en tu sector</span></li>
+    <li v-click="3"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Profesionales de confianza</strong><span>Con experiencia en IA<br>o en cualquier otra área</span></li>
     <li v-click="4" class="op">=</li>
     <li v-click="4" class="res"><i class="i-ph-compass" aria-hidden="true"></i><strong>Criterio</strong></li>
   </ol>
@@ -139,9 +139,11 @@ clicks: 4
 
 [click] Y no solo los titulares. Si le preguntas a una IA sobre un tema que no dominas, la respuesta suena convincente aunque esté mal. A mucha gente ya se la están colando sin que se dé cuenta. Pregunta a la sala: «¿Alguien ha detectado alguna vez un error en una respuesta de ChatGPT? ¿Sobre un tema que conocía bien?». Casi siempre lo detectamos cuando sabemos del tema.
 
-[click] Formarse no es saberlo todo. Es saber qué preguntar: quién lo dice, en qué se basa y qué gana.
+[click] Formarse no es convertirse en experto. Es entender lo básico: qué es la IA generativa, qué otros tipos de IA existen, qué pueden hacer y, sobre todo, qué no pueden hacer, y qué riesgos tienen. Igual que en el colegio aprendimos matemáticas para que no nos engañen con las cuentas, ahora necesitamos unos conceptos básicos de IA para tener un criterio mínimo. Como ya no estamos en el colegio, nos toca aprender por nuestra cuenta. Eso es lo que vamos a hacer hoy.
 
-[click] Y rodearse de profesionales de confianza, con formación y experiencia, ya sea en IA o en un dominio concreto: agronomía, derecho, finanzas, seguridad alimentaria. Personas cuyo criterio respetamos, que nos ayudan a separar el grano de la paja y que nos dicen también lo que no queremos oír. Nadie puede verificarlo todo solo. Democratizar el acceso a la tecnología no es democratizar la experiencia.
+(Opcional, pendiente de verificar: el Reglamento europeo de IA ya exige a las empresas que usan IA que su personal tenga un nivel suficiente de alfabetización en IA, según su artículo 4, aplicable desde febrero de 2025).
+
+[click] Y rodearse de profesionales de confianza, con formación y experiencia, ya sea en IA o en cualquier otra área: agronomía, derecho, finanzas, seguridad alimentaria. Personas cuyo criterio respetamos, que nos ayudan a separar el grano de la paja y que nos dicen también lo que no queremos oír. Nadie puede verificarlo todo solo. Democratizar el acceso a la tecnología no es democratizar la experiencia.
 
 [click] Las dos cosas juntas dan criterio. Anuncia el cierre: «Al final de la charla volveré a esta idea».
 -->
