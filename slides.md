@@ -38,6 +38,8 @@ clicks: 1
 
 [click] Baja la mano y pide que la mantengan solo quienes lo usaron para trabajar o para estudiar. Comenta lo que ves sin juzgar: «Bastantes» o «Pocos todavía, y es normal».
 
+Opcional, si hay buen ambiente: «¿Y a quién le da un poco de vergüenza reconocer que lo usa en el trabajo?». La pregunta es del debate «Parcela» de Interalmería TV (septiembre de 2026). Suele provocar risas y abre la conversación sobre la confianza.
+
 Esto te sirve para ajustar el nivel. Si casi nadie lo usa, en las demos pasa más despacio por los conceptos básicos.
 -->
 
@@ -265,7 +267,7 @@ clicks: 7
     <li v-click="1"><p><span class="pin">Grodi · Vega 11<small>Cuenta frutos y estima madurez</small></span><span class="pin">AgriSens<small>Trampa que cuenta Tuta</small></span></p><b><i class="i-ph-eye"></i>Ver</b><p><span>AR-Entomozoom<small>Gafas que señalan plagas · Hispatec y Tecnova</small></span><span>Satélite<small>Detectar invernaderos · Bai et al. 2026</small></span></p></li>
     <li v-click="2"><p><span>Eurosol y Savian<small>Sensores de clima en Níjar</small></span></p><b><i class="i-ph-thermometer"></i>Sentir</b><p><span>Ikos<small>Sensores en la planta: clima y salinidad</small></span></p></li>
     <li v-click="3"><p><span class="pin">POMIX · Ikos<small>Avisa del riesgo de oídio</small></span><span>CASI y CIT COEXPHAL<small>Planificar la producción</small></span></p><b><i class="i-ph-brain"></i>Pensar</b><p><span>LIFE ACCLIMATE · UAL<small>Riego con modelos predictivos</small></span></p></li>
-    <li v-click="4"><p><span>Hispatec · Margaret<small>Asistente para el productor</small></span></p><b><i class="i-ph-chat-circle-text"></i>Hablar</b><p><span>Agualytics<small>Asistente de plagas y enfermedades</small></span></p></li>
+    <li v-click="4"><p><span>Hispatec · Margaret<small>Asistente por WhatsApp y voz</small></span></p><b><i class="i-ph-chat-circle-text"></i>Hablar</b><p><span>Agualytics<small>Asistente de plagas y enfermedades</small></span><span>ManyContacts<small>Atender clientes por WhatsApp con IA</small></span></p></li>
     <li v-click="5"><p><span>UAL · Pulverizador<small>Dosis según la planta, con IA y LiDAR</small></span></p><b><i class="i-ph-hand-grabbing"></i>Actuar</b><p><span>UAL · Robot recolector<small>Visión y brazo para tomate · Investigación</small></span></p></li>
     <li v-click="6" class="apagado"><p><span>Sin casos locales<small>Detección acústica: en investigación</small></span></p><b><i class="i-ph-ear"></i>Oír · Oler</b><p><span>Sin casos locales<small>Narices electrónicas: en investigación</small></span></p></li>
   </ol>
@@ -281,7 +283,7 @@ clicks: 7
 
 [click] PENSAR: predecir, decidir, planificar. POMIX, de Ikos: con temperatura y humedad avisa de cuándo hay condiciones para el oídio; en el calabacín de Las Palmerillas, el aviso coincidió con la aparición real de la enfermedad. CASI y CIT COEXPHAL: IA para planificar el trabajo en las centrales (proyecto anunciado, sin resultados todavía). LIFE ACCLIMATE, coordinado por la UAL: modelos predictivos para el riego; su objetivo es ahorrar un 25 % de agua (objetivo, no resultado medido).
 
-[click] HABLAR: el lenguaje, la IA generativa. Hispatec, de aquí, con Margaret, un asistente para el productor. Agualytics, asistente para diagnosticar plagas, premiado en Cajamar Innova Retos 2026.
+[click] HABLAR: el lenguaje, la IA generativa. Hispatec, de aquí, con Margaret: el agricultor manda una nota de voz por WhatsApp, se apunta en el cuaderno de campo y el plan de riego le vuelve por el mismo chat, sin abrir ninguna aplicación. Como dicen ellos, el lenguaje natural «es un acelerador en la adopción». Agualytics, asistente para diagnosticar plagas, premiado en Cajamar Innova Retos 2026. Y fuera del campo: ManyContacts, de David Lorenzo, almeriense, para que el equipo y agentes de IA atiendan juntos a los clientes por WhatsApp (sirve a una comercializadora o a una cooperativa igual que a cualquier empresa).
 
 [click] ACTUAR: las manos. Lo más difícil. En la UAL hay un pulverizador que ajusta la dosis a la planta (probado en la finca UAL-Anecoop) y un robot que detecta y recolecta tomates (investigación).
 
@@ -298,6 +300,8 @@ Ikos · https://www.portalfruticola.com/noticias/2023/05/10/tecnologia-de-ultima
 CASI · https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/
 LIFE ACCLIMATE · https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-resiliencia-ante-condiciones-cambiantes-provocadas-por-cambio-climatico.html
 Hispatec Margaret · https://www.alimarket.es/alimentacion/noticia/408579/hispatec-avanza-en-la-aplicacion-de-la-ia-al-sector-agro-con-la-comercializacion-de-margaret-professional-assistant
+Hispatec por WhatsApp · Seminario Redagrícola «Cómo incorporar la IA en tu empresa agrícola» (min 55:34) · https://www.youtube.com/watch?v=D2gF4VY9U8o
+ManyContacts · https://www.manycontacts.com/ (origen almeriense: dato del ponente; la web no lo indica)
 UAL pulverizador · https://ingmec.ual.es/ojs/index.php/RBVM25/article/download/20/24/285
 UAL robot recolector · https://ingmec.ual.es/ojs/index.php/RBVM25/article/view/62
 -->
@@ -368,7 +372,7 @@ clicks: 3
   <div>Bloque 2 · Datos</div>
   <h1 style="font-size:4rem">¿Qué tienen en común con la IA?</h1>
   <ul class="razones">
-    <li v-click="1">Sin datos, no hay IA.</li>
+    <li v-click="1">Sin datos, no hay IA.<small>AR-Entomozoom: más de 10.000 imágenes de cada insecto</small></li>
     <li v-click="2">Basura entra, basura sale.</li>
     <li v-click="3">Sin contexto, se lo inventa.</li>
   </ul>
@@ -377,7 +381,7 @@ clicks: 3
 <!--
 1 min 30 s · Todo lo que acabamos de ver, investigar casos, una certificación o un mercado, funciona porque le damos documentos y datos. Y lo mismo pasa con cualquier IA. Por eso empezamos por ahí.
 
-[click] La IA aprende de datos. Los modelos como ChatGPT existen porque se han entrenado con enormes cantidades de texto, seleccionado y depurado. Y un modelo que cuenta tomates necesita miles de fotos etiquetadas por personas. Sin datos, y sin el trabajo de prepararlos, no habría IA.
+[click] La IA aprende de datos. Los modelos como ChatGPT existen porque se han entrenado con enormes cantidades de texto, seleccionado y depurado. Un ejemplo de aquí: para que las gafas de AR-Entomozoom (Hispatec y Tecnova) reconozcan plagas, tuvieron que crear una base de datos con más de 10.000 imágenes de cada insecto, en distintos estadios (ninfa, pupa, adulto). Y dentro de un invernadero no controlas la luz ni cómo está colocado el insecto. Es el trabajo que no se ve. (Reportaje de Canal Sur, junio de 2024: https://www.youtube.com/watch?v=4O5E20-eN_U, min 2:55.) Sin datos, y sin el trabajo de prepararlos, no habría IA.
 
 [click] En informática se dice desde hace décadas: «garbage in, garbage out», basura entra, basura sale. Si los datos son malos, el resultado será malo, por muy avanzada que sea la IA.
 
@@ -781,12 +785,12 @@ clicks: 4
 
 [click] Fiabilidad: comprobad las fuentes y los resultados con otro método.
 
-[click] Para lo que afecta a clientes, a la seguridad alimentaria o a decisiones agronómicas, contad con profesionales. Que podamos hacer algo nosotros mismos no significa que debamos hacerlo sin ayuda. Antes de invertir: problema claro, datos adecuados, prueba de bajo riesgo y medición frente a la alternativa de siempre.
+[click] Para lo que afecta a clientes, a la seguridad alimentaria o a decisiones agronómicas, contad con profesionales. Que podamos hacer algo nosotros mismos no significa que debamos hacerlo sin ayuda. Antes de invertir: problema claro, datos adecuados, prueba de bajo riesgo y medición frente a la alternativa de siempre. Es no «poner el carro delante del caballo», como dijo Federico Bert (IICA) en un seminario con Hispatec: incorporar tecnología por incorporarla, sin un fin concreto (https://www.youtube.com/watch?v=D2gF4VY9U8o, min 34:35).
 -->
 
 ---
 title: Lo que nos llevamos
-clicks: 3
+clicks: 4
 ---
 
 <section class="folio verbos llevamos">
@@ -796,6 +800,7 @@ clicks: 3
     <li v-click="1">Empieza por tus datos.</li>
     <li v-click="2">Mira también los que no son tuyos.</li>
     <li v-click="3">Prueba poco, verifica mucho.</li>
+    <li v-click="4">Ordena antes de automatizar.</li>
   </ul>
 </section>
 
@@ -807,6 +812,8 @@ clicks: 3
 [click] Hay muchos datos públicos aprovechables, y el «dónde» y el «cuándo» permiten combinarlos.
 
 [click] Experimentad con bajo riesgo, comprobad los resultados y medid el valor antes de automatizar nada crítico.
+
+[click] Una frase que escuché a un grupo de productores de CREA, en Argentina: «Si el proceso es caótico, lo único que vamos a hacer con la IA es acelerar el caos. Primero pulimos el proceso y después automatizamos». Es «basura entra, basura sale» aplicado a la forma de trabajar. (CREA Región SudOeste, «IA en el agro», min 31 y 1:26:47: https://www.youtube.com/watch?v=wZer8aPnRLY)
 -->
 
 ---
