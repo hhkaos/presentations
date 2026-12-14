@@ -118,24 +118,29 @@ clicks: 7
 
 ---
 title: Criterio y personas de confianza
-clicks: 2
+clicks: 3
 ---
 
-<section class="folio prompt criterio">
+<section class="folio prompt ecuacion">
   <div>Por qué formarse</div>
-  <h1>Para que no<br>te la cuelen.</h1>
-  <article v-click="1"><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Formación</strong><span>Para distinguir lo útil del humo</span></article>
-  <article v-click="2"><i class="i-ph-users-three" aria-hidden="true"></i><strong>Personas de confianza</strong><span>Con criterio profesional que respetamos</span></article>
+  <h1>Para que no te la cuelen.</h1>
+  <ol>
+    <li v-click="1"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Formación</strong><span>Saber qué preguntar</span></li>
+    <li v-click="2" class="op">+</li>
+    <li v-click="2"><i class="i-ph-users-three" aria-hidden="true"></i><strong>Personas de confianza</strong><span>Que te digan lo que no quieres oír</span></li>
+    <li v-click="3" class="op">=</li>
+    <li v-click="3" class="res"><i class="i-ph-compass" aria-hidden="true"></i><strong>Criterio</strong></li>
+  </ol>
 </section>
 
 <!--
-45 s · Con tanta información, tanto ruido y tanto contenido hecho para atraer clics o vender ideas, cada vez es más importante formarse.
+45 s · Volvemos a la pregunta del principio: ¿por qué formarse? Con tanta información, tanto ruido y tanto contenido hecho para atraer clics o vender ideas, para que no te la cuelen.
 
-[click] La formación no consiste en saberlo todo. Consiste en poder distinguir una promesa de una evidencia y en saber qué preguntar.
+[click] Formarse no es saberlo todo. Es saber qué preguntar: quién lo dice, en qué se basa y qué gana.
 
-[click] Igual de importante es rodearse de personas en las que confiar: profesionales cuyo criterio respetamos y que nos dicen también lo que no queremos oír. Nadie puede verificarlo todo solo.
+[click] Pero nadie puede verificarlo todo solo. Hace falta rodearse de personas en las que confiar: profesionales cuyo criterio respetamos y que nos dicen también lo que no queremos oír.
 
-Anuncia el cierre: «Al final de la charla volveré a esta idea».
+[click] Las dos cosas juntas dan criterio. Anuncia el cierre: «Al final de la charla volveré a esta idea».
 -->
 
 ---

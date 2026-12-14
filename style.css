@@ -122,3 +122,14 @@
 .final p {color:white;font-size:26px;margin-top:26px;font-weight:500}
 .final footer {font-size:24px}
 .final footer span {font-size:24px;color:#99ccff}
+
+/* Ecuación: formación + personas = criterio */
+.ecuacion h1 {font-size:62px}
+.ecuacion ol {display:flex;align-items:flex-start;justify-content:space-between;list-style:none;margin:70px 0 0;padding:0}
+.ecuacion li {display:flex;flex-direction:column;align-items:center;text-align:center;margin:0;width:270px}
+.ecuacion li i {width:96px;height:96px;color:#99ccff;margin-bottom:18px}
+.ecuacion li strong {color:white;font-size:32px;font-weight:650;letter-spacing:-.04em;line-height:1.1}
+.ecuacion li span {margin-top:10px;font-size:19px;color:#aaaab1;letter-spacing:-.02em;line-height:1.25}
+.ecuacion li.op {width:auto;font-size:64px;font-weight:300;color:#666;margin-top:14px}
+.ecuacion li.res i {color:#4da3ff}
+.ecuacion li.res strong {font-size:44px;color:#4da3ff}
