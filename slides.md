@@ -199,11 +199,11 @@ Fuentes Esri · ficha oficial («hundreds of thousands of organizations», 5.500
 -->
 
 ---
-title: Hoja de ruta
+title: Qué vamos a ver
 ---
 
 <section class="folio pilares">
-  <div>Hoja de ruta</div>
+  <div>Qué vamos a ver</div>
   <ol>
     <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
@@ -219,11 +219,11 @@ Esta imagen volverá a aparecer para que sepamos en qué punto estamos.
 -->
 
 ---
-title: Pilar 1 · Casos
+title: Bloque 1 · Casos
 ---
 
 <section class="folio pilares activo-1">
-  <div>Pilar 1</div>
+  <div>Bloque 1</div>
   <ol>
     <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
@@ -242,7 +242,7 @@ clicks: 1
 ---
 
 <section class="folio prompt">
-  <div>Pilar 1 · Casos</div>
+  <div>Bloque 1 · Casos</div>
   <h1>No soy experto en casos<br>de uso de la IA en el campo.</h1>
   <p v-click="1">Pero sé cómo investigarlos. Y vosotros también podéis.</p>
 </section>
@@ -302,11 +302,11 @@ CASI · https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-intel
 -->
 
 ---
-title: Pilar 2 · Datos
+title: Bloque 2 · Datos
 ---
 
 <section class="folio pilares activo-2">
-  <div>Pilar 2</div>
+  <div>Bloque 2</div>
   <ol>
     <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
@@ -325,7 +325,7 @@ clicks: 3
 ---
 
 <section class="folio verbos">
-  <div>Pilar 2 · Datos</div>
+  <div>Bloque 2 · Datos</div>
   <h1>¿Qué tienen en común?<br>Datos.</h1>
   <ul class="razones">
     <li v-click="1">Sin datos, no hay IA.</li>
@@ -349,7 +349,7 @@ title: ¿Qué datos generáis?
 ---
 
 <section class="folio prompt">
-  <div>Pilar 2 · Datos</div>
+  <div>Bloque 2 · Datos</div>
   <h1>¿Qué datos genera<br>vuestro trabajo cada día<br>sin que os deis cuenta?</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
@@ -368,7 +368,7 @@ clicks: 1
 ---
 
 <section class="folio formas">
-  <div>Pilar 2 · Datos</div>
+  <div>Bloque 2 · Datos</div>
   <h1>El dato tiene muchas formas</h1>
   <ul>
     <li><i class="i-ph-table" aria-hidden="true"></i>Tablas<small>Pedidos, costes, pesadas</small></li>
@@ -393,7 +393,7 @@ clicks: 3
 ---
 
 <section class="folio clockline">
-  <div>Pilar 2 · Datos · Ejemplo ficticio</div>
+  <div>Bloque 2 · Datos · Ejemplo ficticio</div>
   <h1>¿Por qué llegó tarde el pedido?</h1>
   <ol>
     <li>06:30<span>«Listo» en el almacén</span></li>
@@ -422,7 +422,7 @@ clicks: 3
 ---
 
 <section class="folio local">
-  <div>Pilar 2 · Datos</div>
+  <div>Bloque 2 · Datos</div>
   <h1>No todos los datos<br>tienen que ser tuyos</h1>
   <article v-click="1"><strong>Propios</strong><span>Pedidos, partes, sensores, fotos<small>¿Quién los guarda y con qué permiso se pueden usar?</small></span></article>
   <article v-click="2"><strong>Públicos</strong><span>IGN, SIGPAC, AEMET, IFAPA, Copernicus, INE…<small>Público ≠ gratuito ≠ abierto: revisad licencia, fecha y cobertura</small></span></article>
@@ -462,11 +462,11 @@ Fuentes · https://pnoa.ign.es/pnoa-imagen/visualizadores-y-servicios-web y http
 -->
 
 ---
-title: Pilar 3 · Herramientas
+title: Bloque 3 · Herramientas
 ---
 
 <section class="folio pilares activo-3">
-  <div>Pilar 3</div>
+  <div>Bloque 3</div>
   <ol>
     <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
@@ -485,7 +485,7 @@ clicks: 4
 ---
 
 <section class="folio verbos">
-  <div>Pilar 3 · Herramientas</div>
+  <div>Bloque 3 · Herramientas</div>
   <h1>La IA no nació con ChatGPT</h1>
   <ul>
     <li v-click="1">Detectar</li>
@@ -509,7 +509,7 @@ clicks: 3
 ---
 
 <section class="folio geo">
-  <div>Pilar 3 · GeoAI · Almería · Imágenes de 2022 · Estudio de 2026</div>
+  <div>Bloque 3 · GeoAI · Almería · Imágenes de 2022 · Estudio de 2026</div>
   <h1>¿Dónde hay invernaderos?</h1>
   <figure>
     <div><i role="img" aria-label="Observación de Sentinel-2"></i>Satélite</div>
@@ -538,7 +538,7 @@ clicks: 1
 ---
 
 <section class="folio prompt">
-  <div>Pilar 3 · IA generativa</div>
+  <div>Bloque 3 · IA generativa</div>
   <h1>Lo nuevo no es<br>lo que se puede hacer.</h1>
   <p v-click="1">Es quién puede hacerlo.</p>
 </section>
@@ -555,7 +555,7 @@ clicks: 3
 ---
 
 <section class="folio prompt local">
-  <div>Pilar 3 · Tres formas de usar la IA · Ejemplo ficticio</div>
+  <div>Bloque 3 · Tres formas de usar la IA · Ejemplo ficticio</div>
   <h1>Un cliente alemán<br>pide una certificación.</h1>
   <article v-click="1"><strong>Explorar</strong><span>¿Qué piden en Alemania?</span></article>
   <article v-click="2"><strong>Asistir</strong><span>Redacta la respuesta y la reviso.</span></article>
@@ -647,11 +647,11 @@ Mensaje: la misma pregunta se puede responder con un SIG convencional. Comprueba
 -->
 
 ---
-title: Pilar 4 · Criterio
+title: Bloque 4 · Criterio
 ---
 
 <section class="folio pilares activo-4">
-  <div>Pilar 4</div>
+  <div>Bloque 4</div>
   <ol>
     <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
@@ -669,7 +669,7 @@ title: ¿Qué os frena?
 ---
 
 <section class="folio prompt">
-  <div>Pilar 4 · Criterio</div>
+  <div>Bloque 4 · Criterio</div>
   <h1>¿Qué es lo que más<br>os frena o inquieta<br>a la hora de usar IA?</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
@@ -686,7 +686,7 @@ clicks: 4
 ---
 
 <section class="folio formas precauciones">
-  <div>Pilar 4 · Criterio</div>
+  <div>Bloque 4 · Criterio</div>
   <h1>Experimentar con cabeza</h1>
   <ul>
     <li v-click="1"><i class="i-ph-lock-key" aria-hidden="true"></i>Privacidad<small>Nada de datos personales ni sensibles sin evaluar antes</small></li>
