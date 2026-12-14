@@ -271,3 +271,6 @@
 .cap-medio .escenario > div.mensaje p span {font-size:32px;color:white;margin-top:18px;font-weight:500}
 .slidev-layout .imita li.base {background:none;border-left-style:dashed;margin-top:6px}
 .slidev-layout .imita li.base.activa {background:#e6f0fa}
+.cap-medio .escenario ul.leyenda {position:absolute;top:14px;right:14px;margin:0;padding:8px 12px;list-style:none;background:rgba(0,0,0,.7);border-radius:4px;display:grid;gap:3px}
+.slidev-layout .cap-medio .escenario ul.leyenda li {margin:0;color:white;font-size:14px;line-height:1.2;display:flex;align-items:center;gap:8px}
+.cap-medio .escenario ul.leyenda li::before {content:"";width:14px;height:10px;background:var(--c)}

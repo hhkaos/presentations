@@ -271,7 +271,7 @@ clicks: 5
   </header>
   <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
   <ol>
-    <li :class="{activa: $clicks===1, borrosa: $clicks<1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Percibir</strong><span>Ver y oír: detectar objetos · reconocer caras y voces · ver anomalías</span></li>
+    <li :class="{activa: $clicks===1, borrosa: $clicks<1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Percibir</strong><span>Ver, oír y sentir: detectar objetos · reconocer voces · leer sensores</span></li>
     <li :class="{activa: $clicks===2, borrosa: $clicks<2}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Predecir · recomendar · decidir · planificar</span></li>
     <li :class="{activa: $clicks===3, borrosa: $clicks<3}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><strong>Comunicar</strong><span>Entender y generar texto y voz · traducir · resumir · conversar</span></li>
     <li :class="{activa: $clicks===4, borrosa: $clicks<4}"><i class="i-ph-hand-grabbing" aria-hidden="true"></i><strong>Actuar</strong><span>Manipular objetos · desplazarse sin conductor · aplicar con precisión</span></li>
@@ -280,11 +280,11 @@ clicks: 5
 </section>
 
 <!--
-1 min 30 s · Esta es la idea que quiero que os llevéis. La IA intenta imitar capacidades humanas. Cuando os pregunten «¿para qué sirve la IA en el campo?», pensad en el cuerpo: ¿necesito ojos u oídos, cabeza, voz o manos?
+1 min 30 s · Esta es la idea que quiero que os llevéis. La IA intenta imitar capacidades humanas. Cuando os pregunten «¿para qué sirve la IA en el campo?», pensad en el cuerpo: ¿necesito ojos, oídos o piel, cabeza, voz o manos?
 
-[click] Percibir: reconocer qué hay en una señal. Sobre todo ver (visión artificial), también oír. Detectar y clasificar objetos, reconocer caras y voces, ver anomalías.
+[click] Percibir: reconocer qué hay en una señal. Ver (visión artificial), oír y sentir: la piel son los sensores de temperatura, humedad, luz o CO₂, que en el campo tienen un papel enorme. Detectar y clasificar objetos, reconocer voces, leer lo que dicen los sensores.
 
-[click] Pensar: predecir, recomendar, decidir, planificar. Aquí entra todo lo que viene de sensores: el sensor mide, la IA interpreta y anticipa.
+[click] Pensar: predecir, recomendar, decidir, planificar. Con lo que llega de los sentidos y los sensores, anticipa y decide.
 
 [click] Comunicar: entender y generar texto y voz, traducir, resumir, conversar. Aquí está la IA generativa.
 
@@ -299,7 +299,7 @@ Hay más (emociones, por ejemplo el análisis de sentimiento en reseñas), pero 
 
 ---
 title: Percibir
-clicks: 3
+clicks: 4
 ---
 
 <section class="folio cap-medio">
@@ -309,16 +309,17 @@ clicks: 3
     <figure><Cuerpo on="percibir" /></figure>
   </aside>
   <div class="escenario">
-    <div :class="{on: $clicks===0}"><video src="/capturas/grodi-robot.mp4" poster="/capturas/grodi-robot.jpg" autoplay loop muted playsinline></video><p><strong>Contar frutos y estimar la madurez</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
+    <div :class="{on: $clicks===0}"><video src="/capturas/grodi-robot.mp4" poster="/capturas/grodi-robot.jpg" autoplay loop muted playsinline></video><p><strong>Contar y clasificar frutos</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
     <div :class="{on: $clicks===1}"><video src="/capturas/ar-gafas.mp4" poster="/capturas/ar-gafas.jpg" autoplay loop muted playsinline></video><p><strong>Reconocer insectos en la hoja</strong><span>AR-Entomozoom · Hispatec y Tecnova · <a href="https://ar-entomozoom.com" target="_blank">ar-entomozoom.com</a></span></p></div>
     <div :class="{on: $clicks===2}"><img src="/capturas/agrisens-trampa.jpg" alt="Trampa digital de AgriSens colgada entre tomateras" /><p><strong>Contar insectos en trampas</strong><span>AgriSens · <a href="https://agrisens.es" target="_blank">agrisens.es</a></span></p></div>
-    <div :class="{on: $clicks===3}" class="contener"><img src="/casos/invernaderos-2026.png" alt="Zona de Almería: imagen de satélite, reconstrucción y cubiertas de invernadero detectadas en amarillo" /><p><strong>Detectar invernaderos desde el satélite</strong><span>Bai et al. 2026 · <a href="https://www.mdpi.com/2072-4292/18/18/3108" target="_blank">mdpi.com/2072-4292/18/18/3108</a></span></p></div>
+    <div :class="{on: $clicks===3}"><img src="/capturas/icoel-linea.jpg" alt="Línea de calibrado y clasificación de Icoel" /><p><strong>Clasificar tomates por calidad en la central</strong><span>CASI · Línea de Icoel y Tomra · <a href="https://www.freshplaza.com/europe/article/9879984/icoel-and-tomra-partner-for-a-new-line-in-almeria/" target="_blank">freshplaza.com</a></span></p></div>
+    <div :class="{on: $clicks===4}"><img src="/casos/poniente-cultivos.jpg" alt="Invernaderos del Poniente coloreados según el cultivo detectado" /><ul class="leyenda"><li style="--c:#8a2be2">Berenjena</li><li style="--c:#f2e600">Pepino</li><li style="--c:#3ddc1f">Pimiento</li><li style="--c:#ff1a1a">Tomate</li></ul><p><strong>Detectar invernaderos y clasificar el cultivo desde el satélite</strong><span>Imágenes multiespectrales · Aguilar et al. 2015, con la UAL · <a href="https://doi.org/10.3390/rs70607378" target="_blank">doi.org/10.3390/rs70607378</a></span></p></div>
   </div>
-  <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur · Plataforma Tierra (CC BY 4.0) · Bai et al. 2026 (CC BY 4.0)</footer>
+  <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur · Plataforma Tierra (CC BY 4.0) · Icoel · Aguilar et al. 2015 (CC BY 4.0)</footer>
 </section>
 
 <!--
-2 min · Percibir, sobre todo ver: es lo más maduro. Oír y oler (insectos por el sonido, narices electrónicas para la madurez) están en investigación; no he encontrado casos aquí.
+2 min 30 s · Percibir: ver, oír y sentir. Ver es lo más maduro. Sentir son los sensores (temperatura, humedad, luz, CO₂): miden, y lo que hace la IA con esas lecturas lo veremos en «pensar». Oír y oler (insectos por el sonido, narices electrónicas) están en investigación; no he encontrado casos aquí.
 
 Grodi, de aquí: el robot Vega 11 va colgado de un raíl por el invernadero, fotografía cada planta y cuenta los frutos. En el piloto de Cajamar en Las Palmerillas: 94 % de acierto contando tomates y 86 % en pimiento, porque las hojas tapan y la forma es irregular. ¿Qué pasa si una hoja tapa un tomate? Por eso se contrasta con un recuento manual.
 
@@ -326,14 +327,18 @@ Grodi, de aquí: el robot Vega 11 va colgado de un raíl por el invernadero, fot
 
 [click] AgriSens: una trampa con cámara que fotografía la placa adhesiva, cuenta las capturas de Tuta absoluta y avisa según la intensidad de la plaga. Probada en Las Palmerillas; en la encuesta de la jornada fue de las tecnologías con más intención de adopción.
 
-[click] Y desde el cielo: un estudio de 2026 con una zona de Almería. Imagen de satélite, reconstrucción y, en amarillo, lo que el modelo identifica como invernadero. Volveremos a esta imagen en el bloque de herramientas.
+[click] En la central: CASI ha encargado a Icoel y Tomra una línea de clasificación de tomate con un clasificador óptico (TOMRA 5S), prevista para noviembre de 2026. Cámaras que separan el producto por calidad y defectos. Ojo: la noticia habla de «clasificación óptica» y no detalla si usa IA; Tomra sí comercializa modelos de deep learning para detectar defectos (LUCAi), pero no he encontrado que se apliquen a esta línea. La foto es de una línea de Icoel, no necesariamente la de CASI.
+
+[click] Y desde el cielo: un estudio con participación de la UAL que no solo detecta los invernaderos del Poniente, sino que intenta clasificar qué se cultiva debajo (berenjena, pepino, pimiento, tomate). Usa imágenes multiespectrales: el satélite «ve» más colores que el ojo humano, como el infrarrojo, y eso ayuda a distinguir cultivos. Volveremos a esto en el bloque de herramientas.
 
 Fuentes:
 Living Labs Cajamar (incluye la foto de AgriSens, CC BY 4.0) · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
 AR-Entomozoom · https://ar-entomozoom.com/
 Vídeo Grodi · https://www.youtube.com/watch?v=sUpR-0dj5aM
 Vídeo AR-Entomozoom · https://www.youtube.com/watch?v=4O5E20-eN_U
-Bai et al. 2026 · https://www.mdpi.com/2072-4292/18/18/3108
+Icoel y Tomra para CASI (FreshPlaza, 5/10/2026) · https://www.freshplaza.com/europe/article/9879984/icoel-and-tomra-partner-for-a-new-line-in-almeria/
+Tomra LUCAi · https://www.tomra.com/food/tomra-food-technology/lucai
+Aguilar et al. 2015 · https://doi.org/10.3390/rs70607378
 -->
 
 ---
@@ -349,8 +354,8 @@ clicks: 5
   </aside>
   <div class="escenario">
     <div :class="{on: $clicks===0}" class="mensaje"><p><strong>El sensor no es IA.</strong><span>La IA está en interpretar lo que mide.</span></p></div>
-    <div :class="{on: $clicks===1}"><img src="/capturas/pomix-oidio.jpg" alt="Hoja de calabacín con oídio" /><p><strong>Avisar del riesgo de oídio</strong><span>POMIX · Ikos · Las Palmerillas · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
-    <div :class="{on: $clicks===2}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><p><strong>Anticipar plagas con los datos del clima</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
+    <div :class="{on: $clicks===1}"><img src="/capturas/pomix-oidio.jpg" alt="Hoja de calabacín con oídio" /><p><strong>Avisar del riesgo de oídio</strong><span>POMIX · Ikos · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
+    <div :class="{on: $clicks===2}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><p><strong>Anticipar plagas con datos de sensores de humedad, temperatura, luz y CO₂</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
     <div :class="{on: $clicks===3}"><img src="/capturas/grodi-tablet.jpg" alt="Tablet con datos de calibre y producción por planta" /><p><strong>Estimar la producción de cada planta</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
     <div :class="{on: $clicks===4}" class="contener"><img src="/capturas/casi-proyecto.jpg" alt="Infografía del proyecto de I+D de CASI para planificar la central con IA" /><p><strong>Planificar el trabajo en la central</strong><span>CASI y CIT COEXPHAL · Proyecto anunciado · <a href="https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/" target="_blank">casi.es</a></span></p></div>
     <div :class="{on: $clicks===5}"><img src="/capturas/life-acclimate.jpg" alt="Trabajos en invernadero del proyecto LIFE ACCLIMATE" /><p><strong>Regar con modelos predictivos</strong><span>LIFE ACCLIMATE · UAL · Objetivo: −25 % de agua · <a href="https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-resiliencia-ante-condiciones-cambiantes-provocadas-por-cambio-climatico.html" target="_blank">interempresas.net</a></span></p></div>
@@ -459,8 +464,8 @@ clicks: 1
   <div>Bloque 1 · Capacidades · Casos de Almería</div>
   <h1>El mapa completo.</h1>
   <ol>
-    <li><p><span class="pin">Contar frutos<small>Grodi · Vega 11</small></span><span class="pin">Contar insectos en trampas<small>AgriSens</small></span></p><b><i class="i-ph-eye"></i>Percibir</b><p><span>Reconocer insectos<small>AR-Entomozoom</small></span><span>Invernaderos desde el satélite<small>Bai et al. 2026</small></span></p></li>
-    <li><p><span class="pin">Avisar del oídio<small>POMIX · Ikos</small></span><span>Anticipar plagas con el clima<small>Eurosol y Savian</small></span></p><b><i class="i-ph-brain"></i>Pensar</b><p><span>Planificar la central<small>CASI y CIT COEXPHAL</small></span><span>Regar con predicciones<small>LIFE ACCLIMATE · UAL</small></span></p></li>
+    <li><p><span class="pin">Contar y clasificar frutos<small>Grodi · Vega 11</small></span><span class="pin">Contar insectos en trampas<small>AgriSens</small></span></p><b><i class="i-ph-eye"></i>Percibir</b><p><span>Reconocer insectos<small>AR-Entomozoom</small></span><span>Clasificar tomates<small>CASI · Icoel y Tomra</small></span><span>Cultivos desde el satélite<small>Aguilar et al. · UAL</small></span></p></li>
+    <li><p><span class="pin">Avisar del oídio<small>POMIX · Ikos</small></span><span>Anticipar plagas con sensores<small>Eurosol y Savian</small></span></p><b><i class="i-ph-brain"></i>Pensar</b><p><span>Planificar la central<small>CASI y CIT COEXPHAL</small></span><span>Regar con predicciones<small>LIFE ACCLIMATE · UAL</small></span></p></li>
     <li><p><span>Cuaderno de campo por WhatsApp<small>Hispatec · Margaret</small></span></p><b><i class="i-ph-chat-circle-text"></i>Comunicar</b><p><span>Diagnosticar plagas conversando<small>Agualytics</small></span><span>Atender clientes por WhatsApp<small>ManyContacts</small></span></p></li>
     <li><p><span>Pulverizar la dosis justa<small>UAL</small></span></p><b><i class="i-ph-hand-grabbing"></i>Actuar</b><p><span>Recolectar tomates<small>UAL · Investigación</small></span></p></li>
     <li class="apagado"><p><span>Insectos por el sonido<small>En investigación · Sin casos locales</small></span></p><b><i class="i-ph-ear"></i>Oír · Oler</b><p><span>Madurez por el olor<small>En investigación · Sin casos locales</small></span></p></li>

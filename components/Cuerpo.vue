@@ -9,7 +9,7 @@ const es = (...p: string[]) => p.some(x => activo.value.has(x))
 
 <template>
   <svg class="cuerpo-svg" viewBox="0 0 220 400" role="img" aria-label="Silueta humana con la capacidad activa resaltada">
-    <g :class="['figura', { piel: es('sentir') }]">
+    <g :class="['figura', { piel: es('percibir', 'sentir') }]">
       <!-- brazos: contorno + relleno -->
       <g :class="['brazos', { on: es('actuar') }]">
         <path class="contorno" d="M72 128 L44 206 L38 268 M148 128 L176 206 L182 268" />
