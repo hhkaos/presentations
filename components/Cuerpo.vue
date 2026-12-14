@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 
+// actuar ilumina brazos y piernas
 // on: partes activas separadas por espacios: percibir (o ver / oir) pensar comunicar (o hablar) actuar
 const props = defineProps<{ on?: string }>()
 const activo = computed(() => new Set((props.on || '').split(/\s+/).filter(Boolean)))
@@ -16,7 +17,7 @@ const es = (...p: string[]) => p.some(x => activo.value.has(x))
         <path class="relleno" d="M72 128 L44 206 L38 268 M148 128 L176 206 L182 268" />
       </g>
       <!-- piernas -->
-      <g class="piernas">
+      <g :class="['piernas', { on: es('actuar') }]">
         <path class="contorno" d="M92 236 L88 372 M128 236 L132 372" />
         <path class="relleno" d="M92 236 L88 372 M128 236 L132 372" />
       </g>
@@ -58,8 +59,8 @@ const es = (...p: string[]) => p.some(x => activo.value.has(x))
 .figura .parte { fill: #e3eaf3; stroke: #a9b9cb; stroke-width: 3; transition: all .4s; }
 .figura .contorno { fill: none; stroke: #a9b9cb; stroke-width: 27; stroke-linecap: round; stroke-linejoin: round; transition: all .4s; }
 .figura .relleno { fill: none; stroke: #e3eaf3; stroke-width: 21; stroke-linecap: round; stroke-linejoin: round; transition: all .4s; }
-.brazos.on .contorno { stroke: #004f99; }
-.brazos.on .relleno { stroke: #0066c5; }
+.brazos.on .contorno, .piernas.on .contorno { stroke: #004f99; }
+.brazos.on .relleno, .piernas.on .relleno { stroke: #0066c5; }
 .figura.piel .parte { stroke: #0066c5; stroke-width: 5; }
 .figura.piel .contorno { stroke: #0066c5; stroke-width: 29; }
 .figura.piel { filter: drop-shadow(0 0 8px rgba(0, 102, 197, .55)); }
