@@ -853,6 +853,42 @@ Fuente · https://www.esri.com/arcgis-blog/products/arcgis/geoai/whats-new-in-ge
 -->
 
 ---
+title: Recurso · Datos abiertos
+clicks: 1
+---
+
+<section class="folio recurso">
+  <div class="texto">
+    <div>Bloque 3 · Recurso</div>
+    <h1>Los datos, para que juguéis.</h1>
+    <p class="sub">Un mapa con datos públicos de Almería, gratis y sin registrarse.</p>
+    <ul>
+      <li><i class="i-ph-drop" aria-hidden="true"></i>Nitratos en el agua</li>
+      <li><i class="i-ph-plant" aria-hidden="true"></i>Parcelas y cultivos (SIGPAC)</li>
+      <li><i class="i-ph-map-trifold" aria-hidden="true"></i>Usos del suelo y satélite</li>
+      <li><i class="i-ph-users-three" aria-hidden="true"></i>Población y comercios</li>
+    </ul>
+    <p class="remate" v-click="1">Con estos datos y los vuestros, una app como la de las gasolineras. Sin programar.</p>
+    <a class="abrir" href="https://www.arcgis.com/apps/mapviewer/index.html?webmap=c3cde22e6d2d48429c5910499bae041b" target="_blank"><i class="i-ph-arrow-square-out" aria-hidden="true"></i>Abrir el mapa</a>
+  </div>
+  <figure>
+    <img src="/capturas/mapa-datos-abiertos.jpg" alt="Mapa de Almería con puntos de control de nitratos en verde, amarillo y rojo; los rojos se concentran en la costa">
+    <figcaption>Nitratos en aguas subterráneas, 2024 · MITECO</figcaption>
+  </figure>
+</section>
+
+<!--
+1 min · Os dejo un recurso. He reunido en un mapa datos públicos que se pueden abrir sin cuenta: nitratos en el agua, zonas de uso sostenible de fitosanitarios, parcelas de Catastro, recintos SIGPAC y cultivo declarado, usos del suelo (SIOSE y Sentinel-2 año a año), población por sección censal y comercios de OpenStreetMap.
+
+Al abrirlo se ve la capa de nitratos: verde bajo, amarillo medio, rojo alto. Es lo que dicen los datos públicos; no lo interpreto más allá.
+
+[click] Esto conecta con el buscador de gasolineras: con estos datos y los vuestros (clientes, fincas, almacenes) se puede montar una app parecida a la que se le pregunta en lenguaje normal. Y lo de siempre: revisad la licencia de cada capa antes de reutilizarla.
+
+Mapa · https://www.arcgis.com/apps/mapviewer/index.html?webmap=c3cde22e6d2d48429c5910499bae041b
+Fuentes: MITECO (nitratos, ZUSF), Catastro (INSPIRE), FEGA (SIGPAC), IGN (SIOSE), INE (censo 2025, publicado por Esri España), OpenStreetMap, Copernicus Sentinel-2 y Esri/Impact Observatory.
+-->
+
+---
 title: Bloque 4 · Criterio
 ---
 
