@@ -17,7 +17,7 @@ Los fotogramas y clips de esta carpeta proceden de vídeos públicos de YouTube.
 | `ikos-sensores.jpg` | Sensores de Ikos junto a plantas de pimiento | «Tecnología de última generación para el ahorro de agua», Portalfruticola, 2023 · https://www.portalfruticola.com/noticias/2023/05/10/tecnologia-de-ultima-generacion-para-el-ahorro-de-agua |
 | `fertirriego-visita.jpg` | Visita a los ensayos de Las Palmerillas | «Living Labs Cajamar: primeros resultados…», Plataforma Tierra, 2026 · CC BY 4.0 · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero |
 | `agualytics.jpg` | Imagen de marca de Agualytics | agualytics.com (og:image) |
-| `manycontacts.jpg` | Logotipo de ManyContacts | manycontacts.com (og:image) |
+| `manycontacts-flujos.jpg` | Captura del editor de flujos de WhatsApp | manycontacts.com (assets/flows-editor.png) |
 | `ual-robot-invernadero.jpg` | Robot de la UAL en un invernadero de tomate | «La oportunidad de utilizar robots en agricultura», F. Rodríguez Díaz, Universidad de Almería, 2017 · https://www.cde.ual.es/wp-content/uploads/2017/05/Presentación-Robótica-agrícola-F-Rodríguez-2017.pdf |
 
 | la-palma-rafi.jpg | Robot humanoide «Rafi» de La Palma en Fruit Attraction 2026 (recorte) | Plataforma Tierra (Cajamar), CC BY 4.0 · https://www.plataformatierra.es/innovacion/dato-robot-robotizacion-invernadero-ya-ha |

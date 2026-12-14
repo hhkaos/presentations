@@ -417,9 +417,9 @@ clicks: 2
       <span class="etiqueta">Ilustración</span>
       <span class="eslabon">Producción</span><p><strong>Rellenar el cuaderno de campo con notas de voz por WhatsApp</strong><span>Hispatec · Margaret · <a href="https://www.hispatec.com" target="_blank">hispatec.com</a></span></p>
     </div>
-    <div :class="{on: $clicks===2}" class="contener marca" style="background:#2148e8"><img src="/capturas/manycontacts.jpg" alt="Logotipo de ManyContacts" /><span class="eslabon">Comercialización</span><p><strong>Atender a clientes por WhatsApp con IA</strong><span>ManyContacts · David Lorenzo · <a href="https://www.manycontacts.com" target="_blank">manycontacts.com</a></span></p></div>
+    <div :class="{on: $clicks===2}" class="contener" style="background:white"><img src="/capturas/manycontacts-flujos.jpg" alt="Editor de flujos de WhatsApp de ManyContacts: mensaje entrante, respuesta automática y asignación a un agente" /><span class="eslabon">Comercialización</span><p><strong>Atender a clientes por WhatsApp con IA</strong><span>ManyContacts · David Lorenzo · <a href="https://www.manycontacts.com" target="_blank">manycontacts.com</a></span></p></div>
   </div>
-  <footer>Imagen: ManyContacts</footer>
+  <footer>Imagen: captura del editor de flujos, web de ManyContacts</footer>
 </section>
 
 <!--
@@ -429,7 +429,7 @@ Empieza por la idea: la barrera de muchas tecnologías es tener que aprender otr
 
 [click] Hispatec, de aquí, con Margaret: el agricultor manda una nota de voz por WhatsApp, se apunta en el cuaderno de campo y el plan de riego le vuelve por el mismo chat, sin abrir ninguna aplicación. Como dicen ellos, el lenguaje natural «es un acelerador en la adopción». (La conversación de la pantalla es una ilustración, no una captura real.)
 
-[click] Y fuera del campo: ManyContacts, de David Lorenzo, almeriense, para que el equipo y agentes de IA atiendan juntos a los clientes por WhatsApp. Sirve a una comercializadora o a una cooperativa igual que a cualquier empresa.
+[click] Y fuera del campo: ManyContacts, de David Lorenzo, almeriense, para que el equipo y agentes de IA atiendan juntos a los clientes por WhatsApp. En la pantalla, su editor de flujos: entra un mensaje, se responde solo y, si hace falta, pasa a una persona. Sirve a una comercializadora o a una cooperativa igual que a cualquier empresa.
 
 Fuentes:
 Hispatec por WhatsApp · Seminario Redagrícola (min 55:34) · https://www.youtube.com/watch?v=D2gF4VY9U8o
