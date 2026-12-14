@@ -543,7 +543,7 @@ clicks: 6
 <section class="folio imita tu">
   <header>
     <div>② En tus manos · Con un asistente de IA</div>
-    <h1>Y a título personal, ¿cómo lo puedes usar tú?</h1>
+    <h1>¿Cómo lo puedes usar tú? (a título personal)</h1>
   </header>
   <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
   <ol>
@@ -551,7 +551,7 @@ clicks: 6
     <li :class="{activa: $clicks===2, borrosa: $clicks<2}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Preparar una reunión · interpretar datos · que te lleve la contraria</span></li>
     <li :class="{activa: $clicks===3, borrosa: $clicks<3}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><strong>Comunicar</strong><span>Redactar contenidos, respuestas, etc. · resumir un documento</span></li>
     <li :class="{activa: $clicks===4, borrosa: $clicks<4}"><i class="i-ph-hand-grabbing" aria-hidden="true"></i><strong>Actuar</strong><span>La fórmula de Excel o la automatización que nunca supiste hacer</span></li>
-    <li class="base" :class="{activa: $clicks===5, borrosa: $clicks<5}"><i class="i-ph-graduation-cap" aria-hidden="true"></i><strong>Aprender</strong><span>Que te lo explique para que lo entiendas (a tu nivel) · investigar</span></li>
+    <li class="base" :class="{activa: $clicks===5, borrosa: $clicks<5}"><i class="i-ph-graduation-cap" aria-hidden="true"></i><strong>Aprender</strong><span>Investigar y que te explique a medida, para que lo entiendas</span></li>
   </ol>
   <p class="remate" v-click="6">La IA bien usada te ayuda a hacer tu trabajo mejor.</p>
 </section>
@@ -619,8 +619,8 @@ clicks: 3
 ---
 
 <section class="folio prompt local">
-  <div>② En tus manos · Consejo práctico · Ejemplo</div>
-  <h1>¿Lo haces cada semana?<br>Enséñaselo una vez.</h1>
+  <div>② En tus manos · Consejo práctico · Ejemplo: Skills/Habilidades</div>
+  <h1 style="font-size:3rem">¿Alguna tarea que hagas habitualmente?<br>Ponlo por escrito.</h1>
   <article v-click="1"><strong>Qué es</strong><span>Instrucciones y documentos reutilizables.</span></article>
   <article v-click="2"><strong>Ejemplo</strong><span>Responder a clientes: idioma, tono, qué no prometer.</span></article>
   <article v-click="3"><strong>Dónde</strong><span>Claude · Gemini · ChatGPT<small>Gratis en Claude y Gemini (+18) · En ChatGPT, solo planes de empresa</small></span></article>
