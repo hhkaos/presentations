@@ -406,3 +406,8 @@
 .cierre .qr {display:flex;flex-direction:column;align-items:center;gap:10px;background:white;border-radius:18px;padding:18px 18px 14px;text-decoration:none;border:0;box-shadow:0 10px 40px rgba(0,0,0,.5)}
 .cierre .qr img {width:230px;height:230px;display:block}
 .cierre .qr strong {color:#161617;font-size:26px;font-weight:700;letter-spacing:-.02em}
+.cap-medio aside > div {font-size:17px;white-space:nowrap;margin-bottom:4px}
+.cap-medio h1 {font-size:34px;gap:8px}
+.cap-medio h1 i {font-size:32px}
+.cap-medio aside > div {text-align:center}
+.cap-medio h1 {justify-content:center}

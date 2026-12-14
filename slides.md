@@ -404,7 +404,7 @@ clicks: 2
 <section class="folio cap-medio">
   <aside>
     <div>① En el sector · 3 de 4</div>
-    <h1 style="font-size:35px"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Comunicar</h1>
+    <h1><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Comunicar</h1>
     <figure><Cuerpo on="comunicar" /></figure>
   </aside>
   <div class="escenario">
@@ -439,7 +439,7 @@ ManyContacts · https://www.manycontacts.com/ (origen almeriense: dato del ponen
 
 ---
 title: Actuar
-clicks: 4
+clicks: 3
 ---
 
 <section class="folio cap-medio">
@@ -449,11 +449,10 @@ clicks: 4
     <figure><Cuerpo on="actuar" /></figure>
   </aside>
   <div class="escenario">
-    <div :class="{on: $clicks===0}" class="mensaje"><p><strong>Lo más difícil.</strong><span>En el mundo físico, un error se paga.</span></p></div>
-    <div :class="{on: $clicks===1}"><img src="/ilustraciones/pulverizador.svg" alt="Ilustración: pulverizador con sensor LiDAR que da más producto a las plantas más grandes" /><span class="etiqueta">Ilustración</span><span class="eslabon">Producción</span><p><strong>Pulverizar la dosis justa según la planta</strong><span>UAL · Sensor LiDAR · Finca UAL-Anecoop</span></p></div>
-    <div :class="{on: $clicks===2}"><img src="/capturas/ual-robot-invernadero.jpg" alt="Robot de la Universidad de Almería entre filas de tomate en un invernadero" /><span class="eslabon">Producción</span><p><strong>Recolectar tomates con visión y un brazo robótico</strong><span>UAL · Investigación · <a href="https://www.cde.ual.es/wp-content/uploads/2017/05/Presentación-Robótica-agrícola-F-Rodríguez-2017.pdf" target="_blank">ual.es</a></span></p></div>
-    <div :class="{on: $clicks===3}"><img src="/ilustraciones/paletizado.svg" alt="Ilustración: cajas en una cinta, un vehículo sin conductor y un paletizador automático" /><span class="etiqueta">Ilustración</span><span class="eslabon">Central</span><p><strong>Mover cajas y paletizar en la central</strong><span>Vicasol · Vehículos sin conductor · <a href="https://www.aenverde.es/un-vistazo-a-la-transformacion-digital-del-campo-almeriense" target="_blank">aenverde.es</a></span></p></div>
-    <div :class="{on: $clicks===4}"><img src="/capturas/la-palma-rafi.jpg" alt="Rafi, el robot humanoide de la cooperativa La Palma, en el estand de Cajamar en Fruit Attraction 2026" /><span class="eslabon">Central</span><p><strong>Despaletizar cajas de 17 kg con un robot humanoide</strong><span>La Palma · Robot «Rafi» · Carchuna (Granada) · <a href="https://www.plataformatierra.es/innovacion/dato-robot-robotizacion-invernadero-ya-ha" target="_blank">plataformatierra.es</a></span></p></div>
+    <div :class="{on: $clicks===0}"><img src="/ilustraciones/pulverizador.svg" alt="Ilustración: pulverizador con sensor LiDAR que da más producto a las plantas más grandes" /><span class="etiqueta">Ilustración</span><span class="eslabon">Producción</span><p><strong>Pulverizar la dosis justa según la planta</strong><span>UAL · Sensor LiDAR · Finca UAL-Anecoop</span></p></div>
+    <div :class="{on: $clicks===1}"><img src="/capturas/ual-robot-invernadero.jpg" alt="Robot de la Universidad de Almería entre filas de tomate en un invernadero" /><span class="eslabon">Producción</span><p><strong>Recolectar tomates con visión y un brazo robótico</strong><span>UAL · Investigación · <a href="https://www.cde.ual.es/wp-content/uploads/2017/05/Presentación-Robótica-agrícola-F-Rodríguez-2017.pdf" target="_blank">ual.es</a></span></p></div>
+    <div :class="{on: $clicks===2}"><img src="/ilustraciones/paletizado.svg" alt="Ilustración: cajas en una cinta, un vehículo sin conductor y un paletizador automático" /><span class="etiqueta">Ilustración</span><span class="eslabon">Central</span><p><strong>Mover cajas y paletizar en la central</strong><span>Vicasol · Vehículos sin conductor · <a href="https://www.aenverde.es/un-vistazo-a-la-transformacion-digital-del-campo-almeriense" target="_blank">aenverde.es</a></span></p></div>
+    <div :class="{on: $clicks===3}"><img src="/capturas/la-palma-rafi.jpg" alt="Rafi, el robot humanoide de la cooperativa La Palma, en el estand de Cajamar en Fruit Attraction 2026" /><span class="eslabon">Central</span><p><strong>Despaletizar cajas de 17 kg con un robot humanoide</strong><span>La Palma · Robot «Rafi» · Carchuna (Granada) · <a href="https://www.plataformatierra.es/innovacion/dato-robot-robotizacion-invernadero-ya-ha" target="_blank">plataformatierra.es</a></span></p></div>
   </div>
   <footer>Imágenes: Universidad de Almería (2017) · Plataforma Tierra (CC BY 4.0) · Ilustraciones propias</footer>
 </section>
@@ -461,7 +460,7 @@ clicks: 4
 <!--
 1 min 30 s · Las manos. Lo más difícil: equivocarse al contar un tomate cuesta poco; equivocarse al pulverizar o al arrancar un fruto, mucho más. Por eso va más despacio.
 
-[click] En la UAL se ha probado un pulverizador que ajusta la dosis a la masa de la planta, con un sensor LiDAR y algoritmos de IA, en la finca UAL-Anecoop.
+En la UAL se ha probado un pulverizador que ajusta la dosis a la masa de la planta, con un sensor LiDAR y algoritmos de IA, en la finca UAL-Anecoop.
 
 [click] Y un robot que detecta los tomates con visión artificial (YOLOv8) y los recoge con un brazo. Es investigación. La foto es de un robot del mismo grupo de la UAL en un invernadero de tomate.
 
