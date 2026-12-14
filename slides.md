@@ -209,7 +209,7 @@ title: Qué vamos a ver
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI, IA generativa y skills</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI: mapas que ven y conversan</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
@@ -229,7 +229,7 @@ title: Bloque 1 · Capacidades
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI, IA generativa y skills</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI: mapas que ven y conversan</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
@@ -657,7 +657,7 @@ title: Bloque 2 · Datos
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI, IA generativa y skills</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI: mapas que ven y conversan</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
@@ -759,25 +759,46 @@ Combinar fuentes puede generar un valor que ninguna tiene por separado. Vamos a 
 -->
 
 ---
-title: El mismo territorio, capas nuevas
-clicks: 2
+title: Ejemplo · Dónde están mis clientes
+clicks: 4
 ---
 
-<section class="mapstage">
-  <Poniente :step="$clicks" />
-  <div class="mapCaption" v-if="$clicks !== 1">{{ $clicks === 0 ? 'Ortofoto del IGN · ¿Qué preguntas le haríais a este mapa?' : 'Cada capa responde a una pregunta. Juntas, a preguntas nuevas.' }}</div>
+<section class="folio socio">
+  <div class="texto">
+    <div>Bloque 2 · Datos · Ejemplo práctico <span class="idea-tag">Idea</span></div>
+    <h1>¿Dónde están mis clientes?</h1>
+    <ol>
+      <li :class="{on: $clicks>=1}"><i class="i-ph-question" aria-hidden="true"></i><span><strong>La pregunta</strong>Quiero vender directo: cajas a domicilio o tienda en la finca. ¿Dónde?</span></li>
+      <li :class="{on: $clicks>=2}"><i class="i-ph-stack" aria-hidden="true"></i><span><strong>Los datos</strong>Edad, renta y hogares por barrio · INE (gratis) o Living Atlas</span></li>
+      <li :class="{on: $clicks>=3}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><span><strong>La IA generativa</strong>Te ayuda a plantearlo, cruzar los datos y explicar el resultado</span></li>
+      <li :class="{on: $clicks>=4}"><i class="i-ph-sneaker-move" aria-hidden="true"></i><span><strong>Tú</strong>Lo compruebas sobre el terreno antes de decidir</span></li>
+    </ol>
+  </div>
+  <div class="capas">
+    <div :class="{on: $clicks<=2}" class="hueco"><i class="i-ph-users-three" aria-hidden="true"></i><p><strong>Grupo de edad predominante</strong><span>Captura pendiente · Living Atlas</span></p></div>
+    <div :class="{on: $clicks===3}" class="hueco"><i class="i-ph-coins" aria-hidden="true"></i><p><strong>Poder adquisitivo por habitante</strong><span>Captura pendiente · Living Atlas</span></p></div>
+    <div :class="{on: $clicks===4}" class="hueco"><i class="i-ph-house-line" aria-hidden="true"></i><p><strong>Tamaño de los hogares</strong><span>Captura pendiente · Living Atlas</span></p></div>
+  </div>
 </section>
 
 <!--
-3 min · Volvemos a la portada, pero ahora es un mapa vivo. La ortofoto del PNOA es una fotografía aérea corregida para usarla como mapa. ¿Qué preguntas le haríais? Recoge una.
+2 min · Un ejemplo que podéis hacer sin gran inversión, y que junta datos públicos con IA generativa. Es una idea, no un caso.
 
-[click] Superpón la red viaria. Acabamos de usar un SIG, un sistema de información geográfica: una herramienta para organizar, relacionar y analizar información que tiene una localización. Pide que alguien busque una salida de la A-7.
+[click] La pregunta de negocio: quiero vender directamente al consumidor, con cajas a domicilio o una tienda en la finca. ¿Dónde hay más clientes potenciales?
 
-[click] Ejemplos de preguntas que un SIG responde sin IA: dónde están mis clientes, cuáles están expuestos a un riesgo de inundación, qué hay cerca o cómo ordenar las visitas. Un cruce espacial o el cálculo de una ruta no necesitan inteligencia artificial.
+[click] Los datos ya existen. Gratis: el Atlas de Distribución de Renta de los Hogares del INE da la renta por municipio, distrito y sección censal (el nivel de barrio), con datos de 2024 publicados en octubre de 2026. Y el padrón da la edad. Con licencia de ArcGIS, Living Atlas tiene capas ya preparadas para España: grupo de edad predominante, poder adquisitivo, tamaño de los hogares (fuente: Michael Bauer Research).
 
-Sin conexión: vuelve a la portada y describe las capas.
+[click] La IA generativa no tiene los datos: os ayuda a usarlos. Descargáis la tabla del INE de los municipios de Almería, la subís al asistente y le preguntáis: «¿qué municipios a menos de 30 km de mi finca tienen más hogares y más renta?», «hazme un gráfico», «explícame qué significa esta columna». Y le pedís que os lleve la contraria: «¿qué me falta para decidir?».
 
-Fuentes · https://pnoa.ign.es/pnoa-imagen/visualizadores-y-servicios-web y https://www.ign.es/web/ide-area-nodo-ide-ign
+[click] Y vosotros lo comprobáis sobre el terreno: hablad con gente, mirad la competencia. Los datos orientan; no deciden.
+
+Ojo: los datos de renta son agregados por zona y vienen de Hacienda; no dicen nada de una persona concreta. No subáis al asistente datos personales de vuestros clientes.
+
+Capas de Living Atlas (requieren suscripción a ArcGIS Online):
+Predominant Age Group in Spain · https://www.arcgis.com/home/item.html?id=a41bdde5b6c2405384776a5315be8c03
+Purchasing Power per Capita in Spain · https://www.arcgis.com/home/item.html?id=f641c6ddf2f8465d882e18e091dbe197 (se retira en diciembre de 2026)
+Average Household Size and Total Households in Spain · https://www.arcgis.com/home/item.html?id=5b8ed9e4b7cf48e7954bcbe091a7af84
+INE ADRH (gratis) · https://www.ine.es/experimental/atlas/experimental_atlas.htm · https://www.ine.es/dyngs/Prensa/ADRH2023.htm
 -->
 
 ---
@@ -789,7 +810,7 @@ title: Bloque 3 · Herramientas
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI, IA generativa y skills</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI: mapas que ven y conversan</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
@@ -836,7 +857,7 @@ title: Bloque 4 · Criterio
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI, IA generativa y skills</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI: mapas que ven y conversan</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>

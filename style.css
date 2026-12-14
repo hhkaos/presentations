@@ -313,3 +313,25 @@
 .caminos li b {grid-row:1 / 3;font-size:40px;line-height:1;color:#99ccff;font-weight:500}
 .caminos li strong {font-size:28px;color:white;font-weight:650}
 .caminos li span {font-size:19px;color:#aaaab1;line-height:1.3;margin-top:4px}
+
+/* Ejemplo sociodemográfico */
+.socio {display:grid;grid-template-columns:1fr 1fr;column-gap:40px;padding:44px 56px 40px 64px;align-items:center}
+.socio .texto > div {color:#64646a;margin-bottom:8px}
+.socio h1 {font-size:42px;line-height:1.08;margin-bottom:22px}
+.socio .idea-tag {display:inline-block;margin-left:8px;padding:1px 10px;border:1.5px dashed #0066c5;border-radius:999px;color:#0066c5;font-size:.85em}
+.socio ol {list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.socio li {display:grid;grid-template-columns:34px 1fr;column-gap:12px;align-items:start;opacity:.18;transition:opacity .4s}
+.socio li.on {opacity:1}
+.socio li i {font-size:28px;color:#0066c5;margin-top:2px}
+.socio li strong {display:block;font-size:20px;font-weight:650;color:#161617}
+.socio li span {font-size:17px;color:#4a4a50;line-height:1.3}
+.socio .capas {position:relative;height:460px;border-radius:14px;overflow:hidden;background:#e6f0fa}
+.socio .capas > div {position:absolute;inset:0;opacity:0;transition:opacity .5s}
+.socio .capas > div.on {opacity:1}
+.socio .capas img {width:100%;height:100%;object-fit:cover;display:block}
+.socio .capas .hueco {background:linear-gradient(160deg,#e6f0fa,#cfe1f5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center}
+.socio .capas .hueco i {font-size:110px;color:#0066c5;opacity:.8}
+.socio .capas .hueco strong {display:block;font-size:24px;color:#161617}
+.socio .capas .hueco span {font-size:16px;color:#64646a}
+.socio > .texto, .socio > .capas {margin:0}
+.socio > .texto {color:#161617}
