@@ -173,14 +173,14 @@ clicks: 6
   <figure class="foto" role="img" aria-label="Raúl Jiménez dando una charla"></figure>
   <div class="texto">
     <div>Mi experiencia <small style="font-size:0.9rem; color:#aaa;margin-left:.5rem;">| Últimos 12 años</small></div>
-    <h1>Datos, mapas e IA</h1>
+    <h1>Tech, datos, mapas e IA</h1>
     <ol class="ruta" v-click="1">
-      <li>Ing. Informático</li><li>Autónomo</li><li>Startups</li><li>Pymes</li><li>Esri</li>
+      <li>Informático</li><li>Autónomo</li><li>Startups</li><li>Pymes</li><li>Esri</li>
     </ol>
-    <p class="nota" v-click="2">Esri: producimos software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar datos geolocalizados<br>5.500 empleados · Más de 100 países</p>
-    <article v-click="3"><strong>IA generativa</strong><span>Uso intensivo desde 2023 · formo a compañeros en Esri · charlas en California y Frankfurt</span></article>
+    <p class="nota" v-click="2">Sobre Esri: producimos software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar datos geolocalizados<br>5.500 empleados · Más de 100 países</p>
+    <article v-click="3"><strong>IA generativa</strong><span>Uso intensivo desde 2023 · formo a compañeros en Esri · charlas en España y fuera</span></article>
     <article v-click="4"><strong>Agritech</strong><span>Como responsable de innovación en Esri España, colaboré con empresas del sector como Hispatec, oSIGris o ASAJA</span></article>
-    <article v-click="5"><strong>Vuestro terreno</strong><span>El sector agroalimentario. No soy especialista en agronomía: eso lo ponéis vosotros.</span></article>
+    <article v-click="5"><strong>Vuestro terreno</strong><span>El sector agroalimentario. No soy especialista en agro: en eso me dais mil vueltas.</span></article>
     <footer v-click="6">rauljimenez.info</footer>
   </div>
 </section>
