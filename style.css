@@ -166,6 +166,7 @@
 .sobremi footer {margin-top:18px;font-size:15px;color:#0066c5;font-weight:600}
 .razones li {color:#161617;font-size:42px}
 .razones li:last-child {color:#0066c5}
+.razones li:nth-last-child(2) {color:#161617}
 .slidev-layout .verbos .razones {margin:28px 0 0;padding:0}
 
 /* Demo 1: usos posibles */

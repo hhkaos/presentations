@@ -667,7 +667,7 @@ title: Bloque 2 · Datos
 
 ---
 title: Por qué empezar por los datos
-clicks: 2
+clicks: 3
 ---
 
 <section class="folio verbos">
@@ -676,6 +676,7 @@ clicks: 2
   <ul class="razones">
     <li v-click="1">Basura entra, basura sale.</li>
     <li v-click="2">Sin contexto, se lo inventa.</li>
+    <li v-click="3">→ Más y mejor contexto, mejores respuestas.</li>
   </ul>
 </section>
 
@@ -688,7 +689,9 @@ La IA aprende de datos. Los modelos como ChatGPT existen porque se han entrenado
 
 Antes del clic, la broma: «¿Sabéis qué es lo que peor se le da decir a la IA generativa?». Pausa, deja que alguien conteste. «"No lo sé"».
 
-[click] Y por eso: sin contexto, se lo inventa. En la IA generativa hay algo más que los datos: el contexto. Si le preguntas algo sin darle información (documentos, datos, para qué lo quieres), rellena los huecos con lo que le parece más probable, y lo dice con la misma seguridad que si fuera cierto. Por eso en la demo le dábamos fuentes: responde sobre ellas y te cita de dónde lo saca. Vamos a ver qué datos tenéis ya.
+[click] Y por eso: sin contexto, se lo inventa. En la IA generativa hay algo más que los datos: el contexto. Si le preguntas algo sin darle información (documentos, datos, para qué lo quieres), rellena los huecos con lo que le parece más probable, y lo dice con la misma seguridad que si fuera cierto. Por eso en la demo le dábamos fuentes: responde sobre ellas y te cita de dónde lo saca.
+
+[click] Por tanto: cuanta más información relevante le deis (vuestros documentos, vuestros datos, para qué lo queréis), mejores respuestas. Ojo, «relevante»: no se trata de echarle todo, sino lo que hace falta para esa pregunta; si le dais mucho ruido, también se confunde. Vamos a ver qué datos tenéis ya.
 -->
 
 ---
