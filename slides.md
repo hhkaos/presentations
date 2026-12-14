@@ -210,15 +210,15 @@ title: Qué vamos a ver
 <section class="folio pilares">
   <div>Qué vamos a ver</div>
   <ol>
-    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
+    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?<br>¿Y tú con ella?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI: mapas que ven y conversan</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>GeoAI</strong><span>IA aplicada a mapas y datos geográficos</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
 
 <!--
-30 s · Cuatro pasos. Primero, qué sabe hacer la IA, con casos de aquí, y cómo investigarlo vosotros mismos. Después, los datos: los vuestros y los que están a vuestra disposición. Luego, las herramientas: la IA de siempre, los mapas y la IA generativa. Por último, el criterio: cómo experimentar sin riesgos innecesarios.
+30 s · Cuatro pasos. Primero, las capacidades: qué sabe hacer la IA, con casos de aquí, y qué podéis hacer vosotros mañana con un asistente. Después, los datos: los vuestros y los públicos. Luego, GeoAI: lo último en IA con mapas, y un mapa con datos abiertos de Almería para que juguéis. Por último, el criterio: cómo experimentar sin riesgos innecesarios.
 
 Esta imagen volverá a aparecer para que sepamos en qué punto estamos.
 -->
@@ -230,9 +230,9 @@ title: Bloque 1 · Capacidades
 <section class="folio pilares activo-1">
   <div>Bloque 1</div>
   <ol>
-    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
+    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?<br>¿Y tú con ella?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI: mapas que ven y conversan</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>GeoAI</strong><span>IA aplicada a mapas y datos geográficos</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
@@ -658,9 +658,9 @@ title: Bloque 2 · Datos
 <section class="folio pilares activo-2">
   <div>Bloque 2</div>
   <ol>
-    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
+    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?<br>¿Y tú con ella?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI: mapas que ven y conversan</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>GeoAI</strong><span>IA aplicada a mapas y datos geográficos</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
@@ -805,15 +805,15 @@ INE ADRH (gratis) · https://www.ine.es/experimental/atlas/experimental_atlas.ht
 -->
 
 ---
-title: Bloque 3 · Herramientas
+title: Bloque 3 · GeoAI
 ---
 
 <section class="folio pilares activo-3">
   <div>Bloque 3</div>
   <ol>
-    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
+    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?<br>¿Y tú con ella?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI: mapas que ven y conversan</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>GeoAI</strong><span>IA aplicada a mapas y datos geográficos</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
@@ -898,9 +898,9 @@ title: Bloque 4 · Criterio
 <section class="folio pilares activo-4">
   <div>Bloque 4</div>
   <ol>
-    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
+    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?<br>¿Y tú con ella?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
-    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>GeoAI: mapas que ven y conversan</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>GeoAI</strong><span>IA aplicada a mapas y datos geográficos</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
   </ol>
 </section>
