@@ -122,7 +122,7 @@ clicks: 5
 ---
 
 <section class="folio prompt ecuacion">
-  <div>Por qué formarse</div>
+  <div>Qué hacer</div>
   <h1>Para que no te la cuelen.</h1>
   <p v-click="1" class="duda">¿Habéis pillado a ChatGPT en un error sobre algo que domináis?</p>
   <p v-click="2">Si no sabes del tema, todo suena bien.</p>
