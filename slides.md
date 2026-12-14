@@ -118,7 +118,7 @@ clicks: 7
 
 ---
 title: Criterio y profesionales de confianza
-clicks: 5
+clicks: 4
 ---
 
 <section class="folio prompt ecuacion">
@@ -126,12 +126,9 @@ clicks: 5
   <h1>Para que no te la cuelen.</h1>
   <p v-click="1" class="duda">¿Habéis pillado a ChatGPT en un error sobre algo que domináis?</p>
   <p v-click="2">Si no sabes del tema, todo suena bien.</p>
-  <ol>
-    <li v-click="3"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Formación</strong><span>Lo básico de la IA:<br>qué puede y qué no</span></li>
-    <li v-click="4" class="op">+</li>
-    <li v-click="4"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Profesionales de confianza</strong><span>Con experiencia en IA<br>o en cualquier otra área</span></li>
-    <li v-click="5" class="op">=</li>
-    <li v-click="5" class="res"><i class="i-ph-compass" aria-hidden="true"></i><strong>Criterio</strong></li>
+  <ol class="acciones">
+    <li v-click="3"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Fórmate</strong><span>Lo básico de la IA:<br>qué puede y qué no</span></li>
+    <li v-click="4"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Rodéate de profesionales</strong><span>Con experiencia en IA<br>o en cualquier otra área</span></li>
   </ol>
 </section>
 
@@ -148,7 +145,7 @@ clicks: 5
 
 [click] Y rodearse de profesionales de confianza, con formación y experiencia, ya sea en IA o en cualquier otra área: agronomía, derecho, finanzas, seguridad alimentaria. Personas cuyo criterio respetamos, que nos ayudan a separar el grano de la paja y que nos dicen también lo que no queremos oír. Nadie puede verificarlo todo solo. Democratizar el acceso a la tecnología no es democratizar la experiencia.
 
-[click] Las dos cosas juntas dan criterio. Anuncia el cierre: «Al final de la charla volveré a esta idea».
+Anuncia el cierre: «Al final de la charla volveré a esta idea».
 -->
 
 ---

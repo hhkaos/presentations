@@ -139,3 +139,11 @@
 .ecuacion li.op {width:auto;font-size:56px;font-weight:300;color:#666;margin-top:8px}
 .ecuacion li.res i {color:#4da3ff}
 .ecuacion li.res strong {font-size:44px;color:#4da3ff}
+.ecuacion ol.acciones {justify-content:flex-start;gap:90px;margin-top:44px}
+.ecuacion ol.acciones li {flex-direction:row;align-items:flex-start;text-align:left;width:440px;gap:22px}
+.ecuacion ol.acciones li i {flex:none;width:64px;height:64px;margin:0}
+.ecuacion ol.acciones li strong {display:block;font-size:34px;line-height:1.05}
+.ecuacion ol.acciones li span {display:block;font-size:21px;margin-top:6px;line-height:1.3}
+.ecuacion ol.acciones li > strong, .ecuacion ol.acciones li > span {grid-column:2}
+.ecuacion ol.acciones li {display:grid;grid-template-columns:64px 1fr;grid-template-rows:auto auto;align-content:start;align-items:start;column-gap:22px;row-gap:0}
+.ecuacion ol.acciones li i {grid-row:1 / span 2}
