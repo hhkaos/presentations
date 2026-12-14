@@ -787,11 +787,11 @@ clicks: 2
 
 <section class="folio geotabs">
   <div>Bloque 3 · GeoAI · Inteligencia artificial aplicada a datos y mapas geo</div>
-  <ul class="pestanas"><li :class="{on: $clicks===0}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Preguntar a un mapa</li><li :class="{on: $clicks===1}"><i class="i-ph-gas-pump" aria-hidden="true"></i>Buscador de gasolineras</li><li :class="{on: $clicks===2}"><i class="i-ph-arrows-left-right" aria-hidden="true"></i>Detectar cambios</li></ul>
+  <ul class="pestanas"><li :class="{on: $clicks===0}"><i class="i-ph-arrows-left-right" aria-hidden="true"></i>Detectar cambios</li><li :class="{on: $clicks===1}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Preguntar a un mapa</li><li :class="{on: $clicks===2}"><i class="i-ph-gas-pump" aria-hidden="true"></i>Buscador de gasolineras</li></ul>
   <div class="pantalla">
-    <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-trigo.mp4" autoplay loop muted playsinline controls title="Doble clic: pantalla completa" @dblclick="$event.target.requestFullscreen()"></video><p><strong>«¿Cuántos condados (~provincias) produjeron menos trigo en 2022 que en 2017?»</strong><span>Muéstralos en el mapa. Cual fue el que produjo más en 2022. Llévame allí. Qué diferencia hay con respecto a la media de 2022</span></p></div>
-    <div :class="{on: $clicks===1}"><iframe v-if="$clicks===1" src="https://www.youtube-nocookie.com/embed/xode5ITR2XQ?autoplay=1&mute=1&rel=0" title="Buscador de gasolineras en España con chat #IA" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p><strong>«Muéstrame todas las gasolineras de Almería capital en el mapa y en una tabla»</strong><span>Buscador de gasolineras de España · Datos públicos · Plantilla Data Explorer, sin programar · Hecho por mí</span></p></div>
-    <div :class="{on: $clicks===2}"><video v-if="$clicks===2" src="/capturas/esri-geoai-cambios.mp4" autoplay loop muted playsinline controls title="Doble clic: pantalla completa" @dblclick="$event.target.requestFullscreen()"></video><p><strong>Antes y después: identificar qué ha cambiado</strong><span>Imágenes de radar de un glaciar · Podrían ser las canteras de Macael ;P</span></p></div>
+    <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-cambios.mp4" autoplay loop muted playsinline controls title="Doble clic: pantalla completa" @dblclick="$event.target.requestFullscreen()"></video><p><strong>Antes y después: identificar qué ha cambiado</strong><span>Imágenes de radar de un glaciar · Podrían ser las canteras de Macael ;P</span></p></div>
+    <div :class="{on: $clicks===1}"><video v-if="$clicks===1" src="/capturas/esri-geoai-trigo.mp4" autoplay loop muted playsinline controls title="Doble clic: pantalla completa" @dblclick="$event.target.requestFullscreen()"></video><p><strong>«¿Cuántos condados (~provincias) produjeron menos trigo en 2022 que en 2017?»</strong><span>Muéstralos en el mapa. Cual fue el que produjo más en 2022. Llévame allí. Qué diferencia hay con respecto a la media de 2022</span></p></div>
+    <div :class="{on: $clicks===2}"><iframe v-if="$clicks===2" src="https://www.youtube-nocookie.com/embed/xode5ITR2XQ?autoplay=1&mute=1&rel=0" title="Buscador de gasolineras en España con chat #IA" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p><strong>«Muéstrame todas las gasolineras de Almería capital en el mapa y en una tabla»</strong><span>Buscador de gasolineras de España · Datos públicos · Plantilla Data Explorer, sin programar · Hecho por mí</span></p></div>
   </div>
   <footer>Vídeos: Esri, «What's new in geospatial AI» (noviembre de 2026) · Gasolineras: vídeo propio</footer>
 </section>
@@ -799,14 +799,14 @@ clicks: 2
 <!--
 4 min · Tres ejemplos de lo último en IA con mapas. No son de aquí ni todos de agricultura, pero son lo más nuevo y os ayudan a imaginar. Los he elegido porque se habla con el mapa, en lenguaje cotidiano. Trabajo en Esri: os enseño lo que conozco, no os lo vendo. Hay herramientas parecidas de otros fabricantes y de código abierto.
 
-Preguntar a un mapa: un mapa de producción de trigo de Estados Unidos entre 2017 y 2022. Se le pregunta «¿cuántos condados produjeron menos trigo en 2022 que en 2017?», «muéstramelos», «¿cuál produjo más?», «llévame allí», «¿cómo se compara con la media nacional?». Imaginadlo con las superficies de cultivo de Almería o con las entradas de vuestra cooperativa. Está en beta.
+Detectar cambios: compara imágenes de dos fechas y señala lo que ha cambiado, no píxel a píxel sino por su significado. El ejemplo son glaciares con radar; aquí podrían ser invernaderos nuevos o abandonados, o daños tras una DANA o un temporal. Acordaos del vídeo de El Ejido de la portada: el cambio lo veis a ojo; la IA lo mide en toda la provincia.
+
+[click] Preguntar a un mapa: un mapa de producción de trigo de Estados Unidos entre 2017 y 2022. Se le pregunta «¿cuántos condados produjeron menos trigo en 2022 que en 2017?», «muéstramelos», «¿cuál produjo más?», «llévame allí», «¿cómo se compara con la media nacional?». Imaginadlo con las superficies de cultivo de Almería o con las entradas de vuestra cooperativa. Está en beta.
 
 [click] Sin programar: este lo he hecho yo con datos públicos de las gasolineras de España y una plantilla que convierte un mapa en una aplicación con la que se conversa. Sin escribir código. En el vídeo le pido las gasolineras de Almería capital en el mapa y en una tabla; también se le puede preguntar la más barata cerca de aquí o dónde está más cara y responde con una tabla y la marca en el mapa. Imaginadlo con vuestros puntos de venta, almacenes o clientes. La plantilla está en beta.
 
 App · https://arcgis-devlabs.maps.arcgis.com/apps/instant/dataexplorer/index.html?appid=b6c441daf6c6480f96b53fae793fd9b2
 Vídeo · https://www.youtube.com/watch?v=xode5ITR2XQ (necesita conexión a internet en la sala)
-
-[click] Detectar cambios: compara imágenes de dos fechas y señala lo que ha cambiado, no píxel a píxel sino por su significado. El ejemplo son glaciares con radar; aquí podrían ser invernaderos nuevos o abandonados, o daños tras una DANA o un temporal.
 
 Ojo: todo esto requiere licencias de ArcGIS, y lo que está en beta puede cambiar. Lo importante no es la herramienta, sino la idea: preguntarle a los datos en vuestro idioma. Y lo de siempre: la respuesta hay que comprobarla.
 
