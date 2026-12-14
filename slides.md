@@ -747,7 +747,7 @@ clicks: 4
   <article v-click="1"><strong>Propios</strong><span>Pedidos, partes, sensores, fotos del móvil<small>¿Qué generáis cada día que no os da tiempo a aprovechar?</small></span></article>
   <article v-click="2"><strong>Públicos</strong><span>Catastro, SIGPAC, AEMET, IFAPA, INE, Copernicus…<small>¿Cuáles os servirían y aún no conocéis?</small></span></article>
   <article v-click="3"><strong>De terceros</strong><span>Drones, satélite, estudios de mercado<small>¿Qué os sale más a cuenta: hacerlo vosotros o contratarlo?</small></span></article>
-  <p class="remate" v-click="4">→ El valor está en combinarlas.</p>
+  <p class="remate" v-click="4">→ Combinadas, dan para mucho más.</p>
 </section>
 
 <!--
