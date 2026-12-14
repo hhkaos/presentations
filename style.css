@@ -197,10 +197,10 @@
 
 /* Bloque 1: la IA imita capacidades humanas */
 .imita {display:grid;grid-template-columns:300px 1fr;gap:60px;align-items:center}
-.imita figure {margin:0;height:470px}
-.imita h1 {font-size:52px;margin:6px 0 24px}
-.imita ol {list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.slidev-layout .imita li {margin:0;display:flex;align-items:baseline;gap:14px;font-size:30px}
+.imita figure {margin:0;height:440px}
+.imita h1 {font-size:46px;margin:4px 0 18px}
+.imita ol {list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.slidev-layout .imita li {margin:0;display:flex;align-items:baseline;gap:14px;font-size:28px;line-height:1.25}
 .imita li i {font-size:30px;color:#0066c5;align-self:center}
 .imita li strong {font-weight:650;min-width:120px}
 .imita li span {color:#64646a;font-size:24px}
