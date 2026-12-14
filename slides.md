@@ -299,7 +299,7 @@ Hay más (emociones, por ejemplo el análisis de sentimiento en reseñas), pero 
 
 ---
 title: Percibir
-clicks: 4
+clicks: 5
 ---
 
 <section class="folio cap-medio">
@@ -311,11 +311,12 @@ clicks: 4
   <div class="escenario">
     <div :class="{on: $clicks===0}"><video src="/capturas/grodi-robot.mp4" poster="/capturas/grodi-robot.jpg" autoplay loop muted playsinline></video><p><strong>Contar y clasificar frutos</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
     <div :class="{on: $clicks===1}"><video src="/capturas/ar-gafas.mp4" poster="/capturas/ar-gafas.jpg" autoplay loop muted playsinline></video><p><strong>Reconocer insectos en la hoja</strong><span>AR-Entomozoom · Hispatec y Tecnova · <a href="https://ar-entomozoom.com" target="_blank">ar-entomozoom.com</a></span></p></div>
-    <div :class="{on: $clicks===2}"><img src="/capturas/agrisens-trampa.jpg" alt="Trampa digital de AgriSens colgada entre tomateras" /><p><strong>Contar insectos en trampas</strong><span>AgriSens · <a href="https://agrisens.es" target="_blank">agrisens.es</a></span></p></div>
-    <div :class="{on: $clicks===3}"><img src="/capturas/icoel-linea.jpg" alt="Línea de calibrado y clasificación de Icoel" /><p><strong>Clasificar tomates por calidad en la central</strong><span>CASI · Línea de Icoel y Tomra · <a href="https://www.freshplaza.com/europe/article/9879984/icoel-and-tomra-partner-for-a-new-line-in-almeria/" target="_blank">freshplaza.com</a></span></p></div>
-    <div :class="{on: $clicks===4}"><img src="/casos/poniente-cultivos.jpg" alt="Invernaderos del Poniente coloreados según el cultivo detectado" /><ul class="leyenda"><li style="--c:#8a2be2">Berenjena</li><li style="--c:#f2e600">Pepino</li><li style="--c:#3ddc1f">Pimiento</li><li style="--c:#ff1a1a">Tomate</li></ul><p><strong>Detectar invernaderos y clasificar el cultivo desde el satélite</strong><span>Imágenes multiespectrales · Aguilar et al. 2015, con la UAL · <a href="https://doi.org/10.3390/rs70607378" target="_blank">doi.org/10.3390/rs70607378</a></span></p></div>
+    <div :class="{on: $clicks===2}" class="contener marca" style="background:#2f5d3a"><img src="/capturas/agualytics.jpg" alt="Imagen de marca de Agualytics" /><p><strong>Identificar plagas y malas hierbas en fotos de campo</strong><span>Agualytics · Seleccionado por Cajamar Innova 2026 · <a href="https://www.plataformatierra.es/actualidad/tres-proyectos-resolver-retos-tecnologicos-plagas-cosecha-agua" target="_blank">plataformatierra.es</a></span></p></div>
+    <div :class="{on: $clicks===3}"><img src="/capturas/agrisens-trampa.jpg" alt="Trampa digital de AgriSens colgada entre tomateras" /><p><strong>Contar insectos en trampas</strong><span>AgriSens · <a href="https://agrisens.es" target="_blank">agrisens.es</a></span></p></div>
+    <div :class="{on: $clicks===4}"><img src="/capturas/icoel-linea.jpg" alt="Línea de calibrado y clasificación de Icoel" /><p><strong>Clasificar tomates por calidad en la central</strong><span>CASI · Línea de Icoel y Tomra · <a href="https://www.freshplaza.com/europe/article/9879984/icoel-and-tomra-partner-for-a-new-line-in-almeria/" target="_blank">freshplaza.com</a></span></p></div>
+    <div :class="{on: $clicks===5}"><img src="/casos/poniente-cultivos.jpg" alt="Invernaderos del Poniente coloreados según el cultivo detectado" /><ul class="leyenda"><li style="--c:#8a2be2">Berenjena</li><li style="--c:#f2e600">Pepino</li><li style="--c:#3ddc1f">Pimiento</li><li style="--c:#ff1a1a">Tomate</li></ul><p><strong>Detectar invernaderos y clasificar el cultivo desde el satélite</strong><span>Imágenes multiespectrales · Aguilar et al. 2015, con la UAL · <a href="https://doi.org/10.3390/rs70607378" target="_blank">doi.org/10.3390/rs70607378</a></span></p></div>
   </div>
-  <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur · Plataforma Tierra (CC BY 4.0) · Icoel · Aguilar et al. 2015 (CC BY 4.0)</footer>
+  <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur · Plataforma Tierra (CC BY 4.0) · Agualytics · Icoel · Aguilar et al. 2015 (CC BY 4.0)</footer>
 </section>
 
 <!--
@@ -324,6 +325,8 @@ clicks: 4
 Grodi, de aquí: el robot Vega 11 va colgado de un raíl por el invernadero, fotografía cada planta y cuenta los frutos. En el piloto de Cajamar en Las Palmerillas: 94 % de acierto contando tomates y 86 % en pimiento, porque las hojas tapan y la forma es irregular. ¿Qué pasa si una hoja tapa un tomate? Por eso se contrasta con un recuento manual.
 
 [click] AR-Entomozoom, de Hispatec y Tecnova. Ojo, aquí hay dos tecnologías distintas. La IA es la que reconoce el insecto en la imagen: para eso la entrenaron con más de 10.000 fotos de cada insecto. Las gafas de realidad aumentada son solo la pantalla: muestran el resultado encima de la planta. Lo mismo se podría ver en el móvil. Que vayan juntas no significa que sean lo mismo. Demostración en campo en 2024.
+
+[click] Agualytics: un asistente con visión artificial que identifica en tiempo real plagas y malas hierbas a partir de fotos tomadas en el campo, para que el técnico o el agricultor decidan allí mismo. Es uno de los tres proyectos seleccionados por Cajamar Innova en 2026 para trabajar con ellos: todavía no hay resultados.
 
 [click] AgriSens: una trampa con cámara que fotografía la placa adhesiva, cuenta las capturas de Tuta absoluta y avisa según la intensidad de la plaga. Probada en Las Palmerillas; en la encuesta de la jornada fue de las tecnologías con más intención de adopción.
 
@@ -339,6 +342,7 @@ Vídeo AR-Entomozoom · https://www.youtube.com/watch?v=4O5E20-eN_U
 Icoel y Tomra para CASI (FreshPlaza, 5/10/2026) · https://www.freshplaza.com/europe/article/9879984/icoel-and-tomra-partner-for-a-new-line-in-almeria/
 Tomra LUCAi · https://www.tomra.com/food/tomra-food-technology/lucai
 Aguilar et al. 2015 · https://doi.org/10.3390/rs70607378
+Agualytics (Plataforma Tierra, 22/04/2026) · https://www.plataformatierra.es/actualidad/tres-proyectos-resolver-retos-tecnologicos-plagas-cosecha-agua
 -->
 
 ---
@@ -393,13 +397,13 @@ LIFE ACCLIMATE · https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-r
 
 ---
 title: Comunicar
-clicks: 3
+clicks: 2
 ---
 
 <section class="folio cap-medio">
   <aside>
     <div>Capacidades · 3 de 4</div>
-    <h1 style="font-size:40px"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Comunicar</h1>
+    <h1 style="font-size:35px"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Comunicar</h1>
     <figure><Cuerpo on="comunicar" /></figure>
   </aside>
   <div class="escenario">
@@ -412,10 +416,9 @@ clicks: 3
       <span class="etiqueta">Ilustración</span>
       <p><strong>Rellenar el cuaderno de campo con notas de voz por WhatsApp</strong><span>Hispatec · Margaret · <a href="https://www.hispatec.com" target="_blank">hispatec.com</a></span></p>
     </div>
-    <div :class="{on: $clicks===2}" class="contener marca" style="background:#2f5d3a"><img src="/capturas/agualytics.jpg" alt="Imagen de marca de Agualytics" /><p><strong>Diagnosticar plagas y enfermedades conversando</strong><span>Agualytics · Premio Cajamar Innova Retos 2026 · <a href="https://agualytics.com" target="_blank">agualytics.com</a></span></p></div>
-    <div :class="{on: $clicks===3}" class="contener marca" style="background:#2148e8"><img src="/capturas/manycontacts.jpg" alt="Logotipo de ManyContacts" /><p><strong>Atender a clientes por WhatsApp con IA</strong><span>ManyContacts · David Lorenzo · <a href="https://www.manycontacts.com" target="_blank">manycontacts.com</a></span></p></div>
+    <div :class="{on: $clicks===2}" class="contener marca" style="background:#2148e8"><img src="/capturas/manycontacts.jpg" alt="Logotipo de ManyContacts" /><p><strong>Atender a clientes por WhatsApp con IA</strong><span>ManyContacts · David Lorenzo · <a href="https://www.manycontacts.com" target="_blank">manycontacts.com</a></span></p></div>
   </div>
-  <footer>Imágenes: Agualytics · ManyContacts</footer>
+  <footer>Imagen: ManyContacts</footer>
 </section>
 
 <!--
@@ -425,14 +428,11 @@ Empieza por la idea: la barrera de muchas tecnologías es tener que aprender otr
 
 [click] Hispatec, de aquí, con Margaret: el agricultor manda una nota de voz por WhatsApp, se apunta en el cuaderno de campo y el plan de riego le vuelve por el mismo chat, sin abrir ninguna aplicación. Como dicen ellos, el lenguaje natural «es un acelerador en la adopción». (La conversación de la pantalla es una ilustración, no una captura real.)
 
-[click] Agualytics: un asistente para diagnosticar plagas y enfermedades, premiado en Cajamar Innova Retos 2026.
-
 [click] Y fuera del campo: ManyContacts, de David Lorenzo, almeriense, para que el equipo y agentes de IA atiendan juntos a los clientes por WhatsApp. Sirve a una comercializadora o a una cooperativa igual que a cualquier empresa.
 
 Fuentes:
 Hispatec por WhatsApp · Seminario Redagrícola (min 55:34) · https://www.youtube.com/watch?v=D2gF4VY9U8o
 Hispatec Margaret · https://www.alimarket.es/alimentacion/noticia/408579/hispatec-avanza-en-la-aplicacion-de-la-ia-al-sector-agro-con-la-comercializacion-de-margaret-professional-assistant
-Agualytics · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
 ManyContacts · https://www.manycontacts.com/ (origen almeriense: dato del ponente; la web no lo indica)
 -->
 
@@ -486,9 +486,9 @@ clicks: 3
   <h1>El mapa completo.</h1>
   <div class="rejilla">
     <b></b><b>Producción</b><b v-click="1">Central y transformación</b><b v-click="2">Logística</b><b v-click="3">Comercialización</b>
-    <strong><i class="i-ph-eye" aria-hidden="true"></i>Percibir</strong><p><span>Contar y clasificar frutos<small>Grodi</small></span><span>Contar insectos en trampas<small>AgriSens</small></span></p><p v-click="1"><span>Clasificar por color, tamaño y calidad<small>Vicasol</small></span><span>Evaluar la aceituna al llegar a la almazara<small>Va_Olives · Jaén</small></span></p><p v-click="2"><span class="idea">Vigilar carga y frío con cámaras y sensores<small>Idea</small></span></p><p v-click="3"><span>Leer albaranes y pedidos en papel o PDF<small>Hispatec · Anunciado</small></span></p>
+    <strong><i class="i-ph-eye" aria-hidden="true"></i>Percibir</strong><p><span>Contar y clasificar frutos<small>Grodi</small></span><span>Identificar plagas en fotos<small>Agualytics</small></span><span>Contar insectos en trampas<small>AgriSens</small></span></p><p v-click="1"><span>Clasificar por color, tamaño y calidad<small>Vicasol</small></span><span>Evaluar la aceituna al llegar a la almazara<small>Va_Olives · Jaén</small></span></p><p v-click="2"><span class="idea">Vigilar carga y frío con cámaras y sensores<small>Idea</small></span></p><p v-click="3"><span>Leer albaranes y pedidos en papel o PDF<small>Hispatec · Anunciado</small></span></p>
     <strong><i class="i-ph-brain" aria-hidden="true"></i>Pensar</strong><p><span>Ajustar riego y abono<small>Plataforma Tierra y UAL</small></span><span>Avisar del oídio<small>POMIX · Ikos</small></span></p><p v-click="1"><span>Ordenar la fabricación de pedidos<small>Hispatec · Anunciado</small></span><span>Planificar la central<small>CASI · Proyecto</small></span></p><p v-click="2"><span class="idea">Rutas de reparto<small>Idea</small></span><span class="idea">Dónde abrir un almacén<small>Idea</small></span></p><p v-click="3"><span>Ajustar el pedido de fresco a la venta<small>Plusfresc · 12.000 kg salvados</small></span></p>
-    <strong><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Comunicar</strong><p><span>Cuaderno de campo por WhatsApp<small>Hispatec</small></span><span>Diagnosticar plagas conversando<small>Agualytics</small></span></p><p v-click="1"><span class="idea">Resumir normas y fichas técnicas<small>Idea</small></span></p><p v-click="2"><span class="idea">Avisar al cliente de una incidencia<small>Idea</small></span></p><p v-click="3"><span>Atender clientes por WhatsApp<small>ManyContacts</small></span><span class="idea">Traducir fichas para exportar<small>Idea</small></span></p>
+    <strong><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Comunicar</strong><p><span>Cuaderno de campo por WhatsApp<small>Hispatec</small></span></p><p v-click="1"><span class="idea">Resumir normas y fichas técnicas<small>Idea</small></span></p><p v-click="2"><span class="idea">Avisar al cliente de una incidencia<small>Idea</small></span></p><p v-click="3"><span>Atender clientes por WhatsApp<small>ManyContacts</small></span><span class="idea">Traducir fichas para exportar<small>Idea</small></span></p>
     <strong><i class="i-ph-hand-grabbing" aria-hidden="true"></i>Actuar</strong><p><span>Pulverizar la dosis justa<small>UAL</small></span><span>Recolectar tomates<small>UAL · Investigación</small></span></p><p v-click="1"><span>Mover cajas y paletizar<small>Vicasol</small></span><span>Despaletizar con un robot humanoide<small>La Palma · Granada</small></span></p><p v-click="2"><em>—</em></p><p v-click="3"><em>—</em></p>
   </div>
   <footer><span class="caso">Caso real</span><span class="idea">Idea para una pyme</span></footer>
@@ -575,23 +575,22 @@ title: Bloque 2 · Datos
 
 ---
 title: Por qué empezar por los datos
-clicks: 3
+clicks: 2
 ---
 
 <section class="folio verbos">
   <div>Bloque 2 · Datos</div>
   <h1 style="font-size:4rem">¿Qué tienen en común con la IA?</h1>
   <ul class="razones">
-    <li v-click="1">Sin datos, no hay IA.<small>AR-Entomozoom: más de 10.000 imágenes de cada insecto</small></li>
-    <li v-click="2">Basura entra, basura sale.</li>
-    <li v-click="3">Sin contexto, se lo inventa.</li>
+    <li v-click="1">Basura entra, basura sale.</li>
+    <li v-click="2">Sin contexto, se lo inventa.</li>
   </ul>
 </section>
 
 <!--
 1 min 30 s · Todo lo que acabamos de ver, investigar casos, una certificación o un mercado, funciona porque le damos documentos y datos. Y lo mismo pasa con cualquier IA. Por eso empezamos por ahí.
 
-[click] La IA aprende de datos. Los modelos como ChatGPT existen porque se han entrenado con enormes cantidades de texto, seleccionado y depurado. Un ejemplo de aquí: para que las gafas de AR-Entomozoom (Hispatec y Tecnova) reconozcan plagas, tuvieron que crear una base de datos con más de 10.000 imágenes de cada insecto, en distintos estadios (ninfa, pupa, adulto). Y dentro de un invernadero no controlas la luz ni cómo está colocado el insecto. Es el trabajo que no se ve. (Reportaje de Canal Sur, junio de 2024: https://www.youtube.com/watch?v=4O5E20-eN_U, min 2:55.) Sin datos, y sin el trabajo de prepararlos, no habría IA.
+La IA aprende de datos. Los modelos como ChatGPT existen porque se han entrenado con enormes cantidades de texto, seleccionado y depurado. Un ejemplo de aquí: para que las gafas de AR-Entomozoom (Hispatec y Tecnova) reconozcan plagas, tuvieron que crear una base de datos con más de 10.000 imágenes de cada insecto, en distintos estadios (ninfa, pupa, adulto). Y dentro de un invernadero no controlas la luz ni cómo está colocado el insecto. Es el trabajo que no se ve. (Reportaje de Canal Sur, junio de 2024: https://www.youtube.com/watch?v=4O5E20-eN_U, min 2:55.) Sin datos, y sin el trabajo de prepararlos, no habría IA.
 
 [click] En informática se dice desde hace décadas: «garbage in, garbage out», basura entra, basura sale. Si los datos son malos, el resultado será malo, por muy avanzada que sea la IA.
 
