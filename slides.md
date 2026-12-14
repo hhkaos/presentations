@@ -676,7 +676,7 @@ clicks: 3
   <ul class="razones">
     <li v-click="1">Basura entra, basura sale.</li>
     <li v-click="2">Sin contexto, se lo inventa.</li>
-    <li v-click="3">→ Más y mejor contexto, mejores respuestas.</li>
+    <li v-click="3">→ Cuanto mejores datos, mejores respuestas.</li>
   </ul>
 </section>
 
@@ -700,7 +700,7 @@ title: ¿Qué datos generáis?
 
 <section class="folio prompt">
   <div>Bloque 2 · Datos</div>
-  <h1>Se generan ingentes datos<br>a diario  (¿ejemplos?)</h1>
+  <h1 style="font-size:4rem">Se generan ingentes cantidades<br>datos a diario... ¿no?</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
 
