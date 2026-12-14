@@ -179,7 +179,7 @@ clicks: 6
     </ol>
     <p class="nota" v-click="2">Sobre Esri: producimos software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar datos geolocalizados<br>5.500 empleados · Más de 100 países</p>
     <article v-click="3"><strong>IA generativa</strong><span>Uso intensivo desde 2023 · formo a compañeros en Esri · charlas en España y fuera</span></article>
-    <article v-click="4"><strong>Agritech</strong><span>Como responsable de innovación en Esri España, colaboré con empresas del sector como Hispatec, oSIGris o ASAJA</span></article>
+    <article v-click="4"><strong>Agritech y datos</strong><span>Como responsable de innovación en Esri España, colaboré con empresas del sector como Hispatec, oSIGris o ASAJA · 3 años profesor del máster de Big Data de la EOI (Madrid)</span></article>
     <article v-click="5"><strong>Vuestro terreno</strong><span>El sector agroalimentario. No soy especialista en agro: en eso me dais mil vueltas.</span></article>
     <footer v-click="6">rauljimenez.info</footer>
   </div>
@@ -195,6 +195,8 @@ clicks: 6
 [click] En IA no tengo formación reglada. Llevo usando la IA generativa desde 2023, y de forma intensiva desde hace algo más de un año. Hoy formo a compañeros en Esri sobre cómo usarla y doy charlas sobre el tema en California y Frankfurt. Justo lo que os decía antes: me he tenido que formar por mi cuenta.
 
 [click] Fui responsable de innovación en Esri España. Entre otras cosas gestionaba el programa de startups, y desde ese puesto tuve relación con empresas del sector que usaban datos para la agricultura de precisión, como Hispatec, aquí en Almería, oSIGris o ASAJA.
+
+Y durante tres años fui profesor del máster de Big Data de la EOI, la escuela de negocios, en Madrid. Me invitó quien era entonces su director, Alberto Oikawa, que hoy es el CTO del grupo Hispatec. El mundo es un pañuelo, y el de los datos en el agro, más.
 
 [click] Pero no soy agrónomo. Vosotros conocéis el sector mucho mejor que yo. Me encantaría que esta charla sirviera para combinar lo que sabemos cada uno. Voy a centrarme en lo que conozco bien y que importa mucho en un sector tan ligado al territorio: los datos y, sobre todo, los datos geográficos.
 
