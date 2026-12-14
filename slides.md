@@ -620,7 +620,7 @@ clicks: 3
 
 <section class="folio prompt local">
   <div>② En tus manos · Consejo práctico · Ejemplo: Skills/Habilidades</div>
-  <h1 style="font-size:3rem">¿Una tarea que se repite cada semana?<br>Escribe tu receta una vez.</h1>
+  <h1 style="font-size:3rem">¿Una tarea que se repite frecuentemente?<br>Escribe tu receta una vez.</h1>
   <article v-click="1"><strong>Ejemplo</strong><span>Resumir una convocatoria de ayudas con tu lista de requisitos.</span></article>
   <article v-click="2"><strong>Tu receta</strong><span>Qué mirar primero, tus requisitos, plazos y qué no dar por hecho.</span></article>
   <article v-click="3"><strong>Dónde</strong><span>Claude · Gemini · ChatGPT<small>Gratis en Claude y Gemini (+18) · En ChatGPT, solo planes de empresa</small></span></article>
