@@ -253,7 +253,7 @@ clicks: 6
   </header>
   <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
   <ol>
-    <li :class="{activa: $clicks===1, borrosa: $clicks<1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Percibir</strong><span>Ver, oír y sentir: detectar objetos · reconocer voces · leer sensores</span></li>
+    <li :class="{activa: $clicks===1, borrosa: $clicks<1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Percibir</strong><span>Ver, oír y sentir: detectar objetos · reconocer voces · interpretar sensores</span></li>
     <li :class="{activa: $clicks===2, borrosa: $clicks<2}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Predecir · recomendar · decidir · planificar</span></li>
     <li :class="{activa: $clicks===3, borrosa: $clicks<3}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><strong>Comunicar</strong><span>Entender y generar texto y voz · traducir · resumir · conversar</span></li>
     <li :class="{activa: $clicks===4, borrosa: $clicks<4}"><i class="i-ph-hand-grabbing" aria-hidden="true"></i><strong>Actuar</strong><span>Manipular objetos · desplazarse sin conductor · aplicar con precisión</span></li>
