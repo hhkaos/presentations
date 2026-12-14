@@ -393,33 +393,41 @@ LIFE ACCLIMATE · https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-r
 
 ---
 title: Comunicar
-clicks: 4
+clicks: 3
 ---
 
-<section class="folio capacidad">
-  <figure><Cuerpo on="comunicar" /></figure>
-  <div class="texto">
+<section class="folio cap-medio">
+  <aside>
     <div>Capacidades · 3 de 4</div>
-    <h1><i class="i-ph-chat-circle-text"></i>Comunicar</h1>
-    <ul>
-      <li v-click="1"><strong>Rellenar el cuaderno de campo con notas de voz por WhatsApp</strong><small>Hispatec · Margaret</small></li>
-      <li v-click="2"><strong>Diagnosticar plagas conversando</strong><small>Agualytics · Premio Cajamar Innova Retos 2026</small></li>
-      <li v-click="3"><strong>Atender a clientes por WhatsApp con IA</strong><small>ManyContacts · David Lorenzo</small></li>
-    </ul>
-    <p class="aviso" v-click="4">Sin aprender otra aplicación: el lenguaje es la interfaz.</p>
+    <h1 style="font-size:40px"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Comunicar</h1>
+    <figure><Cuerpo on="comunicar" /></figure>
+  </aside>
+  <div class="escenario">
+    <div :class="{on: $clicks===0}" class="mensaje"><p><strong>Sin aprender otra aplicación.</strong><span>El lenguaje es la interfaz.</span></p></div>
+    <div :class="{on: $clicks===1}" class="ilustracion">
+      <div class="chat">
+        <div class="yo">🎤 0:07 · «Hoy he regado el sector 3, doce minutos»</div>
+        <div class="ia">Apuntado en el cuaderno de campo. ¿Te paso el plan de riego de mañana?</div>
+      </div>
+      <span class="etiqueta">Ilustración</span>
+      <p><strong>Rellenar el cuaderno de campo con notas de voz por WhatsApp</strong><span>Hispatec · Margaret · <a href="https://www.hispatec.com" target="_blank">hispatec.com</a></span></p>
+    </div>
+    <div :class="{on: $clicks===2}" class="contener marca" style="background:#2f5d3a"><img src="/capturas/agualytics.jpg" alt="Imagen de marca de Agualytics" /><p><strong>Diagnosticar plagas y enfermedades conversando</strong><span>Agualytics · Premio Cajamar Innova Retos 2026 · <a href="https://agualytics.com" target="_blank">agualytics.com</a></span></p></div>
+    <div :class="{on: $clicks===3}" class="contener marca" style="background:#2148e8"><img src="/capturas/manycontacts.jpg" alt="Logotipo de ManyContacts" /><p><strong>Atender a clientes por WhatsApp con IA</strong><span>ManyContacts · David Lorenzo · <a href="https://www.manycontacts.com" target="_blank">manycontacts.com</a></span></p></div>
   </div>
+  <footer>Imágenes: Agualytics · ManyContacts</footer>
 </section>
 
 <!--
 1 min 30 s · Entender y generar lenguaje. Aquí entra la IA generativa.
 
-[click] Hispatec, de aquí, con Margaret: el agricultor manda una nota de voz por WhatsApp, se apunta en el cuaderno de campo y el plan de riego le vuelve por el mismo chat, sin abrir ninguna aplicación. Como dicen ellos, el lenguaje natural «es un acelerador en la adopción».
+Empieza por la idea: la barrera de muchas tecnologías es tener que aprender otra aplicación. Con el lenguaje natural, por voz o por texto, esa barrera baja.
+
+[click] Hispatec, de aquí, con Margaret: el agricultor manda una nota de voz por WhatsApp, se apunta en el cuaderno de campo y el plan de riego le vuelve por el mismo chat, sin abrir ninguna aplicación. Como dicen ellos, el lenguaje natural «es un acelerador en la adopción». (La conversación de la pantalla es una ilustración, no una captura real.)
 
 [click] Agualytics: un asistente para diagnosticar plagas y enfermedades, premiado en Cajamar Innova Retos 2026.
 
 [click] Y fuera del campo: ManyContacts, de David Lorenzo, almeriense, para que el equipo y agentes de IA atiendan juntos a los clientes por WhatsApp. Sirve a una comercializadora o a una cooperativa igual que a cualquier empresa.
-
-[click] La barrera de muchas tecnologías es tener que aprender otra aplicación. Con el lenguaje natural, por voz o por texto, esa barrera baja.
 
 Fuentes:
 Hispatec por WhatsApp · Seminario Redagrícola (min 55:34) · https://www.youtube.com/watch?v=D2gF4VY9U8o
@@ -430,34 +438,42 @@ ManyContacts · https://www.manycontacts.com/ (origen almeriense: dato del ponen
 
 ---
 title: Actuar
-clicks: 3
+clicks: 4
 ---
 
-<section class="folio capacidad">
-  <figure><Cuerpo on="actuar" /></figure>
-  <div class="texto">
+<section class="folio cap-medio">
+  <aside>
     <div>Capacidades · 4 de 4</div>
-    <h1><i class="i-ph-hand-grabbing"></i>Actuar</h1>
-    <ul>
-      <li v-click="1"><strong>Pulverizar la dosis justa según la planta</strong><small>UAL · Con LiDAR · Finca UAL-Anecoop</small></li>
-      <li v-click="2"><strong>Recolectar tomates con visión y un brazo robótico</strong><small>UAL · Investigación</small></li>
-    </ul>
-    <p class="aviso" v-click="3">Lo más difícil: en el mundo físico, un error se paga.</p>
+    <h1><i class="i-ph-hand-grabbing" aria-hidden="true"></i>Actuar</h1>
+    <figure><Cuerpo on="actuar" /></figure>
+  </aside>
+  <div class="escenario">
+    <div :class="{on: $clicks===0}" class="mensaje"><p><strong>Lo más difícil.</strong><span>En el mundo físico, un error se paga.</span></p></div>
+    <div :class="{on: $clicks===1}" class="ilustracion"><i class="grande i-ph-spray-bottle" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><p><strong>Pulverizar la dosis justa según la planta</strong><span>UAL · Sensor LiDAR · Finca UAL-Anecoop</span></p></div>
+    <div :class="{on: $clicks===2}"><img src="/capturas/ual-robot-invernadero.jpg" alt="Robot de la Universidad de Almería entre filas de tomate en un invernadero" /><p><strong>Recolectar tomates con visión y un brazo robótico</strong><span>UAL · Investigación · <a href="https://www.cde.ual.es/wp-content/uploads/2017/05/Presentación-Robótica-agrícola-F-Rodríguez-2017.pdf" target="_blank">ual.es</a></span></p></div>
+    <div :class="{on: $clicks===3}" class="ilustracion"><i class="grande i-ph-package" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><p><strong>Mover cajas y paletizar en la central</strong><span>Vicasol · Vehículos sin conductor · <a href="https://www.aenverde.es/un-vistazo-a-la-transformacion-digital-del-campo-almeriense" target="_blank">aenverde.es</a></span></p></div>
+    <div :class="{on: $clicks===4}" class="ilustracion"><i class="grande i-ph-robot" aria-hidden="true"></i><span class="etiqueta">Sin foto</span><p><strong>Despaletizar cajas de 17 kg con un robot humanoide</strong><span>La Palma · Carchuna (Granada) · <a href="https://www.hortidaily.es/article/9902119/la-falta-de-mano-de-obra-acelera-la-robotizacion-del-invernadero-mediterraneo/" target="_blank">hortidaily.es</a></span></p></div>
   </div>
+  <footer>Imagen: Universidad de Almería (presentación de robótica agrícola, 2017)</footer>
 </section>
 
 <!--
-1 min · Las manos. Lo más difícil.
+1 min 30 s · Las manos. Lo más difícil: equivocarse al contar un tomate cuesta poco; equivocarse al pulverizar o al arrancar un fruto, mucho más. Por eso va más despacio.
 
 [click] En la UAL se ha probado un pulverizador que ajusta la dosis a la masa de la planta, con un sensor LiDAR y algoritmos de IA, en la finca UAL-Anecoop.
 
-[click] Y un robot que detecta los tomates con visión artificial y los recoge con un brazo. Es investigación.
+[click] Y un robot que detecta los tomates con visión artificial (YOLOv8) y los recoge con un brazo. Es investigación. La foto es de un robot del mismo grupo de la UAL en un invernadero de tomate.
 
-[click] Equivocarse al contar un tomate cuesta poco; equivocarse al pulverizar o al arrancar un fruto, mucho más. Por eso va más despacio.
+[click] Fuera del campo, donde más avanza: Vicasol clasifica con IA y mueve las cajas con vehículos sin conductor hasta un paletizador automático. Ya no hay manipulación manual de cargas en esas líneas.
+
+[click] Y en Carchuna (Granada), la cooperativa La Palma enseñó en Fruit Attraction un robot humanoide que despaletiza cajas de 17 kilos. El motivo: falta mano de obra.
 
 Fuentes:
-UAL pulverizador · https://ingmec.ual.es/ojs/index.php/RBVM25/article/download/20/24/285
-UAL robot recolector · https://ingmec.ual.es/ojs/index.php/RBVM25/article/view/62
+UAL pulverizador (RBVM, ahora da error 404) · https://ingmec.ual.es/ojs/index.php/RBVM25/article/download/20/24/285
+UAL robot recolector (CISCI 2024, ahora da error 404) · https://ingmec.ual.es/ojs/index.php/RBVM25/article/view/62
+Foto UAL · https://www.cde.ual.es/wp-content/uploads/2017/05/Presentación-Robótica-agrícola-F-Rodríguez-2017.pdf
+Vicasol · https://www.aenverde.es/un-vistazo-a-la-transformacion-digital-del-campo-almeriense
+La Palma · https://www.hortidaily.es/article/9902119/la-falta-de-mano-de-obra-acelera-la-robotizacion-del-invernadero-mediterraneo/
 -->
 
 ---

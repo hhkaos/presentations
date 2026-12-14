@@ -17,3 +17,6 @@ Los fotogramas y clips de esta carpeta proceden de vídeos públicos de YouTube.
 | `icoel-linea.jpg` | Línea de calibrado de Icoel | «Icoel and Tomra partner for a new line in Almería», FreshPlaza, 5/10/2026 (foto: Icoel) · https://www.freshplaza.com/europe/article/9879984/icoel-and-tomra-partner-for-a-new-line-in-almeria/ |
 | `ikos-sensores.jpg` | Sensores de Ikos junto a plantas de pimiento | «Tecnología de última generación para el ahorro de agua», Portalfruticola, 2023 · https://www.portalfruticola.com/noticias/2023/05/10/tecnologia-de-ultima-generacion-para-el-ahorro-de-agua |
 | `fertirriego-visita.jpg` | Visita a los ensayos de Las Palmerillas | «Living Labs Cajamar: primeros resultados…», Plataforma Tierra, 2026 · CC BY 4.0 · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero |
+| `agualytics.jpg` | Imagen de marca de Agualytics | agualytics.com (og:image) |
+| `manycontacts.jpg` | Logotipo de ManyContacts | manycontacts.com (og:image) |
+| `ual-robot-invernadero.jpg` | Robot de la UAL en un invernadero de tomate | «La oportunidad de utilizar robots en agricultura», F. Rodríguez Díaz, Universidad de Almería, 2017 · https://www.cde.ual.es/wp-content/uploads/2017/05/Presentación-Robótica-agrícola-F-Rodríguez-2017.pdf |
