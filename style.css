@@ -68,10 +68,12 @@
 .ruido li::after {content:attr(data-sello);position:absolute;right:8px;bottom:-10px;padding:3px 7px;border:2px solid #b26a00;border-radius:4px;background:#fff8e8;color:#b26a00;font:700 11px/1 'DM Sans Variable',sans-serif;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;transform:rotate(-3deg) scale(.6);opacity:0;transition:all .35s}
 .ruido li[data-tipo=hecho]::after {border-color:#1f8a4c;background:#eaf7ef;color:#1f8a4c}
 .ruido.sellado li::after {opacity:1;transform:rotate(-3deg) scale(1)}
-.ruido .banda {grid-column:3;grid-row:1 / span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border-radius:10px;background:#0066c5;color:white;text-align:center}
-.ruido .banda strong {writing-mode:vertical-rl;transform:rotate(180deg);font-size:30px;letter-spacing:-.02em}
-.ruido .banda span {writing-mode:vertical-rl;transform:rotate(180deg);font-size:14px;opacity:.85}
-.ruido.centro li {opacity:.45}
+.ruido .espectro .c0 {--c:#0066c5;white-space:nowrap;font-size:15px;margin:0 -40px}
+.ruido .banda {grid-column:3;grid-row:1 / span 2;justify-self:center;width:8px;border-radius:4px;background:#0066c5}
+.ruido .criterio-card {position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);width:400px;padding:26px 30px;border-radius:14px;background:#0066c5;color:white;box-shadow:0 12px 40px #0004;display:flex;flex-direction:column;gap:8px;z-index:2}
+.ruido .criterio-card strong {font-size:44px;letter-spacing:-.05em;margin-bottom:6px}
+.ruido .criterio-card span {font-size:26px;font-weight:550;letter-spacing:-.03em}
+.ruido.centro li {opacity:.3}
 
 /* Criterio */
 .criterio article {display:grid;grid-template-columns:48px 330px auto;align-items:center;border-top:1px solid #fff3;padding-top:16px;margin-top:24px;font-size:26px}

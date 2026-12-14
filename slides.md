@@ -71,7 +71,7 @@ clicks: 7
   <nav class="espectro">
     <span class="c1" :class="{on: $clicks >= 1}">Pánico</span>
     <span class="c2" :class="{on: $clicks >= 2}">Miedo</span>
-    <span class="c0"></span>
+    <span class="c0" :class="{on: $clicks >= 7}">Curiosidad informada</span>
     <span class="c3" :class="{on: $clicks >= 3}">Presión</span>
     <span class="c4" :class="{on: $clicks >= 4}">Euforia</span>
     <i class="barra"></i>
@@ -85,8 +85,9 @@ clicks: 7
     <li v-click="3" class="c3" data-sello="Máximo legal">Multas de hasta 35 millones por incumplir la Ley de IA: lo que deben revisar ya las pymes españolas<small>WWWhat's New · 9 feb 2026</small></li>
     <li v-click="4" class="c4" data-sello="Predicción">Adiós definitivo al trabajo: Elon Musk vaticina que la IA eliminará la obligación del empleo en apenas 20 años<small>Vandal · El Español · 1 dic 2025</small></li>
     <li v-click="4" class="c4" data-sello="Hecho" data-tipo="hecho">Swanlaab, Axon y el CDTI invierten 2,5 millones en Grodi para robotizar los invernaderos<small>El Español · Invertia · 25 feb 2026</small></li>
-    <div class="banda" v-click="7"><strong>Criterio</strong><span>Curiosidad informada</span></div>
+    <div class="banda" v-click="7"></div>
   </ul>
+  <aside class="criterio-card" v-click="7"><strong>Criterio</strong><span>¿Quién lo dice?</span><span>¿En qué se basa?</span><span>¿Qué gana?</span></aside>
 </section>
 
 <!--
