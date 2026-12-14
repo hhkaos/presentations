@@ -260,37 +260,37 @@ clicks: 3
 -->
 
 ---
-title: La IA imita capacidades humanas
+title: Con la IA tratamos de imitar las capacidades humanas
 clicks: 5
 ---
 
 <section class="folio imita">
-  <figure><Cuerpo :on="['','ver','sentir','pensar','hablar','actuar'][$clicks]" /></figure>
-  <div class="texto">
+  <header>
     <div>Bloque 1 · Capacidades</div>
-    <h1>La IA imita<br>capacidades humanas.</h1>
-    <ol>
-      <li v-click="1"><i class="i-ph-eye"></i><strong>Ver</strong><span>los ojos</span></li>
-      <li v-click="2"><i class="i-ph-thermometer"></i><strong>Sentir</strong><span>la piel</span></li>
-      <li v-click="3"><i class="i-ph-brain"></i><strong>Pensar</strong><span>el cerebro</span></li>
-      <li v-click="4"><i class="i-ph-chat-circle-text"></i><strong>Hablar</strong><span>la boca</span></li>
-      <li v-click="5"><i class="i-ph-hand-grabbing"></i><strong>Actuar</strong><span>las manos</span></li>
-    </ol>
-  </div>
+    <h1>Con la IA tratamos de imitar las capacidades humanas.</h1>
+  </header>
+  <figure><Cuerpo :on="['','ver','sentir','pensar','hablar','actuar'][$clicks]" /></figure>
+  <ol>
+    <li v-click="1" :class="{activa: $clicks===1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Ver</strong><span>Detectar y clasificar objetos · reconocer caras · ver anomalías · leer</span></li>
+    <li v-click="2" :class="{activa: $clicks===2}"><i class="i-ph-thermometer" aria-hidden="true"></i><strong>Sentir</strong><span>Interpretar temperatura, humedad o vibraciones · encontrar patrones</span></li>
+    <li v-click="3" :class="{activa: $clicks===3}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Predecir · recomendar · optimizar · planificar</span></li>
+    <li v-click="4" :class="{activa: $clicks===4}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><strong>Hablar</strong><span>Entender y generar texto y voz · traducir · resumir · conversar</span></li>
+    <li v-click="5" :class="{activa: $clicks===5}"><i class="i-ph-hand-grabbing" aria-hidden="true"></i><strong>Actuar</strong><span>Manipular objetos · desplazarse sin conductor · aplicar con precisión</span></li>
+  </ol>
 </section>
 
 <!--
 1 min · Esta es la idea que quiero que os llevéis. La IA intenta imitar capacidades humanas. Cuando os pregunten «¿para qué sirve la IA en el campo?», pensad en el cuerpo: ¿necesito ojos, piel, cabeza, voz o manos?
 
-[click] Ver: cámaras y algoritmos que reconocen lo que miran.
+[click] Ver: visión artificial. Detectar y clasificar objetos, reconocer caras, ver anomalías, leer texto en una imagen.
 
-[click] Sentir: sensores que, como la piel, notan temperatura, humedad o salinidad.
+[click] Sentir: el sensor mide; la IA interpreta lo que mide (temperatura, humedad, vibraciones) y encuentra patrones.
 
-[click] Pensar: predecir, decidir, planificar.
+[click] Pensar: predecir, recomendar, optimizar, planificar.
 
-[click] Hablar: entender y generar lenguaje. Aquí está la IA generativa.
+[click] Hablar: entender y generar texto y voz, traducir, resumir, conversar. Aquí está la IA generativa.
 
-[click] Actuar: mover cosas en el mundo físico. Robots.
+[click] Actuar: robótica. Manipular objetos, desplazarse sin conductor, aplicar con precisión.
 
 Hay más capacidades humanas (oír, oler, emociones, aprender), pero con estas cinco os situáis. Vamos una por una, con casos de aquí.
 -->
