@@ -125,9 +125,12 @@
 
 /* Ecuación: formación + personas = criterio */
 .ecuacion h1 {font-size:62px}
-.ecuacion ol {display:flex;align-items:flex-start;justify-content:space-between;list-style:none;margin:56px 0 0;padding:0}
+.ecuacion ol {display:flex;align-items:flex-start;justify-content:space-between;list-style:none;margin:34px 0 0;padding:0}
 .ecuacion p {margin-top:16px;font-size:26px}
-.ecuacion {justify-content:flex-start;padding-top:56px}
+.slidev-layout .ecuacion p {max-width:none}
+.slidev-layout .ecuacion p.duda {color:#ddd;font-size:26px;margin-top:22px}
+.slidev-layout .ecuacion p.duda + p {margin-top:10px}
+.ecuacion {justify-content:flex-start;padding-top:46px}
 .ecuacion > div {margin-bottom:20px}
 .ecuacion li {display:flex;flex-direction:column;align-items:center;text-align:center;margin:0;width:300px}
 .ecuacion li i {width:72px;height:72px;color:#99ccff;margin-bottom:14px}
