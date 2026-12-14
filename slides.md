@@ -205,6 +205,7 @@ title: Hoja de ruta
 <section class="folio pilares">
   <div>Hoja de ruta</div>
   <ol>
+    <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
     <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
@@ -212,18 +213,19 @@ title: Hoja de ruta
 </section>
 
 <!--
-30 s · Tres pilares. Primero, los datos: los vuestros y los que están a vuestra disposición. Después, las herramientas: la IA de siempre, los mapas y la IA generativa, con tres pruebas en directo. Por último, el criterio: cómo experimentar sin riesgos innecesarios.
+30 s · Cuatro pasos. Primero, dónde se usa ya la IA en el sector y cómo investigarlo vosotros mismos. Después, los datos: los vuestros y los que están a vuestra disposición. Luego, las herramientas: la IA de siempre, los mapas y la IA generativa, con pruebas en directo. Por último, el criterio: cómo experimentar sin riesgos innecesarios.
 
 Esta imagen volverá a aparecer para que sepamos en qué punto estamos.
 -->
 
 ---
-title: Pilar 1 · Datos
+title: Pilar 1 · Casos
 ---
 
 <section class="folio pilares activo-1">
   <div>Pilar 1</div>
   <ol>
+    <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
     <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
@@ -231,7 +233,115 @@ title: Pilar 1 · Datos
 </section>
 
 <!--
-5 s · Pasa directamente. Empezamos por los datos.
+5 s · Empezamos por los casos.
+-->
+
+---
+title: No soy experto en casos de uso
+clicks: 1
+---
+
+<section class="folio prompt">
+  <div>Pilar 1 · Casos</div>
+  <h1>No soy experto en casos<br>de uso de la IA en el campo.</h1>
+  <p v-click="1">Pero sé cómo investigarlos. Y vosotros también podéis.</p>
+</section>
+
+<!--
+30 s · Honestidad: no voy a enseñaros un catálogo de casos de éxito. Os voy a enseñar cómo he investigado yo, para que podáis hacerlo con lo que a vosotros os interese.
+
+[click] Es lo que os decía antes: formarse por nuestra cuenta, con fuentes y comprobándolas.
+-->
+
+---
+title: Demo 1 · Investigar casos de uso
+---
+
+<section class="folio demo">
+  <div>Demo 1 de 3 · 4 min</div>
+  <h1>Investigar con fuentes</h1>
+  <dl>
+    <dt>Pregunta</dt><dd>¿Dónde se usa ya la IA en la cadena agroalimentaria? ¿Y en Almería?</dd>
+    <dt>Herramienta</dt><dd>NotebookLM (Google) con documentos públicos</dd>
+    <dt>¿Lo puedes repetir?</dt><dd class="si">Sí, con una cuenta de Google y sin programar</dd>
+  </dl>
+</section>
+
+<!--
+4 min · ⚠️ PROVISIONAL. Pendiente: elegir las fuentes públicas del cuaderno, comprobar las funciones y límites actuales de NotebookLM, preparar dos preguntas y grabar una copia en vídeo por si falla la conexión.
+
+Guion: «Así preparé yo esta parte de la charla». Enseña las fuentes cargadas (noticias, informes y webs públicas). Haz la pregunta en directo. Abre una cita y comprueba que dice lo que afirma la respuesta. Busca a propósito una afirmación sin respaldo o una cifra que convenga comprobar.
+
+Mensaje: vosotros podéis hacer lo mismo con lo que os interese: vuestro cultivo, vuestro mercado o un proveedor. La IA apoyada en fuentes ayuda a investigar, pero no garantiza conclusiones correctas: la cita hay que abrirla. No subáis documentos internos o confidenciales.
+-->
+
+---
+title: Dos casos que comprobé
+clicks: 2
+---
+
+<section class="folio local">
+  <div>Casos · Lo que comprobé en la fuente</div>
+  <h1>Dos casos de Almería</h1>
+  <article v-click="1"><strong>En la finca</strong><span>Contar frutos con cámaras<small>Grodi · Ensayo presentado en Las Palmerillas</small></span></article>
+  <article v-click="2"><strong>En la central</strong><span>Planificar la producción<small>CASI y CIT COEXPHAL · Proyecto de I+D anunciado en 2026</small></span></article>
+</section>
+
+<!--
+2 min · Después de investigar con NotebookLM, el paso que no hay que saltarse: ir a la fuente original. Estos dos casos los he comprobado.
+
+[click] Grodi describe un robot, Vega 11, que recorre el invernadero sobre raíles y toma imágenes. En Las Palmerillas se presentaron pruebas de recuento en tomate y pimiento. ¿Qué pasa si una hoja tapa un tomate o si sale en dos fotos? Yo pediría un recuento manual para contrastar.
+
+[click] CASI anunció un proyecto coordinado por CIT COEXPHAL, con la participación de Seyte, para conectar el control de producción con su sistema de gestión y usar IA en la planificación de tareas. La noticia anuncia objetivos. No acredita ahorros.
+
+Si hay alguien de estas organizaciones en la sala, invítale a comentarlo.
+
+Grodi · https://groditech.com/soluciones-invernadero/
+Ensayo · https://www.hortidaily.es/article/9851498/muestran-avances-en-fertirriego-control-de-plagas-y-estimacion-de-cosechas/
+CASI · https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/
+-->
+
+---
+title: Pilar 2 · Datos
+---
+
+<section class="folio pilares activo-2">
+  <div>Pilar 2</div>
+  <ol>
+    <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
+    <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
+    <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
+    <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
+  </ol>
+</section>
+
+<!--
+5 s · Ya sabemos dónde se usa la IA. Todos esos casos tienen algo en común.
+-->
+
+---
+title: Por qué empezar por los datos
+clicks: 3
+---
+
+<section class="folio verbos">
+  <div>Pilar 2 · Datos</div>
+  <h1>¿Qué tienen en común?<br>Datos.</h1>
+  <ul class="razones">
+    <li v-click="1">Sin datos, no hay IA.</li>
+    <li v-click="2">Basura entra, basura sale.</li>
+    <li v-click="3">Lo que le das decide lo que te devuelve.</li>
+  </ul>
+</section>
+
+<!--
+1 min 30 s · Todos los casos que hemos visto, el robot que cuenta tomates o la planificación de una central, funcionan con datos. Por eso empezamos por ahí.
+
+[click] La IA aprende de datos. Los modelos como ChatGPT existen porque se han entrenado con enormes cantidades de texto, seleccionado y depurado. Y un modelo que cuenta tomates necesita miles de fotos etiquetadas por personas. Sin datos, y sin el trabajo de prepararlos, no habría IA.
+
+[click] En informática se dice desde hace décadas: «garbage in, garbage out», basura entra, basura sale. Si los datos son malos, el resultado será malo, por muy avanzada que sea la IA.
+
+[click] Con la IA generativa pasa lo mismo a pequeña escala: el contexto que le das (documentos, datos, instrucciones) decide en buena parte la calidad de la respuesta. Por eso NotebookLM funciona mejor con buenas fuentes. Vamos a ver qué datos tenéis ya.
 -->
 
 ---
@@ -239,7 +349,7 @@ title: ¿Qué datos generáis?
 ---
 
 <section class="folio prompt">
-  <div>Pilar 1 · Datos</div>
+  <div>Pilar 2 · Datos</div>
   <h1>¿Qué datos genera<br>vuestro trabajo cada día<br>sin que os deis cuenta?</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
@@ -258,7 +368,7 @@ clicks: 1
 ---
 
 <section class="folio formas">
-  <div>Pilar 1 · Datos</div>
+  <div>Pilar 2 · Datos</div>
   <h1>El dato tiene muchas formas</h1>
   <ul>
     <li><i class="i-ph-table" aria-hidden="true"></i>Tablas<small>Pedidos, costes, pesadas</small></li>
@@ -283,7 +393,7 @@ clicks: 3
 ---
 
 <section class="folio clockline">
-  <div>Pilar 1 · Datos · Ejemplo ficticio</div>
+  <div>Pilar 2 · Datos · Ejemplo ficticio</div>
   <h1>¿Por qué llegó tarde el pedido?</h1>
   <ol>
     <li>06:30<span>«Listo» en el almacén</span></li>
@@ -312,7 +422,7 @@ clicks: 3
 ---
 
 <section class="folio local">
-  <div>Pilar 1 · Datos</div>
+  <div>Pilar 2 · Datos</div>
   <h1>No todos los datos<br>tienen que ser tuyos</h1>
   <article v-click="1"><strong>Propios</strong><span>Pedidos, partes, sensores, fotos<small>¿Quién los guarda y con qué permiso se pueden usar?</small></span></article>
   <article v-click="2"><strong>Públicos</strong><span>IGN, SIGPAC, AEMET, IFAPA, Copernicus, INE…<small>Público ≠ gratuito ≠ abierto: revisad licencia, fecha y cobertura</small></span></article>
@@ -352,12 +462,13 @@ Fuentes · https://pnoa.ign.es/pnoa-imagen/visualizadores-y-servicios-web y http
 -->
 
 ---
-title: Pilar 2 · Herramientas
+title: Pilar 3 · Herramientas
 ---
 
-<section class="folio pilares activo-2">
-  <div>Pilar 2</div>
+<section class="folio pilares activo-3">
+  <div>Pilar 3</div>
   <ol>
+    <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
     <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
@@ -374,7 +485,7 @@ clicks: 4
 ---
 
 <section class="folio verbos">
-  <div>Pilar 2 · Herramientas</div>
+  <div>Pilar 3 · Herramientas</div>
   <h1>La IA no nació con ChatGPT</h1>
   <ul>
     <li v-click="1">Detectar</li>
@@ -393,36 +504,12 @@ Ojo: la IA no es lo mismo que los sensores, los robots, los mapas o la automatiz
 -->
 
 ---
-title: Qué se ha probado en Almería
-clicks: 2
----
-
-<section class="folio local">
-  <div>Pilar 2 · Herramientas · Almería</div>
-  <h1>¿Qué se ha probado aquí?</h1>
-  <article v-click="1"><strong>En la finca</strong><span>Contar frutos con cámaras<small>Grodi · Ensayo presentado en Las Palmerillas</small></span></article>
-  <article v-click="2"><strong>En la central</strong><span>Planificar la producción<small>CASI y CIT COEXPHAL · Proyecto de I+D anunciado en 2026</small></span></article>
-</section>
-
-<!--
-2 min · [click] Grodi describe un robot, Vega 11, que recorre el invernadero sobre raíles y toma imágenes. En Las Palmerillas se presentaron pruebas de recuento en tomate y pimiento. ¿Qué pasa si una hoja tapa un tomate o si sale en dos fotos? Yo pediría un recuento manual para contrastar.
-
-[click] CASI anunció un proyecto coordinado por CIT COEXPHAL, con la participación de Seyte, para conectar el control de producción con su sistema de gestión y usar IA en la planificación de tareas. La noticia anuncia objetivos. No acredita ahorros.
-
-Si hay alguien de estas organizaciones en la sala, invítale a comentarlo.
-
-Grodi · https://groditech.com/soluciones-invernadero/
-Ensayo · https://www.hortidaily.es/article/9851498/muestran-avances-en-fertirriego-control-de-plagas-y-estimacion-de-cosechas/
-CASI · https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/
--->
-
----
 title: Qué ve el satélite y qué infiere la IA
 clicks: 3
 ---
 
 <section class="folio geo">
-  <div>Pilar 2 · GeoAI · Almería · Imágenes de 2022 · Estudio de 2026</div>
+  <div>Pilar 3 · GeoAI · Almería · Imágenes de 2022 · Estudio de 2026</div>
   <h1>¿Dónde hay invernaderos?</h1>
   <figure>
     <div><i role="img" aria-label="Observación de Sentinel-2"></i>Satélite</div>
@@ -451,7 +538,7 @@ clicks: 1
 ---
 
 <section class="folio prompt">
-  <div>Pilar 2 · IA generativa</div>
+  <div>Pilar 3 · IA generativa</div>
   <h1>Lo nuevo no es<br>lo que se puede hacer.</h1>
   <p v-click="1">Es quién puede hacerlo.</p>
 </section>
@@ -468,7 +555,7 @@ clicks: 3
 ---
 
 <section class="folio prompt local">
-  <div>Pilar 2 · Tres formas de usar la IA · Ejemplo ficticio</div>
+  <div>Pilar 3 · Tres formas de usar la IA · Ejemplo ficticio</div>
   <h1>Un cliente alemán<br>pide una certificación.</h1>
   <article v-click="1"><strong>Explorar</strong><span>¿Qué piden en Alemania?</span></article>
   <article v-click="2"><strong>Asistir</strong><span>Redacta la respuesta y la reviso.</span></article>
@@ -500,7 +587,7 @@ title: ¿Qué os gustaría llevaros?
 <!--
 30 s · 🎲 MOMENTO DADO, rápido: una o dos respuestas. Apúntalas mentalmente y, si encaja, conecta alguna con las demos o con el cierre.
 
-Transición: «Vamos a probar tres cosas con un mismo caso».
+Transición: «Vamos a probar dos cosas más con un mismo caso».
 -->
 
 ---
@@ -516,29 +603,7 @@ title: El caso de las demos
 <!--
 30 s · ⚠️ PROVISIONAL. Caso, herramientas y orden pendientes de verificar.
 
-Es un caso inventado, pero es una pregunta de negocio realista: abrir un canal corto de venta. Vamos a hacer tres cosas: investigar, buscar zonas y explorar el territorio.
--->
-
----
-title: Demo 1 · Investigar con fuentes
----
-
-<section class="folio demo">
-  <div>Demo 1 de 3 · 4 min</div>
-  <h1>Investigar con fuentes</h1>
-  <dl>
-    <dt>Pregunta</dt><dd>¿Qué ha funcionado en otros canales cortos de venta y qué preguntaría a un proveedor?</dd>
-    <dt>Herramienta</dt><dd>NotebookLM (Google) con documentos públicos</dd>
-    <dt>¿Lo puedes repetir?</dt><dd class="si">Sí, con una cuenta de Google y sin programar</dd>
-  </dl>
-</section>
-
-<!--
-4 min · ⚠️ PROVISIONAL. Pendiente: seleccionar los documentos públicos, preparar el cuaderno, comprobar los límites actuales y grabar una copia de seguridad en vídeo.
-
-Guion: enseña las fuentes cargadas, haz una pregunta, abre una cita y comprueba que dice lo que el resumen afirma. Busca una afirmación sin respaldo.
-
-Mensaje: la IA apoyada en fuentes ayuda a investigar, pero no garantiza conclusiones correctas. No subáis documentos internos o confidenciales.
+Es un caso inventado, pero es una pregunta de negocio realista: abrir un canal corto de venta. Para investigar el mercado podríamos usar NotebookLM, como antes. Ahora vamos a buscar zonas y a explorar el territorio.
 -->
 
 ---
@@ -582,12 +647,13 @@ Mensaje: la misma pregunta se puede responder con un SIG convencional. Comprueba
 -->
 
 ---
-title: Pilar 3 · Criterio
+title: Pilar 4 · Criterio
 ---
 
-<section class="folio pilares activo-3">
-  <div>Pilar 3</div>
+<section class="folio pilares activo-4">
+  <div>Pilar 4</div>
   <ol>
+    <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
     <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
@@ -603,7 +669,7 @@ title: ¿Qué os frena?
 ---
 
 <section class="folio prompt">
-  <div>Pilar 3 · Criterio</div>
+  <div>Pilar 4 · Criterio</div>
   <h1>¿Qué es lo que más<br>os frena o inquieta<br>a la hora de usar IA?</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
@@ -620,7 +686,7 @@ clicks: 4
 ---
 
 <section class="folio formas precauciones">
-  <div>Pilar 3 · Criterio</div>
+  <div>Pilar 4 · Criterio</div>
   <h1>Experimentar con cabeza</h1>
   <ul>
     <li v-click="1"><i class="i-ph-lock-key" aria-hidden="true"></i>Privacidad<small>Nada de datos personales ni sensibles sin evaluar antes</small></li>
