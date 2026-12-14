@@ -294,32 +294,6 @@ Mensaje: vosotros podéis hacer lo mismo con lo que os interese: vuestro cultivo
 -->
 
 ---
-title: Dos casos que comprobé
-clicks: 2
----
-
-<section class="folio local">
-  <div>Casos · Lo que comprobé en la fuente</div>
-  <h1>Dos casos de Almería</h1>
-  <article v-click="1"><strong>En la finca</strong><span>Contar frutos con cámaras<small>Grodi · Ensayo presentado en Las Palmerillas</small></span></article>
-  <article v-click="2"><strong>En la central</strong><span>Planificar la producción<small>CASI y CIT COEXPHAL · Proyecto de I+D anunciado en 2026</small></span></article>
-</section>
-
-<!--
-2 min · Después de investigar con NotebookLM, el paso que no hay que saltarse: ir a la fuente original. Estos dos casos los he comprobado.
-
-[click] Grodi describe un robot, Vega 11, que recorre el invernadero sobre raíles y toma imágenes. En Las Palmerillas se presentaron pruebas de recuento en tomate y pimiento. ¿Qué pasa si una hoja tapa un tomate o si sale en dos fotos? Yo pediría un recuento manual para contrastar.
-
-[click] CASI anunció un proyecto coordinado por CIT COEXPHAL, con la participación de Seyte, para conectar el control de producción con su sistema de gestión y usar IA en la planificación de tareas. La noticia anuncia objetivos. No acredita ahorros.
-
-Si hay alguien de estas organizaciones en la sala, invítale a comentarlo.
-
-Grodi · https://groditech.com/soluciones-invernadero/
-Ensayo · https://www.hortidaily.es/article/9851498/muestran-avances-en-fertirriego-control-de-plagas-y-estimacion-de-cosechas/
-CASI · https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/
--->
-
----
 title: Bloque 2 · Datos
 ---
 
@@ -334,7 +308,7 @@ title: Bloque 2 · Datos
 </section>
 
 <!--
-5 s · Ya sabemos dónde se usa la IA. Todos esos casos tienen algo en común.
+5 s · Hemos visto para qué se puede usar. Todos esos usos tienen algo en común.
 -->
 
 ---
@@ -353,7 +327,7 @@ clicks: 3
 </section>
 
 <!--
-1 min 30 s · Todos los casos que hemos visto, el robot que cuenta tomates o la planificación de una central, funcionan con datos. Por eso empezamos por ahí.
+1 min 30 s · Todo lo que acabamos de ver, investigar casos, una certificación o un mercado, funciona porque le damos documentos y datos. Y lo mismo pasa con cualquier IA. Por eso empezamos por ahí.
 
 [click] La IA aprende de datos. Los modelos como ChatGPT existen porque se han entrenado con enormes cantidades de texto, seleccionado y depurado. Y un modelo que cuenta tomates necesita miles de fotos etiquetadas por personas. Sin datos, y sin el trabajo de prepararlos, no habría IA.
 
