@@ -620,8 +620,8 @@ clicks: 3
 
 <section class="folio prompt local">
   <div>② En tus manos · Consejo práctico · Ejemplo: Skills/Habilidades</div>
-  <h1 style="font-size:3rem">¿Alguna tarea que hagas habitualmente?<br>Ponlo por escrito.</h1>
-  <article v-click="1"><strong>Qué es</strong><span>Instrucciones y documentos reutilizables.</span></article>
+  <h1 style="font-size:3rem">¿Una tarea que se repite cada semana?<br>Escribe tu receta una vez.</h1>
+  <article v-click="1"><strong>Tu receta</strong><span>Pasos, criterios, excepciones y un par de ejemplos.</span></article>
   <article v-click="2"><strong>Ejemplo</strong><span>Responder a clientes: idioma, tono, qué no prometer.</span></article>
   <article v-click="3"><strong>Dónde</strong><span>Claude · Gemini · ChatGPT<small>Gratis en Claude y Gemini (+18) · En ChatGPT, solo planes de empresa</small></span></article>
 </section>
@@ -629,7 +629,7 @@ clicks: 3
 <!--
 1 min 30 s · Un consejo práctico para empezar mañana. Un ejemplo: un cliente alemán os pregunta por vuestras certificaciones. Si cada semana respondéis preguntas parecidas, no hace falta explicarle a la IA lo mismo cada vez.
 
-[click] Una skill es como un procedimiento escrito para la IA: instrucciones, ejemplos de cómo lo hacéis y los documentos de referencia. Encapsula vuestro know-how para tareas repetitivas. Y se puede revisar y mejorar, como cualquier procedimiento.
+[click] Una skill es como una receta escrita para la IA: los pasos, vuestros criterios, las excepciones («si es un cliente nuevo, esto; si es habitual, lo otro»), un par de ejemplos de cómo lo resolvéis y los documentos de referencia. Encapsula vuestro know-how para tareas repetitivas. Y se puede revisar y mejorar, como cualquier procedimiento.
 
 [click] Ejemplo: en qué idioma responder, con qué tono, qué certificados tenéis y dónde están, y qué no se puede prometer nunca (plazos, precios). La IA prepara, una persona revisa.
 
