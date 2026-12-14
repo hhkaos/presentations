@@ -56,6 +56,8 @@ const es = (p: string) => activo.value.has(p)
 .figura.piel .parte { stroke: #0066c5; stroke-width: 5; }
 .figura.piel .contorno { stroke: #0066c5; stroke-width: 29; }
 .figura.piel { filter: drop-shadow(0 0 8px rgba(0, 102, 197, .55)); }
+.cerebro { opacity: 0; transition: opacity .4s; }
+.cerebro.on { opacity: 1; }
 .cerebro path { fill: #cfd9e5; stroke: #a9b9cb; stroke-width: 2.5; transition: all .4s; }
 .cerebro .surco { fill: none; }
 .cerebro.on path { fill: #0066c5; stroke: #004f99; }

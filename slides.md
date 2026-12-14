@@ -307,7 +307,7 @@ clicks: 4
     <h1><i class="i-ph-eye"></i>Ver</h1>
     <ul>
       <li v-click="1"><strong>Contar frutos y estimar la madurez</strong><small>Grodi · Vega 11 · 📍 Las Palmerillas: 94 % de acierto en tomate</small></li>
-      <li v-click="2"><strong>Señalar plagas con gafas de realidad aumentada</strong><small>AR-Entomozoom · Hispatec y Tecnova</small></li>
+      <li v-click="2"><strong>Reconocer insectos en la hoja</strong><small>AR-Entomozoom · Hispatec y Tecnova · Lo muestra en unas gafas</small></li>
       <li v-click="3"><strong>Contar insectos en trampas</strong><small>AgriSens · 📍 Las Palmerillas</small></li>
       <li v-click="4"><strong>Detectar invernaderos desde el satélite</strong><small>Bai et al. 2026 · Lo veremos en el bloque 3</small></li>
     </ul>
@@ -324,7 +324,7 @@ clicks: 4
 
 [click] Grodi, de aquí: un robot que va colgado de un raíl por el invernadero, fotografía cada planta y cuenta los frutos. En el piloto de Cajamar en Las Palmerillas: 94 % de acierto contando tomates y 86 % en pimiento, porque las hojas tapan y la forma es irregular. ¿Qué pasa si una hoja tapa un tomate? Por eso se contrasta con un recuento manual.
 
-[click] AR-Entomozoom, de Hispatec y Tecnova: gafas de realidad aumentada que señalan las plantas con plaga y proponen el tratamiento. Y con el móvil y una lente, identificar el insecto en la hoja. Demostración en campo en 2024.
+[click] AR-Entomozoom, de Hispatec y Tecnova. Ojo, aquí hay dos tecnologías distintas. La IA es la que reconoce el insecto en la imagen: para eso la entrenaron con más de 10.000 fotos de cada insecto. Las gafas de realidad aumentada son solo la pantalla: muestran el resultado encima de la planta. Lo mismo se podría ver en el móvil. Que vayan juntas no significa que sean lo mismo. Demostración en campo en 2024.
 
 [click] AgriSens: una trampa adhesiva con cámara que cuenta las capturas de Tuta absoluta y avisa. Probada en Las Palmerillas.
 
@@ -488,7 +488,7 @@ clicks: 1
   <div>Bloque 1 · Capacidades · Casos de Almería</div>
   <h1>El mapa completo.</h1>
   <ol>
-    <li><p><span class="pin">Contar frutos<small>Grodi · Vega 11</small></span><span class="pin">Contar insectos en trampas<small>AgriSens</small></span></p><b><i class="i-ph-eye"></i>Ver</b><p><span>Señalar plagas con gafas<small>AR-Entomozoom</small></span><span>Invernaderos desde el satélite<small>Bai et al. 2026</small></span></p></li>
+    <li><p><span class="pin">Contar frutos<small>Grodi · Vega 11</small></span><span class="pin">Contar insectos en trampas<small>AgriSens</small></span></p><b><i class="i-ph-eye"></i>Ver</b><p><span>Reconocer insectos<small>AR-Entomozoom</small></span><span>Invernaderos desde el satélite<small>Bai et al. 2026</small></span></p></li>
     <li><p><span>Clima para anticipar plagas<small>Eurosol y Savian</small></span></p><b><i class="i-ph-thermometer"></i>Sentir</b><p><span>Sensores en la planta<small>Ikos</small></span></p></li>
     <li><p><span class="pin">Avisar del oídio<small>POMIX · Ikos</small></span><span>Planificar la central<small>CASI y CIT COEXPHAL</small></span></p><b><i class="i-ph-brain"></i>Pensar</b><p><span>Regar con predicciones<small>LIFE ACCLIMATE · UAL</small></span></p></li>
     <li><p><span>Cuaderno de campo por WhatsApp<small>Hispatec · Margaret</small></span></p><b><i class="i-ph-chat-circle-text"></i>Hablar</b><p><span>Diagnosticar plagas conversando<small>Agualytics</small></span><span>Atender clientes por WhatsApp<small>ManyContacts</small></span></p></li>
