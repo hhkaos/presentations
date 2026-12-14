@@ -26,3 +26,4 @@ Los fotogramas y clips de esta carpeta proceden de vídeos públicos de YouTube.
 Las imágenes de `public/ilustraciones/` (pulverizador.svg, paletizado.svg) son ilustraciones propias y llevan la etiqueta «Ilustración» en la diapositiva.
 | esri-geoai-trigo.mp4, esri-geoai-cambios.mp4 | GIF del blog convertidos a MP4 sin cambios de contenido | Esri, «What's new in geospatial AI (November 2026)» · https://www.esri.com/arcgis-blog/products/arcgis/geoai/whats-new-in-geospatial-ai-november-2026 |
 | mapa-datos-abiertos.jpg | Captura propia del mapa web «Datos abiertos para el agro en Almería» | Capa: nitratos en aguas subterráneas 2024, MITECO (CC BY 4.0) · Fondo: Esri World Imagery |
+| el-ejido-2014-2026.mp4, el-ejido-2026.jpg | Animación propia de ortofotos de El Ejido (2014–2026) y su último fotograma | Esri, World Imagery Wayback · https://livingatlas.arcgis.com/wayback/ |

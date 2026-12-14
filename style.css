@@ -390,3 +390,19 @@
 .imita.llevamos2 li strong {font-size:26px}
 .imita.llevamos2 li span {font-size:19px}
 .imita.llevamos2 li i {font-size:32px}
+
+.portada-video {overflow:hidden;background:#000;justify-content:flex-end}
+.portada-video .fondo {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;z-index:0}
+.portada-video::before {content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,#000 2%,#000c 28%,#0006 52%,transparent 75%)}
+.portada-video > h1,.portada-video > footer,.portada-video > small {position:relative;z-index:2}
+.portada-video > small {position:absolute}
+.cierre {display:grid;grid-template-columns:1fr auto;align-items:center;gap:48px;background:linear-gradient(90deg,#000 5%,#000d 45%,#0007 75%,#0004),url('/capturas/el-ejido-2026.jpg') center 75%/cover}
+.cierre .texto {color:white}
+.cierre h1 {font-size:58px;max-width:620px}
+.cierre .cafe {display:flex;align-items:center;gap:12px;margin-top:26px;font-size:30px;font-weight:650;color:#99ccff;letter-spacing:-.03em}
+.cierre .cafe i {font-size:36px}
+.cierre .lema {color:#ddd;font-size:20px;margin-top:16px;font-weight:500;letter-spacing:-.01em}
+.cierre footer {margin-top:28px;font-size:22px}
+.cierre .qr {display:flex;flex-direction:column;align-items:center;gap:10px;background:white;border-radius:18px;padding:18px 18px 14px;text-decoration:none;border:0;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.cierre .qr img {width:230px;height:230px;display:block}
+.cierre .qr strong {color:#161617;font-size:26px;font-weight:700;letter-spacing:-.02em}

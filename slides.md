@@ -9,16 +9,19 @@ fonts:
   provider: none
 ---
 
-<section class="folio cover">
+<section class="folio cover portada-video">
+  <video class="fondo" src="/capturas/el-ejido-2014-2026.mp4" autoplay loop muted playsinline></video>
   <h1>IA aplicada a la<br>agroalimentación</h1>
   <footer>Raúl Jiménez Ortega</footer>
-  <small>Poniente almeriense · Ortofoto PNOA © IGN</small>
+  <small>El Ejido, 2014 → 2026 · World Imagery Wayback © Esri</small>
 </section>
 
 <!--
 30 s · No te presentes todavía. Deja la portada en silencio un par de segundos.
 
-«¿Reconocéis la zona?». Espera a que alguien diga El Ejido o el Poniente. «Exacto. Luego volveremos aquí. Antes quiero saber quién hay en la sala».
+«¿Reconocéis la zona?». Espera a que alguien diga El Ejido o el Poniente. El vídeo va de 2014 a 2026: fijaos en cómo cambia. «Exacto. Luego volveremos aquí. Antes quiero saber quién hay en la sala».
+
+Se vuelve aquí dos veces: en el bloque de datos («la imagen de la portada es un dato público y gratuito») y en el cierre, que usa el último fotograma, el de 2026.
 
 Ten el dado de gomaespuma a la vista, encima del atril.
 -->
@@ -751,7 +754,7 @@ clicks: 3
 <!--
 1 min 30 s · [click] Los datos propios suelen estar repartidos entre hojas de cálculo, PDF y el móvil de alguien.
 
-[click] Hay mucha información pública que quizá no conocéis. Está todo en la página de recursos. Que sea pública no significa que se pueda reutilizar para cualquier fin.
+[click] Hay mucha información pública que quizá no conocéis. Sin ir más lejos: el vídeo de la portada, El Ejido de 2014 a 2026, sale de imágenes de satélite públicas y gratuitas (World Imagery Wayback). Está todo en la página de recursos. Que sea pública no significa que se pueda reutilizar para cualquier fin.
 
 [click] A veces compensa pagar a quien captura datos: empresas de drones, sensores o cartografía. Muchas están aquí en Almería.
 
@@ -999,11 +1002,18 @@ Por eso me gustaría que hoy no fuera solo una charla.
 title: Sigamos conversando
 ---
 
-<section class="folio cover final">
-  <h1>¿Qué problema te gustaría resolver?</h1>
-  <p>Compartir conocimiento · Explorar ideas · Aprender juntos</p>
-  <footer>Raúl Jiménez Ortega <span>rauljimenez.info</span></footer>
-  <small>Poniente almeriense · Ortofoto PNOA © IGN</small>
+<section class="folio cover final cierre">
+  <div class="texto">
+    <h1>¿Qué problema te gustaría resolver?</h1>
+    <p class="cafe"><i class="i-ph-coffee" aria-hidden="true"></i>Tomemos un café y lo hablamos.</p>
+    <p class="lema">Compartir conocimiento · Explorar ideas · Aprender juntos</p>
+    <footer>Raúl Jiménez Ortega</footer>
+  </div>
+  <a class="qr" href="https://links.rauljimenez.info/" target="_blank">
+    <img src="/qr-links.svg" alt="Código QR a links.rauljimenez.info">
+    <strong>rauljimenez.info</strong>
+  </a>
+  <small>El Ejido, 2026 · World Imagery Wayback © Esri</small>
 </section>
 
 <!--
@@ -1011,7 +1021,9 @@ title: Sigamos conversando
 
 Preguntas para llevarse: ¿qué información os gustaría tener y no tenéis? ¿Qué datos recogéis pero no aprovecháis? ¿Qué decisión os gustaría mejorar?
 
-QR: pendiente. Solo se añadirá cuando exista una página de recursos real en la web.
+La imagen de fondo es la de la portada, ya en 2026: cerramos donde empezamos.
+
+QR · https://links.rauljimenez.info/ (ahí están el contacto y los recursos). Deja el QR unos segundos en pantalla para que lo escaneen.
 
 Enlaza con la ponencia de George Mandalin si encaja: el turismo y el comercio también son territorio y datos.
 -->
