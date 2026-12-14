@@ -825,7 +825,7 @@ clicks: 2
 ---
 
 <section class="folio geotabs">
-  <div>Bloque 3 · GeoAI · Mapas que ven y conversan</div>
+  <div>Bloque 3 · GeoAI · Inteligencia artificial aplicada a datos y mapas geo</div>
   <ul class="pestanas"><li :class="{on: $clicks===0}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Preguntar a un mapa</li><li :class="{on: $clicks===1}"><i class="i-ph-gas-pump" aria-hidden="true"></i>Buscador de gasolineras</li><li :class="{on: $clicks===2}"><i class="i-ph-arrows-left-right" aria-hidden="true"></i>Detectar cambios</li></ul>
   <div class="pantalla">
     <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-trigo.mp4" autoplay loop muted playsinline></video><p><strong>«¿Cuántos condados (~provincias) produjeron menos trigo en 2022 que en 2017?»</strong><span>Muéstralos en el mapa. Cual fue el que produjo más en 2022. Llévame allí. Qué diferencia hay con respecto a la media de 2022</span></p></div>
