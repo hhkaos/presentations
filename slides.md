@@ -955,29 +955,31 @@ title: Lo que nos llevamos
 clicks: 4
 ---
 
-<section class="folio verbos llevamos">
-  <div>Resumen</div>
-  <h1>Lo que nos llevamos</h1>
-  <ul>
-    <li v-click="1">Empieza por tus datos.</li>
-    <li v-click="2">Mira también los que no son tuyos.</li>
-    <li v-click="3">Prueba poco, verifica mucho.</li>
-    <li v-click="4">Ordena antes de automatizar.</li>
-  </ul>
+<section class="folio imita llevamos2">
+  <header>
+    <div>Resumen</div>
+    <h1>Lo que nos llevamos</h1>
+  </header>
+  <figure><Cuerpo :on="$clicks>=1 ? 'percibir pensar comunicar actuar' : ''" /></figure>
+  <ol>
+    <li :class="{activa: $clicks===1, borrosa: $clicks<1}"><i class="i-ph-compass" aria-hidden="true"></i><strong>Un mapa mental</strong><span>La IA percibe, piensa, comunica y actúa. Buscad por ahí lo que os interese.</span></li>
+    <li :class="{activa: $clicks===2, borrosa: $clicks<2}"><i class="i-ph-lightning" aria-hidden="true"></i><strong>Úsala ya, a tu favor</strong><span>Potencia lo que ya sabes hacer: investigar, redactar, analizar, aprender.</span></li>
+    <li :class="{activa: $clicks===3, borrosa: $clicks<3}"><i class="i-ph-database" aria-hidden="true"></i><strong>Los datos, primero</strong><span>Los tuyos y los públicos. Ordena antes de automatizar.</span></li>
+    <li :class="{activa: $clicks===4, borrosa: $clicks<4}"><i class="i-ph-scales" aria-hidden="true"></i><strong>Criterio</strong><span>Fórmate, verifica y rodéate de profesionales en los que confíes.</span></li>
+  </ol>
 </section>
 
 <!--
-1 min · Di lo que has dicho.
+1 min · Di lo que has dicho, con el muñeco del principio: es el ancla.
 
-[click] No hace falta empezar comprando IA. Identificad y ordenad lo que ya tenéis y aseguraos de que es bueno.
+[click] Un mapa mental. La IA intenta imitar capacidades humanas: percibir, pensar, comunicar y actuar. Cuando oigáis hablar de una herramienta nueva, preguntaos cuál de ellas imita, y cuando busquéis una solución, buscad por ahí.
 
-[click] Hay muchos datos públicos aprovechables, y el «dónde» y el «cuándo» permiten combinarlos.
+[click] Úsala ya, a tu favor. No hace falta una gran inversión: con un asistente podéis investigar, preparar una reunión, redactar o aprender a vuestro nivel. Y lo que hacéis bien, enseñádselo una vez (skills).
 
-[click] Experimentad con bajo riesgo, comprobad los resultados y medid el valor antes de automatizar nada crítico.
+[click] Los datos, primero. Sin datos no hay IA, y basura entra, basura sale. Mirad lo que ya tenéis y lo que es público (el mapa que os dejo). Y una frase que escuché a un grupo de productores de CREA, en Argentina: «Si el proceso es caótico, lo único que vamos a hacer con la IA es acelerar el caos. Primero pulimos el proceso y después automatizamos». (CREA Región SudOeste, «IA en el agro», min 31 y 1:26:47: https://www.youtube.com/watch?v=wZer8aPnRLY)
 
-[click] Una frase que escuché a un grupo de productores de CREA, en Argentina: «Si el proceso es caótico, lo único que vamos a hacer con la IA es acelerar el caos. Primero pulimos el proceso y después automatizamos». Es «basura entra, basura sale» aplicado a la forma de trabajar. (CREA Región SudOeste, «IA en el agro», min 31 y 1:26:47: https://www.youtube.com/watch?v=wZer8aPnRLY)
+[click] Criterio. Lo del principio: para que no os la cuelen, ni los titulares ni la propia IA. Formarse, verificar en proporción a lo que nos jugamos, y tener cerca a profesionales en los que confiar.
 -->
-
 ---
 title: Vuelta al ruido
 ---
