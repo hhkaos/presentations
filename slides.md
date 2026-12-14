@@ -353,7 +353,7 @@ Aguilar et al. 2015 · https://doi.org/10.3390/rs70607378
 
 ---
 title: Pensar
-clicks: 6
+clicks: 5
 ---
 
 <section class="folio cap-medio">
@@ -363,13 +363,12 @@ clicks: 6
     <figure><Cuerpo on="pensar" /></figure>
   </aside>
   <div class="escenario">
-    <div :class="{on: $clicks===0}" class="mensaje"><p><strong>El sensor no es IA.</strong><span>La IA está en interpretar lo que mide.</span></p></div>
-    <div :class="{on: $clicks===1}"><img src="/capturas/ikos-sensores.jpg" alt="Sensores de Ikos clavados junto a plantas de pimiento" /><span class="eslabon">Producción</span><p><strong>Decidir cuándo y cuánto regar según los sensores</strong><span>Ikos · Adra · <a href="https://ikosadvanced.com" target="_blank">ikosadvanced.com</a></span></p></div>
-    <div :class="{on: $clicks===2}"><img src="/capturas/fertirriego-visita.jpg" alt="Visita a un invernadero de la estación experimental Las Palmerillas" /><span class="etiqueta">Sin IA (por ahora)</span><span class="eslabon">Producción</span><p><strong>Ajustar riego y abono a lo que pide el cultivo</strong><span>Plataforma Tierra y UAL · Misma cosecha, −22 % de agua y −33 % de nitrógeno · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
-    <div :class="{on: $clicks===3}"><img src="/capturas/pomix-oidio.jpg" alt="Hoja de calabacín con oídio" /><span class="eslabon">Producción</span><p><strong>Avisar del riesgo de oídio</strong><span>POMIX · Ikos · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
-    <div :class="{on: $clicks===4}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><span class="eslabon">Producción</span><p><strong>Anticipar plagas con datos de sensores de humedad, temperatura, luz y CO₂</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
-    <div :class="{on: $clicks===5}"><img src="/capturas/grodi-tablet.jpg" alt="Tablet con datos de calibre y producción por planta" /><span class="eslabon">Producción</span><p><strong>Estimar la producción de cada planta</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
-    <div :class="{on: $clicks===6}" class="contener"><img src="/capturas/casi-proyecto.jpg" alt="Infografía del proyecto de I+D de CASI para planificar la central con IA" /><span class="eslabon">Central</span><p><strong>Planificar el trabajo en la central</strong><span>CASI y CIT COEXPHAL · Proyecto anunciado · <a href="https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/" target="_blank">casi.es</a></span></p></div>
+    <div :class="{on: $clicks===0}"><img src="/capturas/ikos-sensores.jpg" alt="Sensores de Ikos clavados junto a plantas de pimiento" /><span class="eslabon">Producción</span><p><strong>Decidir cuándo y cuánto regar según los sensores</strong><span>Ikos · Adra · <a href="https://ikosadvanced.com" target="_blank">ikosadvanced.com</a></span></p></div>
+    <div :class="{on: $clicks===1}"><img src="/capturas/fertirriego-visita.jpg" alt="Visita a un invernadero de la estación experimental Las Palmerillas" /><span class="etiqueta">Sin IA (por ahora)</span><span class="eslabon">Producción</span><p><strong>Ajustar riego y abono a lo que pide el cultivo</strong><span>Plataforma Tierra y UAL · Misma cosecha, −22 % de agua y −33 % de nitrógeno · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
+    <div :class="{on: $clicks===2}"><img src="/capturas/pomix-oidio.jpg" alt="Hoja de calabacín con oídio" /><span class="eslabon">Producción</span><p><strong>Avisar del riesgo de oídio</strong><span>POMIX · Ikos · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
+    <div :class="{on: $clicks===3}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><span class="eslabon">Producción</span><p><strong>Anticipar plagas con datos de sensores de humedad, temperatura, luz y CO₂</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
+    <div :class="{on: $clicks===4}"><img src="/capturas/grodi-tablet.jpg" alt="Tablet con datos de calibre y producción por planta" /><span class="eslabon">Producción</span><p><strong>Estimar la producción de cada planta</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
+    <div :class="{on: $clicks===5}" class="contener"><img src="/capturas/casi-proyecto.jpg" alt="Infografía del proyecto de I+D de CASI para planificar la central con IA" /><span class="eslabon">Central</span><p><strong>Planificar el trabajo en la central</strong><span>CASI y CIT COEXPHAL · Proyecto anunciado · <a href="https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/" target="_blank">casi.es</a></span></p></div>
   </div>
   <footer>Imágenes: Portalfruticola · Plataforma Tierra (CC BY 4.0) · FHAlmería · Cámaras Andalucía · CASI</footer>
 </section>
@@ -377,9 +376,9 @@ clicks: 6
 <!--
 2 min 30 s · Predecir, decidir, planificar. Es lo que convierte lo que se percibe o se mide en una recomendación.
 
-Empieza por el aviso: un termómetro no es inteligencia artificial. El sensor mide; la IA aparece cuando se interpreta lo que mide para avisar o decidir.
+El sensor mide; la IA aparece cuando se interpreta lo que mide para avisar o decidir.
 
-[click] Lo más básico y lo que más dinero ahorra: ¿le hace falta agua o abono a la planta? Ikos, de Adra: sensores junto a la planta (humedad, salinidad, temperatura) y una plataforma, IKOS ONE, que según la propia empresa usa IA para decidir el riego. Es lo que dice su web; no he visto resultados publicados.
+Lo más básico y lo que más dinero ahorra: ¿le hace falta agua o abono a la planta? Ikos, de Adra: sensores junto a la planta (humedad, salinidad, temperatura) y una plataforma, IKOS ONE, que según la propia empresa usa IA para decidir el riego. Es lo que dice su web; no he visto resultados publicados.
 
 [click] Y este sí tiene resultados medidos: la herramienta de fertirriego de Plataforma Tierra (Cajamar), construida con el modelo de riego de Las Palmerillas y el modelo de nutrición VEGSYS de la UAL. En un pepino, comparada con el riego convencional: la misma producción con un 22 % menos de agua y un 33 % menos de nitrógeno. Y fijaos en la etiqueta: esto no es IA. Son modelos agronómicos, construidos con décadas de ensayos y conocimiento experto. No todo tiene que ser IA, y a veces no lo será nunca: si un modelo conocido funciona, bienvenido sea. La IA puede complementarlo (afinar con los datos de cada finca, combinarlo con previsiones o con lo que ven las cámaras), y la investigación sigue buscando cómo. Lo importante es resolver el problema, no la etiqueta. Y es la herramienta que más usaban los asistentes de la jornada: un tercio ya trabajaba con ella o con algo parecido.
 
