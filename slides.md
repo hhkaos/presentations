@@ -821,31 +821,35 @@ title: Bloque 3 · Herramientas
 
 ---
 title: GeoAI
-clicks: 1
+clicks: 3
 ---
 
-<section class="folio geo2">
-  <div>Bloque 3 · GeoAI · Ver desde el cielo</div>
-  <h1>¿Dónde hay invernaderos?<br>¿Y qué se cultiva?</h1>
-  <figure>
-    <div><img class="det" src="/casos/invernaderos-2026.png" alt="Zona de Almería: imagen de satélite, reconstrucción y cubiertas de invernadero detectadas en amarillo" /><span>Detectar cubiertas<small>Bai et al. (2026) · Fig. 16 · CC BY 4.0</small></span></div>
-    <div v-click="1"><img src="/casos/poniente.png" alt="Mapa del Poniente con los invernaderos clasificados por cultivo: berenjena, pepino, pimiento y tomate" /><span>Clasificar cultivos<small>Aguilar et al. (2015), con la UAL · Fig. 2 · CC BY 4.0</small></span></div>
-  </figure>
+<section class="folio geotabs">
+  <div>Bloque 3 · GeoAI · Mapas que ven y conversan</div>
+  <ul class="pestanas"><li :class="{on: $clicks===0}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Preguntar a un mapa</li><li :class="{on: $clicks===1}"><i class="i-ph-squares-four" aria-hidden="true"></i>Sin programar</li><li :class="{on: $clicks===2}"><i class="i-ph-camera" aria-hidden="true"></i>Fotos y notas a datos</li><li :class="{on: $clicks===3}"><i class="i-ph-arrows-left-right" aria-hidden="true"></i>Detectar cambios</li></ul>
+  <div class="pantalla">
+    <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-trigo.mp4" autoplay loop muted playsinline></video><p><strong>«¿Cuántos condados produjeron menos trigo en 2022 que en 2017?»</strong><span>Producción de trigo en EE. UU. · Componentes de IA para mapas · Beta</span></p></div>
+    <div :class="{on: $clicks===1}"><video v-if="$clicks===1" src="/capturas/esri-geoai-data-explorer.mp4" autoplay loop muted playsinline></video><p><strong>«¿Qué depósitos tienen menos de dos semanas de suministro?»</strong><span>Logística en Hawái · Plantilla Data Explorer · Beta</span></p></div>
+    <div :class="{on: $clicks===2}"><video v-if="$clicks===2" src="/capturas/esri-geoai-fotos.mp4" autoplay loop muted playsinline></video><p><strong>«Describe la foto en menos de 10 palabras»</strong><span>Análisis de imágenes y texto con IA · ArcGIS Online</span></p></div>
+    <div :class="{on: $clicks===3}"><video v-if="$clicks===3" src="/capturas/esri-geoai-cambios.mp4" autoplay loop muted playsinline></video><p><strong>Antes y después: ¿qué ha cambiado?</strong><span>Imágenes de radar de un glaciar · Modelo EO-DINO · ArcGIS Pro</span></p></div>
+  </div>
+  <footer>Vídeos: Esri, «What's new in geospatial AI» (noviembre de 2026) · No son ejemplos de Almería</footer>
 </section>
 
 <!--
-2 min · IA + mapas = GeoAI. Es la capacidad de «ver», pero desde el cielo.
+4 min · Cuatro ejemplos de lo último en IA con mapas. No son de aquí ni todos de agricultura, pero son lo más nuevo y os ayudan a imaginar. Los he elegido porque se habla con el mapa, en lenguaje cotidiano. Trabajo en Esri: os enseño lo que conozco, no os lo vendo. Hay herramientas parecidas de otros fabricantes y de código abierto.
 
-A la izquierda, un estudio de 2026 de la Universidad de Zhejiang con una zona de Almería: imagen de satélite, una reconstrucción que el modelo hace más nítida (parte de lo que vemos es inferido, no captado) y, en amarillo, lo que identifica como cubierta de invernadero.
+Preguntar a un mapa: un mapa de producción de trigo de Estados Unidos entre 2017 y 2022. Se le pregunta «¿cuántos condados produjeron menos trigo en 2022 que en 2017?», «muéstramelos», «¿cuál produjo más?», «llévame allí», «¿cómo se compara con la media nacional?». Imaginadlo con las superficies de cultivo de Almería o con las entradas de vuestra cooperativa. Está en beta.
 
-[click] A la derecha, un estudio de 2015 con participación de la UAL: además de dónde están, intenta clasificar qué se cultiva debajo (berenjena, pepino, pimiento, tomate) a partir de imágenes de satélite y una muestra de invernaderos de referencia.
+[click] Sin programar: se parte de un mapa propio y una plantilla lo convierte en una aplicación con la que se conversa. El ejemplo es de logística: «¿qué depósitos de combustible tienen menos de dos semanas de suministro?». Responde con una tabla y los marca en el mapa. También en beta.
 
-¿Para qué sirve? Para una empresa de riego, de plásticos o de semillas, una capa así es el punto de partida de un estudio de mercado. ¿Qué comprobaríais sobre el terreno antes de fiaros?
+[click] Fotos y notas a datos: fotos y textos de campo que se convierten en datos que se pueden mapear. Aquí, a cada foto se le pide una descripción breve y una clasificación. Pensad en las fotos que hacen vuestros técnicos en las visitas: «¿hay síntomas de plaga?», «¿qué cultivo es?». Es un servicio de pago por uso en ArcGIS Online.
 
-Fuentes:
-Bai et al. 2026 · https://www.mdpi.com/2072-4292/18/18/3108
-Aguilar et al. 2015 · https://doi.org/10.3390/rs70607378
-Licencia · https://creativecommons.org/licenses/by/4.0/
+[click] Detectar cambios: compara imágenes de dos fechas y señala lo que ha cambiado, no píxel a píxel sino por su significado. El ejemplo son glaciares con radar; aquí podrían ser invernaderos nuevos o abandonados, o daños tras una DANA o un temporal.
+
+Ojo: todo esto requiere licencias de ArcGIS, y lo que está en beta puede cambiar. Lo importante no es la herramienta, sino la idea: preguntarle a los datos en vuestro idioma. Y lo de siempre: la respuesta hay que comprobarla.
+
+Fuente · https://www.esri.com/arcgis-blog/products/arcgis/geoai/whats-new-in-geospatial-ai-november-2026
 -->
 
 ---

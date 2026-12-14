@@ -24,3 +24,4 @@ Los fotogramas y clips de esta carpeta proceden de vídeos públicos de YouTube.
 | la-palma-rafi.jpg | Robot humanoide «Rafi» de La Palma en Fruit Attraction 2026 (recorte) | Plataforma Tierra (Cajamar), CC BY 4.0 · https://www.plataformatierra.es/innovacion/dato-robot-robotizacion-invernadero-ya-ha |
 
 Las imágenes de `public/ilustraciones/` (pulverizador.svg, paletizado.svg) son ilustraciones propias y llevan la etiqueta «Ilustración» en la diapositiva.
+| esri-geoai-trigo.mp4, esri-geoai-data-explorer.mp4, esri-geoai-fotos.mp4, esri-geoai-cambios.mp4 | GIF del blog convertidos a MP4 sin cambios de contenido | Esri, «What's new in geospatial AI (November 2026)» · https://www.esri.com/arcgis-blog/products/arcgis/geoai/whats-new-in-geospatial-ai-november-2026 |
