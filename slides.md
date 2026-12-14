@@ -515,6 +515,62 @@ Tendencias de logística (Fruit Logistica Trend Report 2026) · https://www.diar
 Resto: en las notas de cada capacidad.
 -->
 ---
+title: Qué cambia con la IA generativa
+clicks: 1
+---
+
+<section class="folio prompt">
+  <div>Bloque 1 · Capacidades</div>
+  <h1>Lo nuevo no es<br>lo que se puede hacer.</h1>
+  <p v-click="1">Es quién puede hacerlo.</p>
+</section>
+
+<!--
+1 min · Todo lo que hemos visto lo hacen empresas: hay que comprarlo, contratarlo o desarrollarlo. Pero hay otra forma de usar la IA, que no delega la tarea sino que os potencia a vosotros. Muchas de estas cosas ya se podían hacer, pero hacía falta saber programar o contratar a alguien. Ahora podemos pedirlas en lenguaje cotidiano: generar texto, imágenes o código, conversar con documentos y datos, investigar y prototipar.
+
+[click] Las barreras bajan. Eso no convierte a nadie en experto: democratizar el acceso a la tecnología no es democratizar la experiencia profesional. La IA tradicional y la generativa conviven. Si José Saldaña ha hablado de esto esta mañana, enlaza aquí con alguna idea concreta suya.
+-->
+
+---
+title: Y tú, mañana
+clicks: 6
+---
+
+<section class="folio imita tu">
+  <header>
+    <div>Bloque 1 · Capacidades · Con un asistente gratuito</div>
+    <h1>Esto lo hacen empresas. ¿Y tú, mañana?</h1>
+  </header>
+  <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
+  <ol>
+    <li :class="{activa: $clicks===1, borrosa: $clicks<1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Percibir</strong><span>Foto a una hoja o una etiqueta: ¿qué es? · un albarán a texto</span></li>
+    <li :class="{activa: $clicks===2, borrosa: $clicks<2}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Preparar una reunión · analizar ventas · que te lleve la contraria</span></li>
+    <li :class="{activa: $clicks===3, borrosa: $clicks<3}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><strong>Comunicar</strong><span>Responder a un cliente · traducir una ficha · resumir una norma</span></li>
+    <li :class="{activa: $clicks===4, borrosa: $clicks<4}"><i class="i-ph-hand-grabbing" aria-hidden="true"></i><strong>Actuar</strong><span>La fórmula de Excel o la automatización que nunca supiste hacer</span></li>
+    <li class="base" :class="{activa: $clicks===5, borrosa: $clicks<5}"><i class="i-ph-graduation-cap" aria-hidden="true"></i><strong>Aprender</strong><span>Que te lo expliquen a tu nivel · preparar un examen</span></li>
+  </ol>
+  <p class="remate" v-click="6">La IA no hace tu trabajo: te da tiempo y herramientas para hacerlo mejor.</p>
+</section>
+
+<!--
+2 min · El mismo muñeco, pero ahora sois vosotros. Sin comprar nada: un asistente gratuito y lo que ya sabéis hacer. Son ideas, no casos: os toca probarlas.
+
+[click] Percibir: hacedle una foto a una hoja rara o a una etiqueta y preguntadle qué ve. Ojo: para orientaros, no para decidir el tratamiento; puede equivocarse con mucha seguridad (si no sabes del tema, todo suena bien). O pasar a texto un albarán, una pizarra o unas notas a mano.
+
+[click] Pensar: preparar una reunión con un cliente o la cooperativa («¿qué me van a preguntar?»), analizar el Excel de ventas o de costes, y pedirle que os lleve la contraria con una decisión que ya tenéis tomada. Esa última es de las más útiles.
+
+[click] Comunicar: responder a un cliente en alemán, traducir una ficha técnica, resumir una normativa larga. La IA prepara, vosotros revisáis.
+
+[click] Actuar: aquí no mueve brazos, pero hace cosas por vosotros en el ordenador: la fórmula de Excel que nunca os salía, una macro, una pequeña automatización. Lo que siempre quisisteis hacer y no sabíais programar.
+
+[click] Aprender: que os explique un tema a vuestro nivel, con ejemplos de vuestro sector; preparar un examen de FP o una certificación. Enlaza con «Fórmate».
+
+[click] Esta es la diferencia: en los casos de antes la IA hace la tarea; aquí la hacéis vosotros, mejor y en menos tiempo. Y lo que antes no hacíais por falta de tiempo, ahora sí. Vamos a verlo con un ejemplo en directo: investigar.
+
+🎲 Si da tiempo: «¿Qué tarea vuestra probaríais esta semana?».
+-->
+
+---
 title: Demo 1 · Investigar casos de uso
 clicks: 1
 ---
@@ -539,7 +595,7 @@ clicks: 1
 <!--
 4 min · ⚠️ PROVISIONAL. Pendiente: elegir las fuentes públicas del cuaderno, comprobar las funciones y límites actuales de NotebookLM, preparar dos preguntas y grabar una copia en vídeo por si falla la conexión.
 
-Guion: «Así preparé yo esta parte de la charla». Enseña las fuentes cargadas (noticias, informes y webs públicas). Haz la pregunta en directo. Abre una cita y comprueba que dice lo que afirma la respuesta. Busca a propósito una afirmación sin respaldo o una cifra que convenga comprobar.
+Primer ejemplo de potenciar: investigar. Guion: «Así preparé yo esta parte de la charla». Enseña las fuentes cargadas (noticias, informes y webs públicas). Haz la pregunta en directo. Abre una cita y comprueba que dice lo que afirma la respuesta. Busca a propósito una afirmación sin respaldo o una cifra que convenga comprobar.
 
 [click] Para qué os puede servir. La idea es la misma en todos los casos: cargáis documentos públicos y fiables y le preguntáis a ellos, no a internet en general.
 - Casos de uso: noticias, informes sectoriales, webs de empresas.
@@ -704,30 +760,6 @@ title: Bloque 3 · Herramientas
 -->
 
 ---
-title: La IA no nació con ChatGPT
-clicks: 4
----
-
-<section class="folio verbos">
-  <div>Bloque 3 · Herramientas</div>
-  <h1>La IA no nació con ChatGPT</h1>
-  <ul>
-    <li v-click="1">Detectar</li>
-    <li v-click="2">Clasificar</li>
-    <li v-click="3">Predecir</li>
-    <li v-click="4">Encontrar patrones</li>
-  </ul>
-</section>
-
-<!--
-1 min · Lleva años haciendo cosas con verbos sencillos.
-
-[click] Detectar una plaga en una foto. [click] Clasificar los tomates por calibre o defectos. [click] Predecir los kilos que entrarán la semana que viene. [click] Encontrar patrones en los consumos de agua o en los retrasos.
-
-Ojo: la IA no es lo mismo que los sensores, los robots, los mapas o la automatización. Se pueden combinar sin ser lo mismo.
--->
-
----
 title: GeoAI
 clicks: 1
 ---
@@ -754,23 +786,6 @@ Fuentes:
 Bai et al. 2026 · https://www.mdpi.com/2072-4292/18/18/3108
 Aguilar et al. 2015 · https://doi.org/10.3390/rs70607378
 Licencia · https://creativecommons.org/licenses/by/4.0/
--->
-
----
-title: Qué cambia con la IA generativa
-clicks: 1
----
-
-<section class="folio prompt">
-  <div>Bloque 3 · IA generativa</div>
-  <h1>Lo nuevo no es<br>lo que se puede hacer.</h1>
-  <p v-click="1">Es quién puede hacerlo.</p>
-</section>
-
-<!--
-1 min · Muchas de estas cosas ya se podían hacer, pero hacía falta saber programar o contratar a alguien. Ahora podemos pedirlas en lenguaje cotidiano: generar texto, imágenes o código, conversar con documentos y datos, investigar y prototipar.
-
-[click] Las barreras bajan. Eso no convierte a nadie en experto: democratizar el acceso a la tecnología no es democratizar la experiencia profesional. La IA tradicional y la generativa conviven. Si José Saldaña ha hablado de esto esta mañana, enlaza aquí con alguna idea concreta suya.
 -->
 
 ---
