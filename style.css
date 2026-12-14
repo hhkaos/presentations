@@ -252,8 +252,8 @@
 .cap-medio {display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:stretch;padding:48px 56px 40px 70px}
 .folio.cap-medio > aside {display:flex;flex-direction:column;color:#161617;margin:0;min-height:0}
 .cap-medio aside > div {color:#64646a;margin-bottom:6px}
-.cap-medio h1 {display:flex;align-items:center;gap:12px;font-size:56px;color:#0066c5;margin:0 0 10px}
-.cap-medio h1 i {font-size:48px}
+.cap-medio h1 {display:flex;align-items:center;gap:10px;font-size:50px;color:#0066c5;margin:0 0 10px}
+.cap-medio h1 i {font-size:44px;flex-shrink:0}
 .cap-medio figure {margin:0;flex:1;min-height:0}
 .cap-medio .escenario {position:relative;border-radius:6px;overflow:hidden;background:#161617}
 .cap-medio .escenario > div {position:absolute;inset:0;opacity:0;transition:opacity .5s}
@@ -269,3 +269,5 @@
 .cap-medio .escenario > div.mensaje {background:#0066c5;display:flex;align-items:center}
 .slidev-layout .cap-medio .escenario > div.mensaje p {position:static;background:none;padding:0 48px;font-size:52px;line-height:1.1}
 .cap-medio .escenario > div.mensaje p span {font-size:32px;color:white;margin-top:18px;font-weight:500}
+.slidev-layout .imita li.base {background:none;border-left-style:dashed;margin-top:6px}
+.slidev-layout .imita li.base.activa {background:#e6f0fa}

@@ -256,7 +256,7 @@ clicks: 3
 
 [click] Un mapa mental: algo que os quede en la cabeza y os sirva para situar cualquier caso nuevo que veáis.
 
-[click] El objetivo es poner estructura a las ideas: cualquier aplicación que veáis cae en una capacidad (ver, sentir, pensar, hablar, actuar). Y cuando queráis profundizar, el mapa os dice por dónde buscar: «¿qué hay de visión artificial para plagas?», «¿qué sensores…?». Para eso, al final del bloque, la herramienta de investigación.
+[click] El objetivo es poner estructura a las ideas: cualquier aplicación que veáis cae en una capacidad (percibir, pensar, comunicar, actuar). Y cuando queráis profundizar, el mapa os dice por dónde buscar: «¿qué hay de visión artificial para plagas?», «¿qué sensores…?». Para eso, al final del bloque, la herramienta de investigación.
 -->
 
 ---
@@ -269,42 +269,44 @@ clicks: 5
     <div>Bloque 1 · Capacidades</div>
     <h1>Con la IA tratamos de imitar las capacidades humanas.</h1>
   </header>
-  <figure><Cuerpo :on="['','ver','sentir','pensar','hablar','actuar'][$clicks]" /></figure>
+  <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
   <ol>
-    <li :class="{activa: $clicks===1, borrosa: $clicks<1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Ver</strong><span>Detectar y clasificar objetos · reconocer caras · ver anomalías · leer</span></li>
-    <li :class="{activa: $clicks===2, borrosa: $clicks<2}"><i class="i-ph-thermometer" aria-hidden="true"></i><strong>Sentir</strong><span>Interpretar temperatura, humedad o vibraciones · encontrar patrones</span></li>
-    <li :class="{activa: $clicks===3, borrosa: $clicks<3}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Predecir · recomendar · optimizar · planificar</span></li>
-    <li :class="{activa: $clicks===4, borrosa: $clicks<4}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><strong>Hablar</strong><span>Entender y generar texto y voz · traducir · resumir · conversar</span></li>
-    <li :class="{activa: $clicks===5, borrosa: $clicks<5}"><i class="i-ph-hand-grabbing" aria-hidden="true"></i><strong>Actuar</strong><span>Manipular objetos · desplazarse sin conductor · aplicar con precisión</span></li>
+    <li :class="{activa: $clicks===1, borrosa: $clicks<1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Percibir</strong><span>Ver y oír: detectar objetos · reconocer caras y voces · ver anomalías</span></li>
+    <li :class="{activa: $clicks===2, borrosa: $clicks<2}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Predecir · recomendar · decidir · planificar</span></li>
+    <li :class="{activa: $clicks===3, borrosa: $clicks<3}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><strong>Comunicar</strong><span>Entender y generar texto y voz · traducir · resumir · conversar</span></li>
+    <li :class="{activa: $clicks===4, borrosa: $clicks<4}"><i class="i-ph-hand-grabbing" aria-hidden="true"></i><strong>Actuar</strong><span>Manipular objetos · desplazarse sin conductor · aplicar con precisión</span></li>
+    <li class="base" :class="{activa: $clicks===5, borrosa: $clicks<5}"><i class="i-ph-graduation-cap" aria-hidden="true"></i><strong>Aprender</strong><span>La base de todas: aprender de los datos</span></li>
   </ol>
 </section>
 
 <!--
-1 min · Esta es la idea que quiero que os llevéis. La IA intenta imitar capacidades humanas. Cuando os pregunten «¿para qué sirve la IA en el campo?», pensad en el cuerpo: ¿necesito ojos, piel, cabeza, voz o manos?
+1 min 30 s · Esta es la idea que quiero que os llevéis. La IA intenta imitar capacidades humanas. Cuando os pregunten «¿para qué sirve la IA en el campo?», pensad en el cuerpo: ¿necesito ojos u oídos, cabeza, voz o manos?
 
-[click] Ver: visión artificial. Detectar y clasificar objetos, reconocer caras, ver anomalías, leer texto en una imagen.
+[click] Percibir: reconocer qué hay en una señal. Sobre todo ver (visión artificial), también oír. Detectar y clasificar objetos, reconocer caras y voces, ver anomalías.
 
-[click] Sentir: el sensor mide; la IA interpreta lo que mide (temperatura, humedad, vibraciones) y encuentra patrones.
+[click] Pensar: predecir, recomendar, decidir, planificar. Aquí entra todo lo que viene de sensores: el sensor mide, la IA interpreta y anticipa.
 
-[click] Pensar: predecir, recomendar, optimizar, planificar.
-
-[click] Hablar: entender y generar texto y voz, traducir, resumir, conversar. Aquí está la IA generativa.
+[click] Comunicar: entender y generar texto y voz, traducir, resumir, conversar. Aquí está la IA generativa.
 
 [click] Actuar: robótica. Manipular objetos, desplazarse sin conductor, aplicar con precisión.
 
-Hay más capacidades humanas (oír, oler, emociones, aprender), pero con estas cinco os situáis. Vamos una por una, con casos de aquí.
+[click] Y debajo de todas, aprender: ninguna de estas capacidades existe sin aprender de datos. Por eso el siguiente bloque es el de los datos.
+
+Una regla para no liarse: ¿qué hay ahí? → percibir. ¿Qué va a pasar o qué hago? → pensar. ¿Cómo lo cuento o lo entiendo? → comunicar. ¿Lo hago? → actuar. Los sistemas reales encadenan varias: Grodi ve el fruto y estima la producción.
+
+Hay más (emociones, por ejemplo el análisis de sentimiento en reseñas), pero con estas cuatro os situáis. Vamos una por una, con casos de aquí.
 -->
 
 ---
-title: Ver
+title: Percibir
 clicks: 3
 ---
 
 <section class="folio cap-medio">
   <aside>
-    <div>Capacidades · 1 de 5</div>
-    <h1><i class="i-ph-eye" aria-hidden="true"></i>Ver</h1>
-    <figure><Cuerpo on="ver" /></figure>
+    <div>Capacidades · 1 de 4</div>
+    <h1><i class="i-ph-eye" aria-hidden="true"></i>Percibir</h1>
+    <figure><Cuerpo on="percibir" /></figure>
   </aside>
   <div class="escenario">
     <div :class="{on: $clicks===0}"><video src="/capturas/grodi-robot.mp4" poster="/capturas/grodi-robot.jpg" autoplay loop muted playsinline></video><p><strong>Contar frutos y estimar la madurez</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
@@ -316,7 +318,7 @@ clicks: 3
 </section>
 
 <!--
-2 min · Es lo más maduro.
+2 min · Percibir, sobre todo ver: es lo más maduro. Oír y oler (insectos por el sonido, narices electrónicas para la madurez) están en investigación; no he encontrado casos aquí.
 
 Grodi, de aquí: el robot Vega 11 va colgado de un raíl por el invernadero, fotografía cada planta y cuenta los frutos. En el piloto de Cajamar en Las Palmerillas: 94 % de acierto contando tomates y 86 % en pimiento, porque las hojas tapan y la forma es irregular. ¿Qué pasa si una hoja tapa un tomate? Por eso se contrasta con un recuento manual.
 
@@ -335,62 +337,35 @@ Bai et al. 2026 · https://www.mdpi.com/2072-4292/18/18/3108
 -->
 
 ---
-title: Sentir
-clicks: 2
----
-
-<section class="folio cap-medio">
-  <aside>
-    <div>Capacidades · 2 de 5</div>
-    <h1><i class="i-ph-thermometer" aria-hidden="true"></i>Sentir</h1>
-    <figure><Cuerpo on="sentir" /></figure>
-  </aside>
-  <div class="escenario">
-    <div :class="{on: $clicks===1}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><p><strong>Vigilar el clima del invernadero para anticipar plagas</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
-    <div :class="{on: $clicks===2}"><img src="/capturas/ikos-sensores.jpg" alt="Sensores de Ikos clavados junto a plantas de pimiento" /><p><strong>Medir humedad, salinidad y transpiración junto a la planta</strong><span>Ikos · Almería · <a href="https://ikosadvanced.com" target="_blank">ikosadvanced.com</a></span></p></div>
-    <div :class="{on: $clicks===0}" class="mensaje"><p><strong>El sensor no es IA.</strong><span>La IA está en interpretar lo que mide.</span></p></div>
-  </div>
-  <footer>Imágenes: FHAlmería · Portalfruticola</footer>
-</section>
-
-<!--
-1 min · Como la piel: temperatura, humedad, salinidad.
-
-Empieza por el aviso: un termómetro no es inteligencia artificial. La IA aparece cuando se interpreta lo que mide para avisar o decidir. Con eso en la cabeza, dos ejemplos.
-
-[click] Eurosol, en su finca de Níjar, con Savian Robotics: sensores de humedad, temperatura, luz y CO₂ que intentan anticipar brotes de plagas. Es I+D: «los primeros resultados son prometedores, pero aún queda un largo camino», dicen ellos.
-
-[click] Ikos, almeriense: un dispositivo con varios sensores pegado a la planta que mide salinidad, temperatura, humedad y déficit de presión de vapor. Los datos los mide el sensor; lo que hace la plataforma con ellos es lo siguiente: pensar.
-
-Fuentes:
-Eurosol · https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura
-Ikos · https://www.portalfruticola.com/noticias/2023/05/10/tecnologia-de-ultima-generacion-para-el-ahorro-de-agua
--->
-
----
 title: Pensar
-clicks: 3
+clicks: 5
 ---
 
 <section class="folio cap-medio">
   <aside>
-    <div>Capacidades · 3 de 5</div>
+    <div>Capacidades · 2 de 4</div>
     <h1><i class="i-ph-brain" aria-hidden="true"></i>Pensar</h1>
     <figure><Cuerpo on="pensar" /></figure>
   </aside>
   <div class="escenario">
-    <div :class="{on: $clicks===0}"><img src="/capturas/pomix-oidio.jpg" alt="Hoja de calabacín con oídio" /><p><strong>Avisar del riesgo de oídio</strong><span>POMIX · Ikos · Las Palmerillas · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
-    <div :class="{on: $clicks===1}"><img src="/capturas/grodi-tablet.jpg" alt="Tablet con datos de calibre y producción por planta" /><p><strong>Estimar la producción de cada planta</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
-    <div :class="{on: $clicks===2}" class="contener"><img src="/capturas/casi-proyecto.jpg" alt="Infografía del proyecto de I+D de CASI para planificar la central con IA" /><p><strong>Planificar el trabajo en la central</strong><span>CASI y CIT COEXPHAL · Proyecto anunciado · <a href="https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/" target="_blank">casi.es</a></span></p></div>
-    <div :class="{on: $clicks===3}"><img src="/capturas/life-acclimate.jpg" alt="Trabajos en invernadero del proyecto LIFE ACCLIMATE" /><p><strong>Regar con modelos predictivos</strong><span>LIFE ACCLIMATE · UAL · Objetivo: −25 % de agua · <a href="https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-resiliencia-ante-condiciones-cambiantes-provocadas-por-cambio-climatico.html" target="_blank">interempresas.net</a></span></p></div>
+    <div :class="{on: $clicks===0}" class="mensaje"><p><strong>El sensor no es IA.</strong><span>La IA está en interpretar lo que mide.</span></p></div>
+    <div :class="{on: $clicks===1}"><img src="/capturas/pomix-oidio.jpg" alt="Hoja de calabacín con oídio" /><p><strong>Avisar del riesgo de oídio</strong><span>POMIX · Ikos · Las Palmerillas · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
+    <div :class="{on: $clicks===2}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><p><strong>Anticipar plagas con los datos del clima</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
+    <div :class="{on: $clicks===3}"><img src="/capturas/grodi-tablet.jpg" alt="Tablet con datos de calibre y producción por planta" /><p><strong>Estimar la producción de cada planta</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
+    <div :class="{on: $clicks===4}" class="contener"><img src="/capturas/casi-proyecto.jpg" alt="Infografía del proyecto de I+D de CASI para planificar la central con IA" /><p><strong>Planificar el trabajo en la central</strong><span>CASI y CIT COEXPHAL · Proyecto anunciado · <a href="https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/" target="_blank">casi.es</a></span></p></div>
+    <div :class="{on: $clicks===5}"><img src="/capturas/life-acclimate.jpg" alt="Trabajos en invernadero del proyecto LIFE ACCLIMATE" /><p><strong>Regar con modelos predictivos</strong><span>LIFE ACCLIMATE · UAL · Objetivo: −25 % de agua · <a href="https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-resiliencia-ante-condiciones-cambiantes-provocadas-por-cambio-climatico.html" target="_blank">interempresas.net</a></span></p></div>
   </div>
-  <footer>Imágenes: Plataforma Tierra (CC BY 4.0) · Cámaras Andalucía · CASI · Interempresas</footer>
+  <footer>Imágenes: Plataforma Tierra (CC BY 4.0) · FHAlmería · Cámaras Andalucía · CASI · Interempresas</footer>
 </section>
 
 <!--
-2 min · Predecir, decidir, planificar. Es lo que convierte lo que se ve y se siente en una recomendación.
+2 min 30 s · Predecir, decidir, planificar. Es lo que convierte lo que se percibe o se mide en una recomendación.
 
-POMIX, de Ikos: con la temperatura y la humedad del invernadero avisa de cuándo hay condiciones para el oídio. En el calabacín de Las Palmerillas, el aviso coincidió con la aparición real de la enfermedad. No hay cifra de acierto todavía.
+Empieza por el aviso: un termómetro no es inteligencia artificial. El sensor mide; la IA aparece cuando se interpreta lo que mide para avisar o decidir.
+
+[click] POMIX, de Ikos (empresa almeriense de sensores y riego): con la temperatura y la humedad del invernadero avisa de cuándo hay condiciones para el oídio. En el calabacín de Las Palmerillas, el aviso coincidió con la aparición real de la enfermedad. No hay cifra de acierto todavía.
+
+[click] Eurosol, en su finca de Níjar, con Savian Robotics: sensores de humedad, temperatura, luz y CO₂ para anticipar brotes de plagas. Es I+D: «los primeros resultados son prometedores, pero aún queda un largo camino», dicen ellos.
 
 [click] Grodi otra vez: con lo que ve, estima el calibre y la producción de cada planta. Lo mismo con AR-Entomozoom: además de reconocer la plaga, propone el tratamiento. Ver y pensar van juntos.
 
@@ -400,20 +375,22 @@ POMIX, de Ikos: con la temperatura y la humedad del invernadero avisa de cuándo
 
 Fuentes:
 Living Labs Cajamar (POMIX) · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
+Eurosol · https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura
+Ikos · https://ikosadvanced.com
 CASI · https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/
 LIFE ACCLIMATE · https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-resiliencia-ante-condiciones-cambiantes-provocadas-por-cambio-climatico.html
 -->
 
 ---
-title: Hablar
+title: Comunicar
 clicks: 4
 ---
 
 <section class="folio capacidad">
-  <figure><Cuerpo on="hablar" /></figure>
+  <figure><Cuerpo on="comunicar" /></figure>
   <div class="texto">
-    <div>Capacidades · 4 de 5</div>
-    <h1><i class="i-ph-chat-circle-text"></i>Hablar</h1>
+    <div>Capacidades · 3 de 4</div>
+    <h1><i class="i-ph-chat-circle-text"></i>Comunicar</h1>
     <ul>
       <li v-click="1"><strong>Rellenar el cuaderno de campo con notas de voz por WhatsApp</strong><small>Hispatec · Margaret</small></li>
       <li v-click="2"><strong>Diagnosticar plagas conversando</strong><small>Agualytics · Premio Cajamar Innova Retos 2026</small></li>
@@ -449,7 +426,7 @@ clicks: 3
 <section class="folio capacidad">
   <figure><Cuerpo on="actuar" /></figure>
   <div class="texto">
-    <div>Capacidades · 5 de 5</div>
+    <div>Capacidades · 4 de 4</div>
     <h1><i class="i-ph-hand-grabbing"></i>Actuar</h1>
     <ul>
       <li v-click="1"><strong>Pulverizar la dosis justa según la planta</strong><small>UAL · Con LiDAR · Finca UAL-Anecoop</small></li>
@@ -482,10 +459,9 @@ clicks: 1
   <div>Bloque 1 · Capacidades · Casos de Almería</div>
   <h1>El mapa completo.</h1>
   <ol>
-    <li><p><span class="pin">Contar frutos<small>Grodi · Vega 11</small></span><span class="pin">Contar insectos en trampas<small>AgriSens</small></span></p><b><i class="i-ph-eye"></i>Ver</b><p><span>Reconocer insectos<small>AR-Entomozoom</small></span><span>Invernaderos desde el satélite<small>Bai et al. 2026</small></span></p></li>
-    <li><p><span>Clima para anticipar plagas<small>Eurosol y Savian</small></span></p><b><i class="i-ph-thermometer"></i>Sentir</b><p><span>Sensores en la planta<small>Ikos</small></span></p></li>
-    <li><p><span class="pin">Avisar del oídio<small>POMIX · Ikos</small></span><span>Planificar la central<small>CASI y CIT COEXPHAL</small></span></p><b><i class="i-ph-brain"></i>Pensar</b><p><span>Regar con predicciones<small>LIFE ACCLIMATE · UAL</small></span></p></li>
-    <li><p><span>Cuaderno de campo por WhatsApp<small>Hispatec · Margaret</small></span></p><b><i class="i-ph-chat-circle-text"></i>Hablar</b><p><span>Diagnosticar plagas conversando<small>Agualytics</small></span><span>Atender clientes por WhatsApp<small>ManyContacts</small></span></p></li>
+    <li><p><span class="pin">Contar frutos<small>Grodi · Vega 11</small></span><span class="pin">Contar insectos en trampas<small>AgriSens</small></span></p><b><i class="i-ph-eye"></i>Percibir</b><p><span>Reconocer insectos<small>AR-Entomozoom</small></span><span>Invernaderos desde el satélite<small>Bai et al. 2026</small></span></p></li>
+    <li><p><span class="pin">Avisar del oídio<small>POMIX · Ikos</small></span><span>Anticipar plagas con el clima<small>Eurosol y Savian</small></span></p><b><i class="i-ph-brain"></i>Pensar</b><p><span>Planificar la central<small>CASI y CIT COEXPHAL</small></span><span>Regar con predicciones<small>LIFE ACCLIMATE · UAL</small></span></p></li>
+    <li><p><span>Cuaderno de campo por WhatsApp<small>Hispatec · Margaret</small></span></p><b><i class="i-ph-chat-circle-text"></i>Comunicar</b><p><span>Diagnosticar plagas conversando<small>Agualytics</small></span><span>Atender clientes por WhatsApp<small>ManyContacts</small></span></p></li>
     <li><p><span>Pulverizar la dosis justa<small>UAL</small></span></p><b><i class="i-ph-hand-grabbing"></i>Actuar</b><p><span>Recolectar tomates<small>UAL · Investigación</small></span></p></li>
     <li class="apagado"><p><span>Insectos por el sonido<small>En investigación · Sin casos locales</small></span></p><b><i class="i-ph-ear"></i>Oír · Oler</b><p><span>Madurez por el olor<small>En investigación · Sin casos locales</small></span></p></li>
   </ol>
@@ -493,7 +469,7 @@ clicks: 1
 </section>
 
 <!--
-1 min 30 s · El mapa completo. No hace falta recordar los nombres de las empresas: lo importante es la pregunta. ¿Qué necesito: ojos, piel, cabeza, voz o manos?
+1 min 30 s · El mapa completo. No hace falta recordar los nombres de las empresas: lo importante es la pregunta. ¿Qué necesito: ojos u oídos, cabeza, voz o manos?
 
 Y lo que falta: oír y oler. Hay investigación (detectar insectos por el sonido, narices electrónicas para la madurez), pero no he encontrado casos aquí.
 
@@ -502,7 +478,7 @@ Y lo que falta: oír y oler. Hay investigación (detectar insectos por el sonido
 [click] Y casi la mitad de lo que veis se ha probado aquí al lado: en Las Palmerillas, la estación experimental de Cajamar en El Ejido. No hay que irse a Silicon Valley.
 
 Fuentes: en las notas de cada capacidad. Además:
-Biyectiva y UAL (otro caso de «Ver») · https://biyectiva.com/2026/07/23/sistema-de-ia-para-la-deteccion-autonoma-de-plagas-en-invernaderos-universidad-de-almeria/
+Biyectiva y UAL (otro caso de «Percibir») · https://biyectiva.com/2026/07/23/sistema-de-ia-para-la-deteccion-autonoma-de-plagas-en-invernaderos-universidad-de-almeria/
 -->
 
 ---
