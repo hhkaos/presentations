@@ -307,10 +307,10 @@ clicks: 3
     <figure><Cuerpo on="ver" /></figure>
   </aside>
   <div class="escenario">
-    <div :class="{on: $clicks===0}"><video src="/capturas/grodi-robot.mp4" poster="/capturas/grodi-robot.jpg" autoplay loop muted playsinline></video><p><strong>Contar frutos y estimar la madurez</strong><span>Grodi · Vega 11</span></p></div>
-    <div :class="{on: $clicks===1}"><video src="/capturas/ar-gafas.mp4" poster="/capturas/ar-gafas.jpg" autoplay loop muted playsinline></video><p><strong>Reconocer insectos en la hoja</strong><span>AR-Entomozoom · Hispatec y Tecnova</span></p></div>
-    <div :class="{on: $clicks===2}"><img src="/capturas/agrisens-trampa.jpg" alt="Trampa digital de AgriSens colgada entre tomateras" /><p><strong>Contar insectos en trampas</strong><span>AgriSens</span></p></div>
-    <div :class="{on: $clicks===3}" class="contener"><img src="/casos/invernaderos-2026.png" alt="Zona de Almería: imagen de satélite, reconstrucción y cubiertas de invernadero detectadas en amarillo" /><p><strong>Detectar invernaderos desde el satélite</strong><span>Bai et al. 2026</span></p></div>
+    <div :class="{on: $clicks===0}"><video src="/capturas/grodi-robot.mp4" poster="/capturas/grodi-robot.jpg" autoplay loop muted playsinline></video><p><strong>Contar frutos y estimar la madurez</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
+    <div :class="{on: $clicks===1}"><video src="/capturas/ar-gafas.mp4" poster="/capturas/ar-gafas.jpg" autoplay loop muted playsinline></video><p><strong>Reconocer insectos en la hoja</strong><span>AR-Entomozoom · Hispatec y Tecnova · <a href="https://ar-entomozoom.com" target="_blank">ar-entomozoom.com</a></span></p></div>
+    <div :class="{on: $clicks===2}"><img src="/capturas/agrisens-trampa.jpg" alt="Trampa digital de AgriSens colgada entre tomateras" /><p><strong>Contar insectos en trampas</strong><span>AgriSens · <a href="https://agrisens.es" target="_blank">agrisens.es</a></span></p></div>
+    <div :class="{on: $clicks===3}" class="contener"><img src="/casos/invernaderos-2026.png" alt="Zona de Almería: imagen de satélite, reconstrucción y cubiertas de invernadero detectadas en amarillo" /><p><strong>Detectar invernaderos desde el satélite</strong><span>Bai et al. 2026 · <a href="https://www.mdpi.com/2072-4292/18/18/3108" target="_blank">mdpi.com/2072-4292/18/18/3108</a></span></p></div>
   </div>
   <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur · Plataforma Tierra (CC BY 4.0) · Bai et al. 2026 (CC BY 4.0)</footer>
 </section>
@@ -336,26 +336,27 @@ Bai et al. 2026 · https://www.mdpi.com/2072-4292/18/18/3108
 
 ---
 title: Sentir
-clicks: 3
+clicks: 2
 ---
 
-<section class="folio capacidad">
-  <figure><Cuerpo on="sentir" /></figure>
-  <div class="texto">
+<section class="folio cap-medio">
+  <aside>
     <div>Capacidades · 2 de 5</div>
-    <h1><i class="i-ph-thermometer"></i>Sentir</h1>
-    <ul>
-      <li v-click="1"><strong>Vigilar el clima del invernadero para anticipar plagas</strong><small>Eurosol y Savian Robotics · Níjar · I+D</small></li>
-      <li v-click="2"><strong>Medir humedad, salinidad y transpiración en la planta</strong><small>Ikos · Almería</small></li>
-    </ul>
-    <p class="aviso" v-click="3">El sensor no es IA. La IA está en interpretar lo que mide.</p>
+    <h1><i class="i-ph-thermometer" aria-hidden="true"></i>Sentir</h1>
+    <figure><Cuerpo on="sentir" /></figure>
+  </aside>
+  <div class="escenario">
+    <div :class="{on: $clicks===0}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><p><strong>Vigilar el clima del invernadero para anticipar plagas</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
+    <div :class="{on: $clicks===1}"><img src="/capturas/ikos-sensores.jpg" alt="Sensores de Ikos clavados junto a plantas de pimiento" /><p><strong>Medir humedad, salinidad y transpiración junto a la planta</strong><span>Ikos · Almería · <a href="https://ikosadvanced.com" target="_blank">ikosadvanced.com</a></span></p></div>
+    <div :class="{on: $clicks===2}" class="mensaje"><p><strong>El sensor no es IA.</strong><span>La IA está en interpretar lo que mide.</span></p></div>
   </div>
+  <footer>Imágenes: FHAlmería · Portalfruticola</footer>
 </section>
 
 <!--
 1 min · Como la piel: temperatura, humedad, salinidad.
 
-[click] Eurosol, en su finca de Níjar, con Savian Robotics: sensores de humedad, temperatura, luz y CO₂ que intentan anticipar brotes de plagas. Es I+D: «los primeros resultados son prometedores, pero aún queda un largo camino», dicen ellos.
+Eurosol, en su finca de Níjar, con Savian Robotics: sensores de humedad, temperatura, luz y CO₂ que intentan anticipar brotes de plagas. Es I+D: «los primeros resultados son prometedores, pero aún queda un largo camino», dicen ellos.
 
 [click] Ikos, almeriense: un dispositivo con varios sensores pegado a la planta que mide salinidad, temperatura, humedad y déficit de presión de vapor.
 
