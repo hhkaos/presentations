@@ -240,17 +240,21 @@ title: Bloque 1 · Capacidades
 
 ---
 title: Un mapa, no un catálogo
-clicks: 1
+clicks: 3
 ---
 
 <section class="folio prompt">
   <div>Bloque 1 · Capacidades</div>
-  <h1>No os traigo un catálogo<br>de casos. Os traigo un mapa.</h1>
-  <p v-click="1">Para que cada uno busque lo que le interesa.</p>
+  <h1 style="font-size:3.2rem">No os traigo un catálogo de casos.<br><span v-click="1">Os traigo un mapa</span> <span v-click="2">(mental)</span></h1>
+  <p v-click="3">Para que cada uno busque lo que le interesa.</p>
 </section>
 
 <!--
-30 s · Casos de uso hay cientos, están grabados en vídeo y caducan cada pocos meses. No tiene sentido repetirlos. Lo que os quiero dar es una forma de ordenarlos en la cabeza.
+30 s · Casos de uso hay cientos, están grabados en vídeo y caducan cada pocos meses. No tiene sentido repetirlos.
+
+[click] Lo que os quiero dar es una forma de ordenarlos.
+
+[click] Un mapa mental: algo que os quede en la cabeza y os sirva para situar cualquier caso nuevo que veáis.
 
 [click] Y después, una herramienta para investigar por vuestra cuenta lo que os interese.
 -->
