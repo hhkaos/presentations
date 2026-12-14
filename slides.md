@@ -344,7 +344,7 @@ title: ¿Qué datos generáis?
 
 <section class="folio prompt">
   <div>Bloque 2 · Datos</div>
-  <h1>¿Qué datos genera<br>vuestro trabajo cada día<br>sin que os deis cuenta?</h1>
+  <h1>¿Qué datos generáis<br>en vuestro cada día<br>sin que os deis cuenta?</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
 
@@ -566,6 +566,40 @@ clicks: 3
 Las demos de hoy son del primer nivel: explorar.
 
 Referencia · Decálogo de la AEPD sobre la delegación de tareas en asistentes: https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-un-decalogo-para-delegar-tareas-en-asistentes (pendiente de verificar)
+-->
+
+---
+title: Skills
+clicks: 3
+---
+
+<section class="folio prompt local">
+  <div>Bloque 3 · Skills · Ejemplo ficticio</div>
+  <h1>¿Lo haces cada semana?<br>Enséñaselo una vez.</h1>
+  <article v-click="1"><strong>Qué es</strong><span>Instrucciones y documentos reutilizables.</span></article>
+  <article v-click="2"><strong>Ejemplo</strong><span>Responder a clientes: tono y qué no prometer.</span></article>
+  <article v-click="3"><strong>Dónde</strong><span>Claude · Gemini · ChatGPT<small>Gratis en Claude y Gemini (+18) · En ChatGPT, solo planes de empresa</small></span></article>
+</section>
+
+<!--
+1 min 30 s · Volvemos al cliente alemán. Si cada semana respondéis preguntas parecidas, no hace falta explicarle a la IA lo mismo cada vez.
+
+[click] Una skill es como un procedimiento escrito para la IA: instrucciones, ejemplos de cómo lo hacéis y los documentos de referencia. Encapsula vuestro know-how para tareas repetitivas. Y se puede revisar y mejorar, como cualquier procedimiento.
+
+[click] Ejemplo: en qué idioma responder, con qué tono, qué certificados tenéis y dónde están, y qué no se puede prometer nunca (plazos, precios). Es «asistir»: la IA prepara, una persona revisa.
+
+[click] Hoy las tres grandes lo llaman igual: skills. Claude las permite en el plan gratuito (hay que activar «Code execution and file creation» en Settings > Capabilities y crearlas en Customize > Skills). Google ha sustituido los Gems por skills en cuentas personales de mayores de 18 años. Los Gems pasaron a solo lectura el 17 de noviembre de 2026 y desaparecen el 17 de diciembre. OpenAI ha retirado los GPTs personalizados (11 de diciembre de 2026); las skills personales son de planes Business, Enterprise y Edu. En el plan gratuito, lo más parecido son los Proyectos: instrucciones propias y hasta 5 archivos.
+
+Aviso: esto cambia cada pocos meses. Es un buen ejemplo de ruido: hace un mes os habría hablado de Gems y GPTs. Lo importante es la idea, no el nombre.
+
+Cuidado con los datos: lo que pongáis en una skill (documentos, ejemplos) lo lee el proveedor. Nada confidencial si no tenéis un plan de empresa con garantías.
+
+Fuentes (comprobadas el 14 dic 2026):
+Claude · https://support.claude.com/en/articles/12512180-use-skills-in-claude
+Gemini · https://support.google.com/gemini/answer/18560919
+ChatGPT GPTs · https://help.openai.com/en/articles/8554407-gpts-faq
+ChatGPT Proyectos · https://help.openai.com/en/articles/10169521-projects-in-chatgpt
+ChatGPT skills · https://help.openai.com/articles/20001256
 -->
 
 ---
