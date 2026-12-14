@@ -353,7 +353,7 @@ Aguilar et al. 2015 · https://doi.org/10.3390/rs70607378
 
 ---
 title: Pensar
-clicks: 5
+clicks: 4
 ---
 
 <section class="folio cap-medio">
@@ -368,9 +368,8 @@ clicks: 5
     <div :class="{on: $clicks===2}"><img src="/capturas/pomix-oidio.jpg" alt="Hoja de calabacín con oídio" /><span class="eslabon">Producción</span><p><strong>Avisar del riesgo de oídio</strong><span>POMIX · Ikos · <a href="https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero" target="_blank">plataformatierra.es</a></span></p></div>
     <div :class="{on: $clicks===3}"><img src="/capturas/eurosol-invernadero.jpg" alt="Invernadero de pimiento de Eurosol" /><span class="eslabon">Producción</span><p><strong>Anticipar plagas con datos de sensores de humedad, temperatura, luz y CO₂</strong><span>Eurosol y Savian Robotics · Níjar · I+D · <a href="https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura" target="_blank">fhalmeria.com</a></span></p></div>
     <div :class="{on: $clicks===4}"><img src="/capturas/grodi-tablet.jpg" alt="Tablet con datos de calibre y producción por planta" /><span class="eslabon">Producción</span><p><strong>Estimar la producción de cada planta</strong><span>Grodi · Vega 11 · <a href="https://grodi.es" target="_blank">grodi.es</a></span></p></div>
-    <div :class="{on: $clicks===5}" class="contener"><img src="/capturas/casi-proyecto.jpg" alt="Infografía del proyecto de I+D de CASI para planificar la central con IA" /><span class="eslabon">Central</span><p><strong>Planificar el trabajo en la central</strong><span>CASI y CIT COEXPHAL · Proyecto anunciado · <a href="https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/" target="_blank">casi.es</a></span></p></div>
   </div>
-  <footer>Imágenes: Portalfruticola · Plataforma Tierra (CC BY 4.0) · FHAlmería · Cámaras Andalucía · CASI</footer>
+  <footer>Imágenes: Portalfruticola · Plataforma Tierra (CC BY 4.0) · FHAlmería · Cámaras Andalucía</footer>
 </section>
 
 <!--
@@ -388,15 +387,12 @@ Lo más básico y lo que más dinero ahorra: ¿le hace falta agua o abono a la p
 
 [click] Grodi otra vez: con lo que ve, estima el calibre y la producción de cada planta. Lo mismo con AR-Entomozoom: además de reconocer la plaga, propone el tratamiento. Ver y pensar van juntos.
 
-[click] CASI y CIT COEXPHAL anunciaron un proyecto para usar IA en la planificación de tareas de la central. La noticia anuncia objetivos; no hay resultados todavía. Curiosidad: la infografía que publicó CASI está hecha con NotebookLM (lleva su marca abajo a la derecha). La misma herramienta que veremos en la demo.
-
 Alternativa si preguntan: LIFE ACCLIMATE, coordinado por la UAL, con modelos predictivos para el riego. Su objetivo es ahorrar un 25 % de agua: es un objetivo, no un resultado medido.
 
 Fuentes:
 Living Labs Cajamar (POMIX) · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
 Eurosol · https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura
 Ikos · https://ikosadvanced.com
-CASI · https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/
 LIFE ACCLIMATE · https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-resiliencia-ante-condiciones-cambiantes-provocadas-por-cambio-climatico.html
 -->
 
