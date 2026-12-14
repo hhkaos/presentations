@@ -263,14 +263,17 @@ clicks: 1
   <div>Demo 1) Investigar con IA</div>
   <h1>Gemini Notebook</h1>
   <p><a href="https://notebook.google/">notebook.google</a></p>
-  <ul class="usos" v-click="1">
+  <div v-click="1">
+  <p class="usos-intro">Algunos ejemplos, no una lista cerrada:</p>
+  <ul class="usos">
     <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos de uso</strong><span>¿Quién usa ya IA en mi sector?</span></li>
     <li><i class="i-ph-certificate" aria-hidden="true"></i><strong>Certificaciones</strong><span>¿Qué me piden GlobalG.A.P. o ecológico?</span></li>
     <li><i class="i-ph-globe-hemisphere-west" aria-hidden="true"></i><strong>Mercados</strong><span>¿Qué se exporta, adónde y quién compite?</span></li>
     <li><i class="i-ph-coins" aria-hidden="true"></i><strong>Ayudas</strong><span>¿Cumplo los requisitos de esta convocatoria?</span></li>
     <li><i class="i-ph-handshake" aria-hidden="true"></i><strong>Proveedores</strong><span>Comparar fichas técnicas y ofertas</span></li>
-    <li><i class="i-ph-graduation-cap" aria-hidden="true"></i><strong>Estudiar</strong><span>Temario, apuntes o un proyecto de FP</span></li>
+    <li><i class="i-ph-graduation-cap" aria-hidden="true"></i><strong>Aprender</strong><span>Sobre IA, un temario o un proyecto de FP</span></li>
   </ul>
+  </div>
 </section>
 
 <!--
@@ -284,7 +287,7 @@ Guion: «Así preparé yo esta parte de la charla». Enseña las fuentes cargada
 - Mercados: informes de ICEX, estadísticas de comercio exterior, estudios del observatorio de precios.
 - Ayudas: el texto de la convocatoria (BOE, BOJA). «¿Cumplo los requisitos?», «¿Qué documentación piden?». El plazo y los requisitos, comprobadlos siempre en el texto oficial.
 - Proveedores: fichas técnicas y ofertas de varios proveedores para compararlas.
-- Estudiar (pensando en los estudiantes de FP): temario, apuntes, documentación de un proyecto.
+- Aprender: sobre la propia IA (guías, cursos, documentación oficial; enlaza con «Fórmate») o, para los estudiantes de FP, temario, apuntes o un proyecto.
 Pregunta a la sala si da tiempo: «¿Para qué lo usaríais vosotros?».
 
 Mensaje: vosotros podéis hacer lo mismo con lo que os interese: vuestro cultivo, vuestro mercado o un proveedor. La IA apoyada en fuentes ayuda a investigar, pero no garantiza conclusiones correctas: la cita hay que abrirla. No subáis documentos internos o confidenciales.
