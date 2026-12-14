@@ -247,3 +247,21 @@
 .capacidad.con-medios li small {font-size:14px}
 .capacidad.con-medios ul {gap:11px}
 .capacidad.con-medios h1 {font-size:56px}
+
+/* Capacidad con un caso por clic a pantalla */
+.cap-medio {display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:stretch;padding:48px 56px 40px 70px}
+.folio.cap-medio > aside {display:flex;flex-direction:column;color:#161617;margin:0;min-height:0}
+.cap-medio aside > div {color:#64646a;margin-bottom:6px}
+.cap-medio h1 {display:flex;align-items:center;gap:12px;font-size:56px;color:#0066c5;margin:0 0 10px}
+.cap-medio h1 i {font-size:48px}
+.cap-medio figure {margin:0;flex:1;min-height:0}
+.cap-medio .escenario {position:relative;border-radius:6px;overflow:hidden;background:#161617}
+.cap-medio .escenario > div {position:absolute;inset:0;opacity:0;transition:opacity .5s}
+.cap-medio .escenario > div.on {opacity:1}
+.cap-medio .escenario video,.cap-medio .escenario img {width:100%;height:100%;object-fit:cover;display:block}
+.cap-medio .escenario > div.contener {background:white}
+.cap-medio .escenario > div.contener img {object-fit:contain;padding:14px 14px 78px}
+.slidev-layout .cap-medio .escenario p {position:absolute;left:0;right:0;bottom:0;margin:0;padding:48px 24px 18px;background:linear-gradient(transparent,rgba(0,0,0,.82) 45%);color:white;font-size:30px;line-height:1.15;letter-spacing:-.03em}
+.cap-medio .escenario p strong {font-weight:650}
+.cap-medio .escenario p span {display:block;font-size:20px;font-weight:500;color:#cfe3f7;margin-top:4px}
+.cap-medio footer {position:absolute;bottom:12px;left:70px;font-size:12px;color:#86868b}

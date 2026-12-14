@@ -297,44 +297,41 @@ Hay más capacidades humanas (oír, oler, emociones, aprender), pero con estas c
 
 ---
 title: Ver
-clicks: 4
+clicks: 3
 ---
 
-<section class="folio capacidad con-medios">
-  <figure><Cuerpo on="ver" /></figure>
-  <div class="texto">
+<section class="folio cap-medio">
+  <aside>
     <div>Capacidades · 1 de 5</div>
-    <h1><i class="i-ph-eye"></i>Ver</h1>
-    <ul>
-      <li v-click="1"><strong>Contar frutos y estimar la madurez</strong><small>Grodi · Vega 11 · 📍 Las Palmerillas: 94 % de acierto en tomate</small></li>
-      <li v-click="2"><strong>Reconocer insectos en la hoja</strong><small>AR-Entomozoom · Hispatec y Tecnova · Lo muestra en unas gafas</small></li>
-      <li v-click="3"><strong>Contar insectos en trampas</strong><small>AgriSens · 📍 Las Palmerillas</small></li>
-      <li v-click="4"><strong>Detectar invernaderos desde el satélite</strong><small>Bai et al. 2026 · Lo veremos en el bloque 3</small></li>
-    </ul>
+    <h1><i class="i-ph-eye" aria-hidden="true"></i>Ver</h1>
+    <figure><Cuerpo on="ver" /></figure>
+  </aside>
+  <div class="escenario">
+    <div :class="{on: $clicks===0}"><video src="/capturas/grodi-robot.mp4" poster="/capturas/grodi-robot.jpg" autoplay loop muted playsinline></video><p><strong>Contar frutos y estimar la madurez</strong><span>Grodi · Vega 11</span></p></div>
+    <div :class="{on: $clicks===1}"><video src="/capturas/ar-gafas.mp4" poster="/capturas/ar-gafas.jpg" autoplay loop muted playsinline></video><p><strong>Reconocer insectos en la hoja</strong><span>AR-Entomozoom · Hispatec y Tecnova</span></p></div>
+    <div :class="{on: $clicks===2}"><img src="/capturas/agrisens-trampa.jpg" alt="Trampa digital de AgriSens colgada entre tomateras" /><p><strong>Contar insectos en trampas</strong><span>AgriSens</span></p></div>
+    <div :class="{on: $clicks===3}" class="contener"><img src="/casos/invernaderos-2026.png" alt="Zona de Almería: imagen de satélite, reconstrucción y cubiertas de invernadero detectadas en amarillo" /><p><strong>Detectar invernaderos desde el satélite</strong><span>Bai et al. 2026</span></p></div>
   </div>
-  <div class="medios">
-    <video v-click="1" src="/capturas/grodi-robot.mp4" poster="/capturas/grodi-robot.jpg" autoplay loop muted playsinline></video>
-    <video v-click="2" src="/capturas/ar-gafas.mp4" poster="/capturas/ar-gafas.jpg" autoplay loop muted playsinline></video>
-  </div>
-  <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur</footer>
+  <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur · Plataforma Tierra (CC BY 4.0) · Bai et al. 2026 (CC BY 4.0)</footer>
 </section>
 
 <!--
 2 min · Es lo más maduro.
 
-[click] Grodi, de aquí: un robot que va colgado de un raíl por el invernadero, fotografía cada planta y cuenta los frutos. En el piloto de Cajamar en Las Palmerillas: 94 % de acierto contando tomates y 86 % en pimiento, porque las hojas tapan y la forma es irregular. ¿Qué pasa si una hoja tapa un tomate? Por eso se contrasta con un recuento manual.
+Grodi, de aquí: el robot Vega 11 va colgado de un raíl por el invernadero, fotografía cada planta y cuenta los frutos. En el piloto de Cajamar en Las Palmerillas: 94 % de acierto contando tomates y 86 % en pimiento, porque las hojas tapan y la forma es irregular. ¿Qué pasa si una hoja tapa un tomate? Por eso se contrasta con un recuento manual.
 
 [click] AR-Entomozoom, de Hispatec y Tecnova. Ojo, aquí hay dos tecnologías distintas. La IA es la que reconoce el insecto en la imagen: para eso la entrenaron con más de 10.000 fotos de cada insecto. Las gafas de realidad aumentada son solo la pantalla: muestran el resultado encima de la planta. Lo mismo se podría ver en el móvil. Que vayan juntas no significa que sean lo mismo. Demostración en campo en 2024.
 
-[click] AgriSens: una trampa adhesiva con cámara que cuenta las capturas de Tuta absoluta y avisa. Probada en Las Palmerillas.
+[click] AgriSens: una trampa con cámara que fotografía la placa adhesiva, cuenta las capturas de Tuta absoluta y avisa según la intensidad de la plaga. Probada en Las Palmerillas; en la encuesta de la jornada fue de las tecnologías con más intención de adopción.
 
-[click] Y desde el cielo: detectar invernaderos en imágenes de satélite. Lo veremos en el bloque de herramientas.
+[click] Y desde el cielo: un estudio de 2026 con una zona de Almería. Imagen de satélite, reconstrucción y, en amarillo, lo que el modelo identifica como invernadero. Volveremos a esta imagen en el bloque de herramientas.
 
 Fuentes:
-Living Labs Cajamar · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
+Living Labs Cajamar (incluye la foto de AgriSens, CC BY 4.0) · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
 AR-Entomozoom · https://ar-entomozoom.com/
 Vídeo Grodi · https://www.youtube.com/watch?v=sUpR-0dj5aM
 Vídeo AR-Entomozoom · https://www.youtube.com/watch?v=4O5E20-eN_U
+Bai et al. 2026 · https://www.mdpi.com/2072-4292/18/18/3108
 -->
 
 ---
