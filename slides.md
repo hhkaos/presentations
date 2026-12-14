@@ -205,7 +205,7 @@ title: Qué vamos a ver
 <section class="folio pilares">
   <div>Qué vamos a ver</div>
   <ol>
-    <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
+    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
     <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
@@ -219,13 +219,13 @@ Esta imagen volverá a aparecer para que sepamos en qué punto estamos.
 -->
 
 ---
-title: Bloque 1 · Casos
+title: Bloque 1 · Capacidades
 ---
 
 <section class="folio pilares activo-1">
   <div>Bloque 1</div>
   <ol>
-    <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
+    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
     <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
@@ -237,21 +237,69 @@ title: Bloque 1 · Casos
 -->
 
 ---
-title: No soy experto en casos de uso
+title: Un mapa, no un catálogo
 clicks: 1
 ---
 
 <section class="folio prompt">
-  <div>Bloque 1 · Casos</div>
-  <h1>No soy experto en casos<br>de uso de la IA en el campo.</h1>
-  <p>Pero sé cómo investigarlos 😉.<br><br>
-  <span v-click="1">Y os cuento cómo podéis vosotros también.</span></p>
+  <div>Bloque 1 · Capacidades</div>
+  <h1>No os traigo un catálogo<br>de casos. Os traigo un mapa.</h1>
+  <p v-click="1">Para que cada uno busque lo que le interesa.</p>
 </section>
 
 <!--
-30 s · Honestidad: no voy a enseñaros un catálogo de casos de éxito. Os voy a enseñar cómo he investigado yo, para que podáis hacerlo con lo que a vosotros os interese.
+30 s · Casos de uso hay cientos, están grabados en vídeo y caducan cada pocos meses. No tiene sentido repetirlos. Lo que os quiero dar es una forma de ordenarlos en la cabeza.
 
-[click] Es lo que os decía antes: formarse por nuestra cuenta, con fuentes y comprobándolas.
+[click] Y después, una herramienta para investigar por vuestra cuenta lo que os interese.
+-->
+
+---
+title: Lo que la IA imita
+clicks: 7
+---
+
+<section class="folio cuerpo" :class="{pines: $clicks >= 7}">
+  <div>Bloque 1 · Capacidades · Casos de Almería</div>
+  <h1>La IA imita capacidades humanas.</h1>
+  <ol>
+    <li v-click="1"><p><span class="pin">Grodi · Vega 11<small>Cuenta frutos y estima madurez</small></span><span class="pin">AgriSens<small>Trampa que cuenta Tuta</small></span></p><b><i class="i-ph-eye"></i>Ver</b><p><span>AR-Entomozoom<small>Gafas que señalan plagas · Hispatec y Tecnova</small></span><span>Satélite<small>Detectar invernaderos · Bai et al. 2026</small></span></p></li>
+    <li v-click="2"><p><span>Eurosol y Savian<small>Sensores de clima en Níjar</small></span></p><b><i class="i-ph-thermometer"></i>Sentir</b><p><span>Ikos<small>Sensores en la planta: clima y salinidad</small></span></p></li>
+    <li v-click="3"><p><span class="pin">POMIX · Ikos<small>Avisa del riesgo de oídio</small></span><span>CASI y CIT COEXPHAL<small>Planificar la producción</small></span></p><b><i class="i-ph-brain"></i>Pensar</b><p><span>LIFE ACCLIMATE · UAL<small>Riego con modelos predictivos</small></span></p></li>
+    <li v-click="4"><p><span>Hispatec · Margaret<small>Asistente para el productor</small></span></p><b><i class="i-ph-chat-circle-text"></i>Hablar</b><p><span>Agualytics<small>Asistente de plagas y enfermedades</small></span></p></li>
+    <li v-click="5"><p><span>UAL · Pulverizador<small>Dosis según la planta, con IA y LiDAR</small></span></p><b><i class="i-ph-hand-grabbing"></i>Actuar</b><p><span>UAL · Robot recolector<small>Visión y brazo para tomate · Investigación</small></span></p></li>
+    <li v-click="6" class="apagado"><p><span>Sin casos locales<small>Detección acústica: en investigación</small></span></p><b><i class="i-ph-ear"></i>Oír · Oler</b><p><span>Sin casos locales<small>Narices electrónicas: en investigación</small></span></p></li>
+  </ol>
+  <footer v-click="7"><i class="i-ph-map-pin"></i>Probado en Las Palmerillas (Cajamar), El Ejido</footer>
+</section>
+
+<!--
+3 min · Esta es la idea que quiero que os llevéis: la IA intenta imitar capacidades humanas. Cuando os pregunten «¿para qué sirve la IA en el campo?», pensad en el cuerpo: ¿necesito ojos, sentidos, cabeza, voz o manos? Y todo lo que veis aquí está en Almería.
+
+[click] VER. Es lo más maduro. Grodi: un robot que va sobre un raíl por el invernadero, fotografía cada planta y cuenta los frutos. En el piloto de Cajamar: 94 % de acierto contando tomates, 86 % en pimiento (las hojas tapan y la forma es irregular). AgriSens: una trampa adhesiva con cámara que cuenta capturas de Tuta. AR-Entomozoom: gafas de realidad aumentada que señalan las zonas con plaga (Hispatec y Tecnova, demostración en campo en 2024). Y desde el cielo: el estudio que veremos después, que detecta invernaderos en imágenes de satélite.
+
+[click] SENTIR. Como la piel: temperatura, humedad, salinidad. Eurosol, en su finca de Níjar, con sensores de clima que intentan anticipar brotes de plagas (es I+D: «aún queda un largo camino», dicen ellos). Ikos, almeriense, con sensores pegados a la planta. Ojo: el sensor no es IA. La IA está en interpretar lo que mide.
+
+[click] PENSAR: predecir, decidir, planificar. POMIX, de Ikos: con temperatura y humedad avisa de cuándo hay condiciones para el oídio; en el calabacín de Las Palmerillas, el aviso coincidió con la aparición real de la enfermedad. CASI y CIT COEXPHAL: IA para planificar el trabajo en las centrales (proyecto anunciado, sin resultados todavía). LIFE ACCLIMATE, coordinado por la UAL: modelos predictivos para el riego; su objetivo es ahorrar un 25 % de agua (objetivo, no resultado medido).
+
+[click] HABLAR: el lenguaje, la IA generativa. Hispatec, de aquí, con Margaret, un asistente para el productor. Agualytics, asistente para diagnosticar plagas, premiado en Cajamar Innova Retos 2026.
+
+[click] ACTUAR: las manos. Lo más difícil. En la UAL hay un pulverizador que ajusta la dosis a la planta (probado en la finca UAL-Anecoop) y un robot que detecta y recolecta tomates (investigación).
+
+[click] Y lo que falta. Oír y oler: hay investigación (narices electrónicas para la madurez, detección de insectos por el sonido), pero no he encontrado casos aquí. 🎲 «¿Dónde os gustaría tener unos ojos, una nariz o unas manos que no se cansan?».
+
+[click] Y casi la mitad de lo que veis se ha probado aquí al lado: en Las Palmerillas, la estación experimental de Cajamar en El Ejido. No hay que irse a Silicon Valley.
+
+Fuentes:
+Living Labs Cajamar (Grodi, AgriSens, POMIX) · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
+AR-Entomozoom · https://ar-entomozoom.com/
+Biyectiva y UAL (alternativa para «Ver») · https://biyectiva.com/2026/07/23/sistema-de-ia-para-la-deteccion-autonoma-de-plagas-en-invernaderos-universidad-de-almeria/
+Eurosol · https://www.fhalmeria.com/noticia-36825-28/eurosol-lidera-en-almeria-el-impulso-de-la-inteligencia-artificial-al-servicio-de-la-agricultura
+Ikos · https://www.portalfruticola.com/noticias/2023/05/10/tecnologia-de-ultima-generacion-para-el-ahorro-de-agua
+CASI · https://www.casi.es/casi-y-cit-coexphal-lideran-proyecto-de-id-con-inteligencia-artificial-para-la-optimizacion-y-sostenibilidad-en-centros-hortofruticolas/
+LIFE ACCLIMATE · https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-resiliencia-ante-condiciones-cambiantes-provocadas-por-cambio-climatico.html
+Hispatec Margaret · https://www.alimarket.es/alimentacion/noticia/408579/hispatec-avanza-en-la-aplicacion-de-la-ia-al-sector-agro-con-la-comercializacion-de-margaret-professional-assistant
+UAL pulverizador · https://ingmec.ual.es/ojs/index.php/RBVM25/article/download/20/24/285
+UAL robot recolector · https://ingmec.ual.es/ojs/index.php/RBVM25/article/view/62
 -->
 
 ---
@@ -300,7 +348,7 @@ title: Bloque 2 · Datos
 <section class="folio pilares activo-2">
   <div>Bloque 2</div>
   <ol>
-    <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
+    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
     <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
@@ -462,7 +510,7 @@ title: Bloque 3 · Herramientas
 <section class="folio pilares activo-3">
   <div>Bloque 3</div>
   <ol>
-    <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
+    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
     <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
@@ -681,7 +729,7 @@ title: Bloque 4 · Criterio
 <section class="folio pilares activo-4">
   <div>Bloque 4</div>
   <ol>
-    <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos</strong><span>¿Dónde se usa ya la IA?</span></li>
+    <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
     <li><i class="i-ph-map-trifold" aria-hidden="true"></i><strong>Herramientas</strong><span>IA, mapas y pruebas en directo</span></li>
     <li><i class="i-ph-users-three" aria-hidden="true"></i><strong>Criterio</strong><span>Probar con cabeza y en buena compañía</span></li>
