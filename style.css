@@ -360,3 +360,4 @@
 .geotabs .pantalla video {flex:1;min-height:0;height:auto}
 .geotabs .pantalla iframe {flex:1;min-height:0;width:100%;border:0;display:block}
 .geotabs .pantalla p {position:static;padding:10px 20px 12px;background:#161617;font-size:20px}
+.geotabs .pantalla > div:not(.on) {pointer-events:none}
