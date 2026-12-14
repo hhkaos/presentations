@@ -318,7 +318,7 @@ clicks: 3
 
 <section class="folio verbos">
   <div>Bloque 2 · Datos</div>
-  <h1>¿Qué tienen en común?<br>Datos.</h1>
+  <h1 style="font-size:4rem">¿Qué tienen en común con la IA?</h1>
   <ul class="razones">
     <li v-click="1">Sin datos, no hay IA.</li>
     <li v-click="2">Basura entra, basura sale.</li>
