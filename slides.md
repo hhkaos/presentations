@@ -543,18 +543,18 @@ clicks: 6
 
 <section class="folio imita tu">
   <header>
-    <div>② En tus manos · Con un asistente gratuito</div>
-    <h1>Esto lo hacen empresas. ¿Y tú, mañana?</h1>
+    <div>② En tus manos · Con un asistente de IA</div>
+    <h1>Y a título personal, ¿cómo lo puedes usar tú?</h1>
   </header>
   <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
   <ol>
     <li :class="{activa: $clicks===1, borrosa: $clicks<1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Percibir</strong><span>Foto a una hoja o una etiqueta: ¿qué es? · un albarán a texto</span></li>
-    <li :class="{activa: $clicks===2, borrosa: $clicks<2}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Preparar una reunión · analizar ventas · que te lleve la contraria</span></li>
-    <li :class="{activa: $clicks===3, borrosa: $clicks<3}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><strong>Comunicar</strong><span>Responder a un cliente · traducir una ficha · resumir una norma</span></li>
+    <li :class="{activa: $clicks===2, borrosa: $clicks<2}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Preparar una reunión · interpretar datos · que te lleve la contraria</span></li>
+    <li :class="{activa: $clicks===3, borrosa: $clicks<3}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><strong>Comunicar</strong><span>Redactar contenidos, respuestas, etc. · resumir un documento</span></li>
     <li :class="{activa: $clicks===4, borrosa: $clicks<4}"><i class="i-ph-hand-grabbing" aria-hidden="true"></i><strong>Actuar</strong><span>La fórmula de Excel o la automatización que nunca supiste hacer</span></li>
-    <li class="base" :class="{activa: $clicks===5, borrosa: $clicks<5}"><i class="i-ph-graduation-cap" aria-hidden="true"></i><strong>Aprender</strong><span>Que te lo expliquen a tu nivel · preparar un examen</span></li>
+    <li class="base" :class="{activa: $clicks===5, borrosa: $clicks<5}"><i class="i-ph-graduation-cap" aria-hidden="true"></i><strong>Aprender</strong><span>Que te lo explique para que lo entiendas (a tu nivel) · investigar</span></li>
   </ol>
-  <p class="remate" v-click="6">La IA no hace tu trabajo: te da tiempo y herramientas para hacerlo mejor.</p>
+  <p class="remate" v-click="6">La IA bien usada te ayuda a hacer tu trabajo mejor.</p>
 </section>
 
 <!--
@@ -581,11 +581,11 @@ clicks: 1
 ---
 
 <section class="folio demo">
-  <div>② En tus manos · Demo · Investigar con IA</div>
+  <div>② En tus manos · Ejemplo: Investigar con IA</div>
   <h1>Gemini Notebook</h1>
   <p><a href="https://notebook.google/">notebook.google</a></p>
   <div v-click="1">
-  <p class="usos-intro">Algunos ejemplos, no una lista cerrada:</p>
+  <p class="usos-intro">Algunos ejemplos:</p>
   <ul class="usos">
     <li><i class="i-ph-magnifying-glass" aria-hidden="true"></i><strong>Casos de uso</strong><span>¿Quién usa ya IA en mi sector?</span></li>
     <li><i class="i-ph-certificate" aria-hidden="true"></i><strong>Certificaciones</strong><span>¿Qué me piden GlobalG.A.P. o ecológico?</span></li>
@@ -620,7 +620,7 @@ clicks: 3
 ---
 
 <section class="folio prompt local">
-  <div>② En tus manos · Consejo práctico · Ejemplo ficticio</div>
+  <div>② En tus manos · Consejo práctico · Ejemplo</div>
   <h1>¿Lo haces cada semana?<br>Enséñaselo una vez.</h1>
   <article v-click="1"><strong>Qué es</strong><span>Instrucciones y documentos reutilizables.</span></article>
   <article v-click="2"><strong>Ejemplo</strong><span>Responder a clientes: idioma, tono, qué no prometer.</span></article>
@@ -717,16 +717,16 @@ clicks: 1
 
 <section class="folio formas">
   <div>Bloque 2 · Datos</div>
-  <h1>El dato tiene muchas formas</h1>
+  <h1>Los datos tienen muchas formas</h1>
   <ul>
     <li><i class="i-ph-table" aria-hidden="true"></i>Tablas<small>Pedidos, costes, pesadas</small></li>
-    <li><i class="i-ph-file-text" aria-hidden="true"></i>Documentos<small>Contratos, certificaciones</small></li>
-    <li><i class="i-ph-image" aria-hidden="true"></i>Imágenes<small>Fotos, cámaras, ortofotos</small></li>
+    <li><i class="i-ph-file-text" aria-hidden="true"></i>Documentos<small>Mails, contratos, facturas</small></li>
+    <li><i class="i-ph-image" aria-hidden="true"></i>Imágenes<small>Fotos, imágenes satélite</small></li>
     <li><i class="i-ph-chart-line-up" aria-hidden="true"></i>Series temporales<small>Agua, energía, temperatura</small></li>
     <li><i class="i-ph-microphone" aria-hidden="true"></i>Audio<small>Notas de campo dictadas</small></li>
-    <li><i class="i-ph-polygon" aria-hidden="true"></i>Geometrías<small>Parcelas, rutas, redes</small></li>
+    <li><i class="i-ph-polygon" aria-hidden="true"></i>Geometrías<small>Coordenadas, parcelas, rutas</small></li>
   </ul>
-  <p v-click="1">Casi todos tienen un «dónde» y un «cuándo».</p>
+  <p v-click="1">La mayoría todos tienen un «dónde» y un «cuándo».</p>
 </section>
 
 <!--
@@ -742,9 +742,9 @@ clicks: 3
 
 <section class="folio local">
   <div>Bloque 2 · Datos</div>
-  <h1>No todos los datos<br>tienen que ser tuyos</h1>
+  <h1>Fuentes de datos</h1>
   <article v-click="1"><strong>Propios</strong><span>Pedidos, partes, sensores, fotos<small>¿Quién los guarda y con qué permiso se pueden usar?</small></span></article>
-  <article v-click="2"><strong>Públicos</strong><span>IGN, SIGPAC, AEMET, IFAPA, Copernicus, INE…<small>Público ≠ gratuito ≠ abierto: revisad licencia, fecha y cobertura</small></span></article>
+  <article v-click="2"><strong>Públicos</strong><span>IGN, SIGPAC, AEMET, IFAPA, Copernicus, INE…<small>Revisad licencia, fecha y cobertura: Público ≠ gratuito ≠ abierto</small></span></article>
   <article v-click="3"><strong>De terceros</strong><span>Drones, imágenes comerciales, APIs<small>Acordad qué incluye, cuándo se actualiza y cuánto cuesta</small></span></article>
 </section>
 
@@ -769,7 +769,7 @@ clicks: 4
     <h1>¿Dónde están mis clientes?</h1>
     <ol>
       <li :class="{on: $clicks>=1}"><i class="i-ph-question" aria-hidden="true"></i><span><strong>La pregunta</strong>Quiero vender directo: cajas a domicilio o tienda en la finca. ¿Dónde?</span></li>
-      <li :class="{on: $clicks>=2}"><i class="i-ph-stack" aria-hidden="true"></i><span><strong>Los datos</strong>Edad, renta y hogares por barrio · INE (gratis) o Living Atlas</span></li>
+      <li :class="{on: $clicks>=2}"><i class="i-ph-stack" aria-hidden="true"></i><span><strong>Los datos</strong>Edad, renta y hogares por barrio</span></li>
       <li :class="{on: $clicks>=3}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><span><strong>La IA generativa</strong>Te ayuda a plantearlo, cruzar los datos y explicar el resultado</span></li>
       <li :class="{on: $clicks>=4}"><i class="i-ph-sneaker-move" aria-hidden="true"></i><span><strong>Tú</strong>Lo compruebas sobre el terreno antes de decidir</span></li>
     </ol>
@@ -828,8 +828,8 @@ clicks: 3
   <div>Bloque 3 · GeoAI · Mapas que ven y conversan</div>
   <ul class="pestanas"><li :class="{on: $clicks===0}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Preguntar a un mapa</li><li :class="{on: $clicks===1}"><i class="i-ph-squares-four" aria-hidden="true"></i>Sin programar</li><li :class="{on: $clicks===2}"><i class="i-ph-camera" aria-hidden="true"></i>Fotos y notas a datos</li><li :class="{on: $clicks===3}"><i class="i-ph-arrows-left-right" aria-hidden="true"></i>Detectar cambios</li></ul>
   <div class="pantalla">
-    <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-trigo.mp4" autoplay loop muted playsinline></video><p><strong>«¿Cuántos condados produjeron menos trigo en 2022 que en 2017?»</strong><span>Producción de trigo en EE. UU. · Componentes de IA para mapas · Beta</span></p></div>
-    <div :class="{on: $clicks===1}"><video v-if="$clicks===1" src="/capturas/esri-geoai-data-explorer.mp4" autoplay loop muted playsinline></video><p><strong>«¿Qué depósitos tienen menos de dos semanas de suministro?»</strong><span>Logística en Hawái · Plantilla Data Explorer · Beta</span></p></div>
+    <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-trigo.mp4" autoplay loop muted playsinline></video><p><strong>«¿Cuántos condados (~provincias) produjeron menos trigo en 2022 que en 2017?»</strong><span>Muéstralos en el mapa. Cual fue el que produjo más en 2022. Llévame allí. Qué diferencia hay con respecto a la media de 2022</span></p></div>
+    <div :class="{on: $clicks===1}"><video v-if="$clicks===1" src="/capturas/esri-geoai-data-explorer.mp4" autoplay loop muted playsinline></video><p><strong>«¿Qué depósitos/gasolineras tienen menos de dos semanas de suministro?»</strong><span>Logística en Hawái · Plantilla Data Explorer · Beta</span></p></div>
     <div :class="{on: $clicks===2}"><video v-if="$clicks===2" src="/capturas/esri-geoai-fotos.mp4" autoplay loop muted playsinline></video><p><strong>«Describe la foto en menos de 10 palabras»</strong><span>Análisis de imágenes y texto con IA · ArcGIS Online</span></p></div>
     <div :class="{on: $clicks===3}"><video v-if="$clicks===3" src="/capturas/esri-geoai-cambios.mp4" autoplay loop muted playsinline></video><p><strong>Antes y después: ¿qué ha cambiado?</strong><span>Imágenes de radar de un glaciar · Modelo EO-DINO · ArcGIS Pro</span></p></div>
   </div>
