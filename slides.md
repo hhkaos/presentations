@@ -728,7 +728,6 @@ clicks: 1
     <li><i class="i-ph-microphone" aria-hidden="true"></i>Audio<small>Notas de campo dictadas</small></li>
     <li><i class="i-ph-polygon" aria-hidden="true"></i>Geometrías<small>Coordenadas, parcelas, rutas</small></li>
   </ul>
-
 </section>
 
 <!--
@@ -745,7 +744,7 @@ clicks: 4
 <section class="folio local fuentes">
   <div>Bloque 2 · Datos</div>
   <h1>Fuentes de datos</h1>
-  <article v-click="1"><strong>Propios</strong><span>Pedidos, partes, sensores, fotos del móvil<small>¿Qué apuntáis cada día y nunca volvéis a mirar?</small></span></article>
+  <article v-click="1"><strong>Propios</strong><span>Pedidos, partes, sensores, fotos del móvil<small>¿Qué generáis cada día que no os da tiempo a aprovechar?</small></span></article>
   <article v-click="2"><strong>Públicos</strong><span>Catastro, SIGPAC, AEMET, IFAPA, INE, Copernicus…<small>¿Sabéis qué hay publicado sobre vuestra zona?</small></span></article>
   <article v-click="3"><strong>De terceros</strong><span>Drones, satélite, estudios de mercado<small>¿Qué os compensaría comprar en vez de medir?</small></span></article>
   <p class="remate" v-click="4">→ El valor está en combinarlas.</p>
@@ -754,7 +753,7 @@ clicks: 4
 <!--
 1 min 30 s · Cada fuente acaba con una pregunta: dejad un par de segundos para que cada uno piense en lo suyo.
 
-[click] Los datos propios suelen estar repartidos entre hojas de cálculo, PDF y el móvil de alguien. Ojo: ¿quién los guarda y con qué permiso se pueden usar?
+[click] Los datos propios suelen estar repartidos entre hojas de cálculo, PDF y el móvil de alguien. Tienen valor, pero nadie tiene tiempo ni manos para sacarle partido; ahí la IA puede echar una mano. Ojo: ¿quién los guarda y con qué permiso se pueden usar?
 
 [click] Hay mucha información pública que quizá no conocéis. Sin ir más lejos: el vídeo de la portada, El Ejido de 2014 a 2026, sale de imágenes de satélite públicas y gratuitas (World Imagery Wayback). Está todo en la página de recursos. Que sea pública no significa que se pueda reutilizar para cualquier fin: revisad licencia, fecha y cobertura. Público no es lo mismo que gratuito, ni que abierto.
 
