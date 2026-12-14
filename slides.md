@@ -271,11 +271,11 @@ clicks: 5
   </header>
   <figure><Cuerpo :on="['','ver','sentir','pensar','hablar','actuar'][$clicks]" /></figure>
   <ol>
-    <li v-click="1" :class="{activa: $clicks===1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Ver</strong><span>Detectar y clasificar objetos · reconocer caras · ver anomalías · leer</span></li>
-    <li v-click="2" :class="{activa: $clicks===2}"><i class="i-ph-thermometer" aria-hidden="true"></i><strong>Sentir</strong><span>Interpretar temperatura, humedad o vibraciones · encontrar patrones</span></li>
-    <li v-click="3" :class="{activa: $clicks===3}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Predecir · recomendar · optimizar · planificar</span></li>
-    <li v-click="4" :class="{activa: $clicks===4}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><strong>Hablar</strong><span>Entender y generar texto y voz · traducir · resumir · conversar</span></li>
-    <li v-click="5" :class="{activa: $clicks===5}"><i class="i-ph-hand-grabbing" aria-hidden="true"></i><strong>Actuar</strong><span>Manipular objetos · desplazarse sin conductor · aplicar con precisión</span></li>
+    <li :class="{activa: $clicks===1, borrosa: $clicks<1}"><i class="i-ph-eye" aria-hidden="true"></i><strong>Ver</strong><span>Detectar y clasificar objetos · reconocer caras · ver anomalías · leer</span></li>
+    <li :class="{activa: $clicks===2, borrosa: $clicks<2}"><i class="i-ph-thermometer" aria-hidden="true"></i><strong>Sentir</strong><span>Interpretar temperatura, humedad o vibraciones · encontrar patrones</span></li>
+    <li :class="{activa: $clicks===3, borrosa: $clicks<3}"><i class="i-ph-brain" aria-hidden="true"></i><strong>Pensar</strong><span>Predecir · recomendar · optimizar · planificar</span></li>
+    <li :class="{activa: $clicks===4, borrosa: $clicks<4}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i><strong>Hablar</strong><span>Entender y generar texto y voz · traducir · resumir · conversar</span></li>
+    <li :class="{activa: $clicks===5, borrosa: $clicks<5}"><i class="i-ph-hand-grabbing" aria-hidden="true"></i><strong>Actuar</strong><span>Manipular objetos · desplazarse sin conductor · aplicar con precisión</span></li>
   </ol>
 </section>
 
