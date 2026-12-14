@@ -746,7 +746,7 @@ clicks: 4
   <h1>Fuentes de datos</h1>
   <article v-click="1"><strong>Propios</strong><span>Pedidos, partes, sensores, fotos del móvil<small>¿Qué generáis cada día que no os da tiempo a aprovechar?</small></span></article>
   <article v-click="2"><strong>Públicos</strong><span>Catastro, SIGPAC, AEMET, IFAPA, INE, Copernicus…<small>¿Cuáles os servirían y aún no conocéis?</small></span></article>
-  <article v-click="3"><strong>De terceros</strong><span>Drones, satélite, estudios de mercado<small>¿Qué os compensaría comprar en vez de medir?</small></span></article>
+  <article v-click="3"><strong>De terceros</strong><span>Drones, satélite, estudios de mercado<small>¿Qué os saldría más barato contratar que recopilar? A veces, pago por uso.</small></span></article>
   <p class="remate" v-click="4">→ El valor está en combinarlas.</p>
 </section>
 
@@ -757,7 +757,7 @@ clicks: 4
 
 [click] Hay mucha información pública que quizá no conocéis. Sin ir más lejos: el vídeo de la portada, El Ejido de 2014 a 2026, sale de imágenes de satélite públicas y gratuitas (World Imagery Wayback). Está todo en la página de recursos. Que sea pública no significa que se pueda reutilizar para cualquier fin: revisad licencia, fecha y cobertura. Público no es lo mismo que gratuito, ni que abierto.
 
-[click] A veces compensa pagar a quien captura datos: empresas de drones, sensores o cartografía. Muchas están aquí en Almería. Acordad qué incluye, cuándo se actualiza y cuánto cuesta.
+[click] A veces compensa pagar a quien captura datos: empresas de drones, sensores o cartografía. Muchas están aquí en Almería. Y no siempre es un gran desembolso: hay servicios de pago por uso, pagáis solo lo que consultáis. Además, no es solo medir: a veces los datos son públicos, pero reunirlos, limpiarlos y mantenerlos al día os costaría más en horas que pagar a quien ya lo hace. Acordad qué incluye, cuándo se actualiza y cuánto cuesta.
 
 [click] Combinar fuentes genera un valor que ninguna tiene por separado: vuestros pedidos con el censo, vuestras fincas con el clima, vuestros sensores con el satélite. Vamos a verlo sobre el mapa.
 -->
