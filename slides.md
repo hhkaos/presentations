@@ -344,7 +344,7 @@ title: ¿Qué datos generáis?
 
 <section class="folio prompt">
   <div>Bloque 2 · Datos</div>
-  <h1>¿Qué datos generáis<br>en vuestro cada día<br>sin que os deis cuenta?</h1>
+  <h1>Se generan ingentes datos<br>a diario  (¿ejemplos?)</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
 
@@ -577,7 +577,7 @@ clicks: 3
   <div>Bloque 3 · Skills · Ejemplo ficticio</div>
   <h1>¿Lo haces cada semana?<br>Enséñaselo una vez.</h1>
   <article v-click="1"><strong>Qué es</strong><span>Instrucciones y documentos reutilizables.</span></article>
-  <article v-click="2"><strong>Ejemplo</strong><span>Responder a clientes: tono y qué no prometer.</span></article>
+  <article v-click="2"><strong>Ejemplo</strong><span>Responder a clientes: idioma, tono, qué no prometer.</span></article>
   <article v-click="3"><strong>Dónde</strong><span>Claude · Gemini · ChatGPT<small>Gratis en Claude y Gemini (+18) · En ChatGPT, solo planes de empresa</small></span></article>
 </section>
 
