@@ -960,6 +960,7 @@ title: Sigamos conversando
   <div class="texto">
     <h1>¿Qué problema te gustaría resolver?</h1>
     <p class="cafe"><i class="i-ph-coffee" aria-hidden="true"></i>Tomemos un café y lo hablamos.</p>
+    <p class="tel"><i class="i-ph-phone" aria-hidden="true"></i><img src="/contacto.png" alt="Teléfono: lo digo en voz alta" /></p>
     <p class="lema">Compartir conocimiento · Aprender juntos · Explorar ideas</p>
     <footer>Raúl Jiménez Ortega</footer>
   </div>

@@ -430,3 +430,7 @@
 .folio.skills > div:first-child {margin-bottom:18px}
 .folio.skills h1 {font-size:44px !important}
 .folio.skills article {font-size:24px;margin-top:16px;padding-top:12px}
+.cierre .tel {display:inline-flex;align-items:center;gap:12px;margin-top:12px;font-size:26px;font-weight:600;letter-spacing:.01em;color:white;text-decoration:none;border:0;font-variant-numeric:tabular-nums}
+.cierre .tel i {font-size:30px;color:#99ccff}
+.slidev-layout .cierre p.tel {margin-top:12px}
+.cierre .tel img {height:24px;width:auto;display:block}
