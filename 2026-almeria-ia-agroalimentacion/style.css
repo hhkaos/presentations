@@ -417,3 +417,16 @@
 .local.fuentes h1 {font-size:56px}
 .local.fuentes article {margin-top:14px;padding-top:12px}
 .local.fuentes .remate {margin-top:20px;font-size:36px}
+.imita.centrada {grid-template-rows:auto auto;align-content:center;row-gap:34px}
+.imita.centrada figure {height:340px}
+/* 19 · Demo y 20 · Skills: más aire arriba (franja de bloques) */
+.folio.demo {padding-top:56px;padding-bottom:40px}
+.folio.demo > div:first-child {margin-bottom:18px}
+.folio.demo h1 {font-size:58px}
+.slidev-layout .folio.demo h1 + p {margin-top:16px;font-size:28px}
+.slidev-layout .demo .usos-intro {margin-top:22px}
+.slidev-layout .demo .usos li {padding:10px 16px}
+.folio.skills {padding-top:56px;padding-bottom:40px}
+.folio.skills > div:first-child {margin-bottom:18px}
+.folio.skills h1 {font-size:44px !important}
+.folio.skills article {font-size:24px;margin-top:16px;padding-top:12px}

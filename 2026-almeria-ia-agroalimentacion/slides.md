@@ -29,11 +29,10 @@ Ten el dado de gomaespuma a la vista, encima del atril.
 
 ---
 title: ¿Quién ha usado IA esta semana?
-clicks: 1
 ---
 
 <section class="folio prompt">
-  <h1>¿Quién ha usado un asistente<br>de IA esta semana?</h1>
+  <h1>¿Quién usó ChatGPT u otro<br>asistente de IA ayer?</h1>
   <div>A mano alzada 🙋</div>
 </section>
 
@@ -128,9 +127,9 @@ clicks: 1
 ---
 
 <section class="folio prompt">
-  <div>Y no solo los titulares</div>
+
   <h1>¿Habéis pillado a ChatGPT<br>equivocándose sobre algo<br>que domináis?</h1>
-  <p v-click="1">Si no sabes del tema... todo suena bien.</p>
+  <p v-click="1">Pero cuando no sabemos del tema todo suena bien, ¿verdad?</p>
 </section>
 
 <!--
@@ -146,10 +145,10 @@ clicks: 2
 
 <section class="folio prompt ecuacion">
   <div>Mi consejo</div>
-  <h1>Para que no nos la cuelen:</h1>
+  <h1>Para que no nos la cuelen</h1>
   <ol class="acciones">
     <li v-click="1"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Formación</strong><span>Lo básico de la IA,<br>no solo de la generativa:<br>posibilidades, límites y riesgos</span></li>
-    <li v-click="2"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Rodearse de profesionales</strong><span>Con experiencia en IA<br>y en cualquier otra área</span></li>
+    <li v-click="2"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Rodearse de profesionales</strong><span>Con formación y experiencia<br> en IA y en cualquier otra área</span></li>
   </ol>
 </section>
 
@@ -167,22 +166,21 @@ Anuncia el cierre: «Al final de la charla volveré a esta idea».
 
 ---
 title: Sobre mí
-clicks: 6
+clicks: 8
 ---
 
 <section class="folio sobremi">
   <figure class="foto" role="img" aria-label="Raúl Jiménez dando una charla"></figure>
   <div class="texto">
     <div>Mi experiencia <small style="font-size:0.9rem; color:#aaa;margin-left:.5rem;">| Últimos 12 años</small></div>
-    <h1>Tech, datos, mapas e IA</h1>
+<h1>Tech<span v-click="2">, datos</span><span v-click="3">, mapas</span><span v-click="4"> e IA</span></h1>
     <ol class="ruta" v-click="1">
       <li>Informático</li><li>Autónomo</li><li>Startups</li><li>Pymes</li><li>Esri</li>
     </ol>
-    <p class="nota" v-click="2">Sobre Esri: producimos software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar datos geolocalizados<br>5.500 empleados · Más de 100 países</p>
-    <article v-click="3"><strong>IA generativa</strong><span>Uso intensivo desde 2023 · formo a compañeros en Esri · charlas en España y fuera</span></article>
-    <article v-click="4"><strong>Agritech y datos</strong><span>Como responsable de innovación en Esri España, colaboré con empresas del sector como Hispatec, oSIGris o ASAJA · 3 años profesor del máster de Big Data de la EOI (Madrid)</span></article>
-    <article v-click="5"><strong>Vuestro terreno</strong><span>El sector agroalimentario. No soy especialista en agro: en eso me dais mil vueltas.</span></article>
-    <footer v-click="6">rauljimenez.info</footer>
+    <p class="nota" v-click="5">Sobre Esri: producimos software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar <strong style="color:#0066c5">datos geolocalizados</strong><br>5.500 empleados · Más de 100 países</p>
+    <article v-click="6"><strong>IA generativa</strong><span>Uso intensivo desde 2023 · formo a compañeros en Esri · charlas en España y fuera</span></article>
+    <article v-click="7"><strong>Agritech y datos</strong><span>Como responsable de innovación en Esri España, colaboré con empresas del sector como Hispatec, oSIGris o ASAJA · 3 años profesor del máster de Big Data de la EOI (Madrid)</span></article>
+    <article v-click="8"><strong>Vuestro terreno</strong><span>El sector agroalimentario. No soy especialista en agro: en eso me dais mil vueltas.</span></article>
   </div>
 </section>
 
@@ -190,6 +188,12 @@ clicks: 6
 1 min · Vivo aquí, en Almería, aunque trabajo en remoto para Estados Unidos.
 
 [click] He tocado todos los palos: soy ingeniero informático, he trabajado como autónomo, en startups y dirigiendo equipos en pymes, así que conozco vuestra realidad desde dentro. Hoy trabajo en Esri. También hice un MBA, porque me interesa la tecnología cuando resuelve problemas de negocio.
+
+[click] Datos: llevo toda la carrera trabajando con ellos.
+
+[click] Mapas: datos con ubicación, lo mío desde que entré en Esri.
+
+[click] E IA.
 
 [click] Esri hace software para trabajar con datos geográficos. Gancho: «¿Os acordáis del mapa del COVID de la Universidad Johns Hopkins, el que veíamos todos en 2020? Se hizo con nuestro software». Usaré herramientas de Esri porque las conozco bien, pero también datos públicos y herramientas de otras empresas. Esto no es una presentación comercial.
 
@@ -201,8 +205,6 @@ Y durante tres años fui profesor del máster de Big Data de la EOI, la escuela 
 
 [click] Pero no soy agrónomo. Vosotros conocéis el sector mucho mejor que yo. Me encantaría que esta charla sirviera para combinar lo que sabemos cada uno. Voy a centrarme en lo que conozco bien y que importa mucho en un sector tan ligado al territorio: los datos y, sobre todo, los datos geográficos.
 
-[click] Si queréis saber más de mí, aquí está mi web.
-
 Fuentes Esri · ficha oficial («hundreds of thousands of organizations», 5.500 empleados): https://www.esri.com/en-us/about/media-relations/fact-sheet · más de 100 países (nota de prensa de 2022): https://esri.com/about/newsroom/?p=487942 · mapa de Johns Hopkins hecho con ArcGIS: https://coronavirus.jhu.edu/map-faq y https://www.esri.com/about/newsroom/arcuser/johns-hopkins-covid-19-dashboard
 -->
 
@@ -211,7 +213,7 @@ title: Qué vamos a ver
 ---
 
 <section class="folio pilares">
-  <div>Qué vamos a ver</div>
+  <div>AGENDA</div>
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?<br>¿Y tú con ella?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
@@ -249,10 +251,9 @@ title: Con la IA imitamos capacidades humanas, o las potenciamos
 clicks: 6
 ---
 
-<section class="folio imita">
+<section class="folio imita centrada">
   <header>
-    <div>Bloque 1 · Capacidades</div>
-    <h1>Con la IA imitamos capacidades humanas<span v-click="6"><br>… o las potenciamos.</span></h1>
+    <h1>La IA imita capacidades humanas<span v-click="6"> (o las potencia)</span></h1>
   </header>
   <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
   <ol>
@@ -284,15 +285,14 @@ Hay más (emociones, por ejemplo el análisis de sentimiento en reseñas), pero 
 
 ---
 title: Un mapa, no un catálogo
-clicks: 4
+clicks: 6
 ---
 
 <section class="folio prompt caminos">
-  <div>Bloque 1 · Capacidades</div>
-  <h1 style="font-size:3.2rem">Esto no es un catálogo exhaustivo.<br><span v-click="1">Os traigo un mapa</span> <span v-click="2">(mental)</span></h1>
+  <h1 style="font-size:3rem">Ahora vamos a ver catálogo <small style="font-size:1rem; font-weight:300; letter-spacing:1px" v-click="1">| NO EXHAUSTIVO</small><br><span v-click="2">Que nos sirva como mapa</span> <span v-click="3"style="color:#FFC93C">mental</span></h1>
   <ol>
-    <li v-click="3"><b>①</b><strong>En el sector</strong><span>Productos y proyectos que ya existen</span></li>
-    <li v-click="4"><b>②</b><strong>En tus manos</strong><span>Lo que puedes hacer tú mañana, sin gran inversión</span></li>
+    <li v-click="4"><b>①</b><strong>En el sector</strong><span>Productos y proyectos que ya existen</span></li>
+    <li v-click="5"><b>②</b><strong>En tus manos</strong><span>Lo que puedes hacer tú mañana, sin gran inversión</span></li>
   </ol>
 </section>
 
@@ -324,7 +324,7 @@ clicks: 4
     <div :class="{on: $clicks===1}"><video src="/capturas/ar-gafas.mp4" poster="/capturas/ar-gafas.jpg" autoplay loop muted playsinline></video><span class="eslabon">Producción</span><p><strong>Reconocer insectos en la hoja</strong><span>AR-Entomozoom · Hispatec y Tecnova · <a href="https://ar-entomozoom.com" target="_blank">ar-entomozoom.com</a></span></p></div>
     <div :class="{on: $clicks===2}"><img src="/capturas/agrisens-trampa.jpg" alt="Trampa digital de AgriSens colgada entre tomateras" /><span class="eslabon">Producción</span><p><strong>Contar insectos en trampas</strong><span>AgriSens · <a href="https://agrisens.es" target="_blank">agrisens.es</a></span></p></div>
     <div :class="{on: $clicks===3}"><img src="/capturas/icoel-linea.jpg" alt="Línea de calibrado y clasificación de Icoel" /><span class="eslabon">Central</span><p><strong>Clasificar tomates por calidad en la central</strong><span>CASI · Línea de Icoel y Tomra · <a href="https://www.freshplaza.com/europe/article/9879984/icoel-and-tomra-partner-for-a-new-line-in-almeria/" target="_blank">freshplaza.com</a></span></p></div>
-    <div :class="{on: $clicks===4}"><img src="/casos/poniente-cultivos.jpg" alt="Invernaderos del Poniente coloreados según el cultivo detectado" /><ul class="leyenda"><li style="--c:#8a2be2">Berenjena</li><li style="--c:#f2e600">Pepino</li><li style="--c:#3ddc1f">Pimiento</li><li style="--c:#ff1a1a">Tomate</li></ul><span class="eslabon">Producción</span><p><strong>Detectar invernaderos y clasificar el cultivo desde el satélite</strong><span>Imágenes multiespectrales · Aguilar et al. 2015, con la UAL · <a href="https://doi.org/10.3390/rs70607378" target="_blank">doi.org/10.3390/rs70607378</a></span></p></div>
+    <div :class="{on: $clicks===4}"><img src="/casos/poniente-cultivos.jpg" alt="Invernaderos del Poniente coloreados según el cultivo detectado" /><ul class="leyenda"><li style="--c:#8a2be2">Berenjena</li><li style="--c:#f2e600">Pepino</li><li style="--c:#3ddc1f">Pimiento</li><li style="--c:#ff1a1a">Tomate</li></ul><span class="eslabon">Comercialización</span><p><strong>Detectar invernaderos y clasificar el cultivo desde el satélite</strong><span>Imágenes multiespectrales · Aguilar et al. 2015, con la UAL · <a href="https://doi.org/10.3390/rs70607378" target="_blank">doi.org/10.3390/rs70607378</a></span></p></div>
   </div>
   <footer>Imágenes: Cámaras Andalucía · Tierra y Mar, Canal Sur · Plataforma Tierra (CC BY 4.0) · Icoel · Aguilar et al. 2015 (CC BY 4.0)</footer>
 </section>
@@ -340,7 +340,7 @@ Grodi, de aquí: el robot Vega 11 va colgado de un raíl por el invernadero, fot
 
 [click] En la central: CASI ha encargado a Icoel y Tomra una línea de clasificación de tomate con un clasificador óptico (TOMRA 5S), prevista para noviembre de 2026. Cámaras que separan el producto por calidad y defectos. Ojo: la noticia habla de «clasificación óptica» y no detalla si usa IA; Tomra sí comercializa modelos de deep learning para detectar defectos (LUCAi), pero no he encontrado que se apliquen a esta línea. La foto es de una línea de Icoel, no necesariamente la de CASI.
 
-[click] Y desde el cielo: un estudio con participación de la UAL que no solo detecta los invernaderos del Poniente, sino que intenta clasificar qué se cultiva debajo (berenjena, pepino, pimiento, tomate). Usa imágenes multiespectrales: el satélite «ve» más colores que el ojo humano, como el infrarrojo, y eso ayuda a distinguir cultivos. Volveremos a esto en el bloque de herramientas.
+[click] Y desde el cielo: un estudio con participación de la UAL que no solo detecta los invernaderos del Poniente, sino que intenta clasificar qué se cultiva debajo (berenjena, pepino, pimiento, tomate). Usa imágenes multiespectrales: el satélite «ve» más colores que el ojo humano, como el infrarrojo, y eso ayuda a distinguir cultivos. Volveremos a esto en el bloque de GeoAI.
 
 Fuentes:
 Living Labs Cajamar (incluye la foto de AgriSens, CC BY 4.0) · https://www.plataformatierra.es/innovacion/living-labs-cajamar-primeros-resultados-digitalizacion-invernadero
@@ -618,7 +618,7 @@ title: Skills
 clicks: 3
 ---
 
-<section class="folio prompt local">
+<section class="folio prompt local skills">
   <div>② En tus manos · Consejo práctico · Ejemplo: Skills/Habilidades</div>
   <h1 style="font-size:3rem">¿Una tarea que se repite frecuentemente?<br>Escribe tu receta una vez.</h1>
   <article v-click="1"><strong>Ejemplo</strong><span>Resumir una convocatoria de ayudas con tu lista de requisitos.</span></article>
@@ -671,7 +671,6 @@ clicks: 3
 ---
 
 <section class="folio verbos">
-  <div>Bloque 2 · Datos</div>
   <h1 style="font-size:4rem">¿Qué tienen en común con la IA?</h1>
   <ul class="razones">
     <li v-click="1">Basura entra, basura sale.</li>
@@ -699,7 +698,6 @@ title: ¿Qué datos generáis?
 ---
 
 <section class="folio prompt">
-  <div>Bloque 2 · Datos</div>
   <h1 style="font-size:4rem">Se generan ingentes cantidades<br>datos a diario... ¿no?</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
@@ -718,7 +716,6 @@ clicks: 1
 ---
 
 <section class="folio formas">
-  <div>Bloque 2 · Datos</div>
   <h1>Los datos tienen muchas formas</h1>
   <ul>
     <li><i class="i-ph-table" aria-hidden="true"></i>Tablas<small>Pedidos, costes, pesadas</small></li>
@@ -742,7 +739,6 @@ clicks: 4
 ---
 
 <section class="folio local fuentes">
-  <div>Bloque 2 · Datos</div>
   <h1>Fuentes de datos</h1>
   <article v-click="1"><strong>Propios</strong><span>Pedidos, partes, sensores, fotos del móvil<small>¿Qué generáis cada día que no os da tiempo a aprovechar?</small></span></article>
   <article v-click="2"><strong>Públicos</strong><span>Catastro, SIGPAC, AEMET, IFAPA, INE, Copernicus…<small>¿Cuáles os servirían y aún no conocéis?</small></span></article>
@@ -786,7 +782,7 @@ clicks: 2
 ---
 
 <section class="folio geotabs">
-  <div>Bloque 3 · GeoAI · Inteligencia artificial aplicada a datos y mapas geo</div>
+  <div>Inteligencia artificial aplicada a datos y mapas geográficos</div>
   <ul class="pestanas"><li :class="{on: $clicks===0}"><i class="i-ph-arrows-left-right" aria-hidden="true"></i>Detectar cambios</li><li :class="{on: $clicks===1}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Preguntar a un mapa</li><li :class="{on: $clicks===2}"><i class="i-ph-gas-pump" aria-hidden="true"></i>Buscador de gasolineras</li></ul>
   <div class="pantalla">
     <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-cambios.mp4" autoplay loop muted playsinline controls title="Doble clic: pantalla completa" @dblclick="$event.target.requestFullscreen()"></video><p><strong>Antes y después: identificar qué ha cambiado</strong><span>Imágenes de radar de un glaciar · Podrían ser las canteras de Macael ;P</span></p></div>
@@ -822,7 +818,7 @@ clicks: 1
 
 <section class="folio recurso">
   <div class="texto">
-    <div>Bloque 3 · Recurso</div>
+    <div>Recurso</div>
     <h1>Algunos datos<br>Por si queréis jugar.</h1>
     <p class="sub">Un mapa con datos públicos de Almería, gratis y sin registrarse.</p>
     <ul>
@@ -874,7 +870,6 @@ title: ¿Qué os frena?
 ---
 
 <section class="folio prompt">
-  <div>Bloque 4 · Criterio</div>
   <h1>¿Hay algo que os<br>frene u os inquiete<br>a la hora de usar IA?</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
@@ -891,7 +886,6 @@ clicks: 4
 ---
 
 <section class="folio formas precauciones">
-  <div>Bloque 4 · Criterio</div>
   <h1>Experimentar con cabeza</h1>
   <ul>
     <li v-click="1"><i class="i-ph-lock-key" aria-hidden="true"></i>Privacidad<small>Mucho cuidado con dónde envías los datos personales, y/o sensibles</small></li>
@@ -949,7 +943,7 @@ title: Vuelta al ruido
 
 <section class="folio prompt criterio">
   <div>Volviendo al principio</div>
-  <h1>Ninguna IA sustituye<br>a las personas<br>en las que confías.</h1>
+  <h1>Ninguna IA debe sustituir<br>a las personas<br>en las que confías.</h1>
 </section>
 
 <!--
