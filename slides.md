@@ -5,6 +5,7 @@ author: Raúl Jiménez Ortega
 layout: default
 colorSchema: light
 transition: fade
+routerMode: hash
 fonts:
   provider: none
 ---
@@ -398,7 +399,7 @@ LIFE ACCLIMATE · https://www.interempresas.net/Robotica/628758-LIFE-ACCLIMATE-r
 
 ---
 title: Comunicar
-clicks: 2
+clicks: 1
 ---
 
 <section class="folio cap-medio">
@@ -408,8 +409,7 @@ clicks: 2
     <figure><Cuerpo on="comunicar" /></figure>
   </aside>
   <div class="escenario">
-    <div :class="{on: $clicks===0}" class="mensaje"><p><strong>Sin aprender otra aplicación.</strong><span>El lenguaje es la interfaz.</span></p></div>
-    <div :class="{on: $clicks===1}" class="ilustracion">
+    <div :class="{on: $clicks===0}" class="ilustracion">
       <div class="chat">
         <div class="yo">🎤 0:07 · «Hoy he regado el sector 3, doce minutos»</div>
         <div class="ia">Apuntado en el cuaderno de campo. ¿Te paso el plan de riego de mañana?</div>
@@ -417,7 +417,7 @@ clicks: 2
       <span class="etiqueta">Ilustración</span>
       <span class="eslabon">Producción</span><p><strong>Rellenar el cuaderno de campo con notas de voz por WhatsApp</strong><span>Hispatec · Margaret · <a href="https://www.hispatec.com" target="_blank">hispatec.com</a></span></p>
     </div>
-    <div :class="{on: $clicks===2}" class="contener" style="background:white"><img src="/capturas/manycontacts-flujos.jpg" alt="Editor de flujos de WhatsApp de ManyContacts: mensaje entrante, respuesta automática y asignación a un agente" /><span class="eslabon">Comercialización</span><p><strong>Atender a clientes por WhatsApp con IA</strong><span>ManyContacts · David Lorenzo · <a href="https://www.manycontacts.com" target="_blank">manycontacts.com</a></span></p></div>
+    <div :class="{on: $clicks===1}" class="contener" style="background:white"><img src="/capturas/manycontacts-flujos.jpg" alt="Editor de flujos de WhatsApp de ManyContacts: mensaje entrante, respuesta automática y asignación a un agente" /><span class="eslabon">Comercialización</span><p><strong>Atender a clientes por WhatsApp con IA</strong><span>ManyContacts · David Lorenzo · <a href="https://www.manycontacts.com" target="_blank">manycontacts.com</a></span></p></div>
   </div>
   <footer>Imagen: captura del editor de flujos, web de ManyContacts</footer>
 </section>
@@ -425,9 +425,9 @@ clicks: 2
 <!--
 1 min 30 s · Entender y generar lenguaje. Aquí entra la IA generativa.
 
-Empieza por la idea: la barrera de muchas tecnologías es tener que aprender otra aplicación. Con el lenguaje natural, por voz o por texto, esa barrera baja.
+La idea de fondo: la barrera de muchas tecnologías es tener que aprender otra aplicación. Con el lenguaje natural, por voz o por texto, esa barrera baja.
 
-[click] Hispatec, de aquí, con Margaret: el agricultor manda una nota de voz por WhatsApp, se apunta en el cuaderno de campo y el plan de riego le vuelve por el mismo chat, sin abrir ninguna aplicación. Como dicen ellos, el lenguaje natural «es un acelerador en la adopción». (La conversación de la pantalla es una ilustración, no una captura real.)
+Hispatec, de aquí, con Margaret: el agricultor manda una nota de voz por WhatsApp, se apunta en el cuaderno de campo y el plan de riego le vuelve por el mismo chat, sin abrir ninguna aplicación. Como dicen ellos, el lenguaje natural «es un acelerador en la adopción». (La conversación de la pantalla es una ilustración, no una captura real.)
 
 [click] Y fuera del campo: ManyContacts, de David Lorenzo, almeriense, para que el equipo y agentes de IA atiendan juntos a los clientes por WhatsApp. En la pantalla, su editor de flujos: entra un mensaje, se responde solo y, si hace falta, pasa a una persona. Sirve a una comercializadora o a una cooperativa igual que a cualquier empresa.
 
@@ -791,7 +791,7 @@ clicks: 2
   <div class="pantalla">
     <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-cambios.mp4" autoplay loop muted playsinline controls title="Doble clic: pantalla completa" @dblclick="$event.target.requestFullscreen()"></video><p><strong>Antes y después: identificar qué ha cambiado</strong><span>Imágenes de radar de un glaciar · Podrían ser las canteras de Macael ;P</span></p></div>
     <div :class="{on: $clicks===1}"><video v-if="$clicks===1" src="/capturas/esri-geoai-trigo.mp4" autoplay loop muted playsinline controls title="Doble clic: pantalla completa" @dblclick="$event.target.requestFullscreen()"></video><p><strong>«¿Cuántos condados (~provincias) produjeron menos trigo en 2022 que en 2017?»</strong><span>Muéstralos en el mapa. Cual fue el que produjo más en 2022. Llévame allí. Qué diferencia hay con respecto a la media de 2022</span></p></div>
-    <div :class="{on: $clicks===2}"><iframe v-if="$clicks===2" src="https://www.youtube-nocookie.com/embed/xode5ITR2XQ?autoplay=1&mute=1&rel=0" title="Buscador de gasolineras en España con chat #IA" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p><strong>«Muéstrame todas las gasolineras de Almería capital en el mapa y en una tabla»</strong><span>Buscador de gasolineras de España · Datos públicos · Plantilla Data Explorer, sin programar · Hecho por mí</span></p></div>
+    <div :class="{on: $clicks===2}"><video v-if="$clicks===2" src="/capturas/gasolineras-chat.mp4" autoplay loop muted playsinline controls title="Doble clic: pantalla completa" @dblclick="$event.target.requestFullscreen()"></video><p><strong>«Muéstrame todas las gasolineras de Almería capital en el mapa y en una tabla»</strong><span>Buscador de gasolineras de España · Datos públicos · Plantilla Data Explorer, sin programar · Hecho por mí</span></p></div>
   </div>
   <footer>Vídeos: Esri, «What's new in geospatial AI» (noviembre de 2026) · Gasolineras: vídeo propio</footer>
 </section>
@@ -806,7 +806,7 @@ Detectar cambios: compara imágenes de dos fechas y señala lo que ha cambiado, 
 [click] Sin programar: este lo he hecho yo con datos públicos de las gasolineras de España y una plantilla que convierte un mapa en una aplicación con la que se conversa. Sin escribir código. En el vídeo le pido las gasolineras de Almería capital en el mapa y en una tabla; también se le puede preguntar la más barata cerca de aquí o dónde está más cara y responde con una tabla y la marca en el mapa. Imaginadlo con vuestros puntos de venta, almacenes o clientes. La plantilla está en beta.
 
 App · https://arcgis-devlabs.maps.arcgis.com/apps/instant/dataexplorer/index.html?appid=b6c441daf6c6480f96b53fae793fd9b2
-Vídeo · https://www.youtube.com/watch?v=xode5ITR2XQ (necesita conexión a internet en la sala)
+Vídeo · https://www.youtube.com/watch?v=xode5ITR2XQ (en la diapositiva va una copia local, sin sonido, para que funcione sin internet)
 
 Ojo: todo esto requiere licencias de ArcGIS, y lo que está en beta puede cambiar. Lo importante no es la herramienta, sino la idea: preguntarle a los datos en vuestro idioma. Y lo de siempre: la respuesta hay que comprobarla.
 
