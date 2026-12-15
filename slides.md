@@ -614,6 +614,39 @@ Mensaje: vosotros podéis hacer lo mismo con lo que os interese: vuestro cultivo
 -->
 
 ---
+title: Demo 1 · Plan B (capturas)
+clicks: 3
+---
+
+<section class="folio planb">
+  <div>② En tus manos · Si no hay demo en directo</div>
+  <div class="escenario">
+    <figure :class="{on: $clicks===0}"><img src="/notebook1.png" alt="Cuaderno vacío de Gemini Notebook: fuentes a la izquierda, chat en el centro y Studio a la derecha" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===1}"><img src="/notebook2.png" alt="Búsqueda de fuentes en la web con Deep Research sobre ayudas y subvenciones" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===2}"><img src="/notebook3.png" alt="Respuesta en el cuaderno «Inteligencia Artificial y Agricultura en Almería» con citas numeradas a las fuentes" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===3}"><img src="/notebook4.png" alt="Cuaderno «GeoAI» con vídeos y un PDF como fuentes, respondiendo qué casos de uso agroalimentarios aparecen" @dblclick="$event.target.requestFullscreen()" /></figure>
+  </div>
+  <ol class="pasos">
+    <li :class="{on: $clicks===0}"><b>1</b>Un cuaderno: fuentes, preguntas y resultados</li>
+    <li :class="{on: $clicks===1}"><b>2</b>Busca fuentes en la web por ti</li>
+    <li :class="{on: $clicks===2}"><b>3</b>Responde citando cada fuente</li>
+    <li :class="{on: $clicks===3}"><b>4</b>O con tus documentos y vídeos</li>
+  </ol>
+</section>
+
+<!--
+Plan B: si no hay ordenador propio o conexión, estas capturas sustituyen la demo en directo. Si la demo ha funcionado, salta esta diapositiva. Doble clic en una captura: pantalla completa (Esc para volver).
+
+Un cuaderno vacío. A la izquierda, las fuentes; en el centro, el chat; a la derecha, «Studio», que genera resúmenes en audio o vídeo, mapas mentales, cuestionarios o infografías a partir de esas fuentes.
+
+[click] Si no tienes fuentes, puedes pedirle que las busque. Aquí, con «Deep Research», le pido ayudas y subvenciones para un tipo de empresa, sector y ubicación, priorizando fuentes oficiales. Las fuentes que encuentra se añaden al cuaderno y puedes revisar cuáles quedarse.
+
+[click] Este es el cuaderno con el que preparé esta charla: noticias, vídeos y webs sobre IA y agricultura en Almería. Lo importante son los numeritos: cada afirmación lleva su cita. Pinchas y ves el párrafo exacto de la fuente. Y hay que pincharlos: la cita no garantiza que la interpretación sea correcta.
+
+[click] Y con tus propios documentos: aquí, un libro y tres vídeos sobre GeoAI. Le pregunto qué casos de uso relacionados con el agro aparecen. Responde sobre esas fuentes, no sobre internet en general. Con vídeos de YouTube funciona igual: no tienes que verte una hora de charla para saber si te interesa.
+-->
+
+---
 title: Skills
 clicks: 3
 ---
