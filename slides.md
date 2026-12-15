@@ -167,7 +167,7 @@ Anuncia el cierre: «Al final de la charla volveré a esta idea».
 
 ---
 title: Sobre mí
-clicks: 9
+clicks: 8
 ---
 
 <section class="folio sobremi">
@@ -178,11 +178,10 @@ clicks: 9
     <ol class="ruta" v-click="1">
       <li>Informático</li><li>Autónomo</li><li>Startups</li><li>Pymes</li><li>Esri</li>
     </ol>
-    <p class="nota" v-click="5">Sobre Esri: producimos software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar datos geolocalizados<br>5.500 empleados · Más de 100 países</p>
+    <p class="nota" v-click="5">Sobre Esri: producimos software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar <strong style="color:#0066c5">datos geolocalizados</strong><br>5.500 empleados · Más de 100 países</p>
     <article v-click="6"><strong>IA generativa</strong><span>Uso intensivo desde 2023 · formo a compañeros en Esri · charlas en España y fuera</span></article>
     <article v-click="7"><strong>Agritech y datos</strong><span>Como responsable de innovación en Esri España, colaboré con empresas del sector como Hispatec, oSIGris o ASAJA · 3 años profesor del máster de Big Data de la EOI (Madrid)</span></article>
     <article v-click="8"><strong>Vuestro terreno</strong><span>El sector agroalimentario. No soy especialista en agro: en eso me dais mil vueltas.</span></article>
-    <footer v-click="9">rauljimenez.info</footer>
   </div>
 </section>
 
@@ -207,8 +206,6 @@ Y durante tres años fui profesor del máster de Big Data de la EOI, la escuela 
 
 [click] Pero no soy agrónomo. Vosotros conocéis el sector mucho mejor que yo. Me encantaría que esta charla sirviera para combinar lo que sabemos cada uno. Voy a centrarme en lo que conozco bien y que importa mucho en un sector tan ligado al territorio: los datos y, sobre todo, los datos geográficos.
 
-[click] Si queréis saber más de mí, aquí está mi web.
-
 Fuentes Esri · ficha oficial («hundreds of thousands of organizations», 5.500 empleados): https://www.esri.com/en-us/about/media-relations/fact-sheet · más de 100 países (nota de prensa de 2022): https://esri.com/about/newsroom/?p=487942 · mapa de Johns Hopkins hecho con ArcGIS: https://coronavirus.jhu.edu/map-faq y https://www.esri.com/about/newsroom/arcuser/johns-hopkins-covid-19-dashboard
 -->
 
@@ -217,7 +214,7 @@ title: Qué vamos a ver
 ---
 
 <section class="folio pilares">
-  <div>Qué vamos a ver</div>
+  <div>AGENDA</div>
   <ol>
     <li><i class="i-ph-person-arms-spread" aria-hidden="true"></i><strong>Capacidades</strong><span>¿Qué sabe hacer la IA?<br>¿Y tú con ella?</span></li>
     <li><i class="i-ph-database" aria-hidden="true"></i><strong>Datos</strong><span>¿Qué tengo? ¿Qué hay disponible?</span></li>
