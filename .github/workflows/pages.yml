@@ -1,4 +1,4 @@
-name: Deploy presentations to GitHub Pages
+name: Publish presentations to gh-pages
 
 on:
   push:
@@ -6,9 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: pages
@@ -29,25 +27,11 @@ jobs:
         run: |
           npm ci
           npx slidev build --base /presentations/2026-almeria-ia-agroalimentacion/ --out ../_site/2026-almeria-ia-agroalimentacion
-      - name: Index page
-        run: |
-          cat > _site/index.html <<'HTML'
-          <!DOCTYPE html>
-          <html lang="es"><head><meta charset="utf-8"><title>Presentaciones</title></head>
-          <body><h1>Presentaciones</h1><ul>
-          <li><a href="2026-almeria-ia-agroalimentacion/">IA aplicada a la agroalimentación (Almería, 2026)</a></li>
-          </ul></body></html>
-          HTML
-      - uses: actions/upload-pages-artifact@v3
+      - name: Publish to gh-pages (keeps other presentations)
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          path: _site
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: _site/2026-almeria-ia-agroalimentacion
+          destination_dir: 2026-almeria-ia-agroalimentacion
+          keep_files: true
