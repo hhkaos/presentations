@@ -29,7 +29,6 @@ Ten el dado de gomaespuma a la vista, encima del atril.
 
 ---
 title: ¿Quién ha usado IA esta semana?
-clicks: 1
 ---
 
 <section class="folio prompt">
@@ -128,9 +127,9 @@ clicks: 1
 ---
 
 <section class="folio prompt">
-  <div>Y no solo los titulares</div>
+
   <h1>¿Habéis pillado a ChatGPT<br>equivocándose sobre algo<br>que domináis?</h1>
-  <p v-click="1">Si no sabes del tema... todo suena bien.</p>
+  <p v-click="1">Pero cuando no sabemos del tema todo suena bien, ¿verdad?</p>
 </section>
 
 <!--
@@ -146,7 +145,7 @@ clicks: 2
 
 <section class="folio prompt ecuacion">
   <div>Mi consejo</div>
-  <h1>Para que no nos la cuelen:</h1>
+  <h1>Para que no nos la cuelen</h1>
   <ol class="acciones">
     <li v-click="1"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Formación</strong><span>Lo básico de la IA,<br>no solo de la generativa:<br>posibilidades, límites y riesgos</span></li>
     <li v-click="2"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Rodearse de profesionales</strong><span>Con formación y experiencia<br> en IA y en cualquier otra área</span></li>
