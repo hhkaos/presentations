@@ -681,6 +681,57 @@ ChatGPT skills · https://help.openai.com/articles/20001256
 -->
 
 ---
+title: Skills · Plan B (capturas)
+clicks: 7
+---
+
+<section class="folio planb ocho">
+  <div>② En tus manos · Ejemplo: Skills/Habilidades</div>
+  <div class="escenario">
+    <figure :class="{on: $clicks===0}"><img src="/capturas/gemini-skill-1.jpg" alt="Pantalla de inicio de Gemini" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===1}"><img src="/capturas/gemini-skill-2.jpg" alt="Sección Skills de Gemini con el menú Crear abierto" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===2}"><img src="/capturas/gemini-skill-3.jpg" alt="Formulario de la skill resumen-de-convocatorias con nombre, descripción e instrucciones" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===3}"><img src="/capturas/gemini-skill-4.jpg" alt="Skill resumen-de-convocatorias instalada, con el menú Usar ahora" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===4}"><img src="/capturas/gemini-skill-5.jpg" alt="Petición con dos PDF adjuntos que llama a la skill resumen-de-convocatorias" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===5}"><img src="/capturas/gemini-skill-6.jpg" alt="Respuesta de Gemini empezando por los plazos de presentación de las dos convocatorias" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===6}"><img src="/capturas/gemini-skill-7.jpg" alt="Respuesta de Gemini explicando qué convocatoria encaja mejor y por qué, citando páginas" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===7}"><img src="/capturas/gemini-skill-8.jpg" alt="Comparativa de requisitos uno a uno con marcas de cumple y la página de cada dato" @dblclick="$event.target.requestFullscreen()" /></figure>
+  </div>
+  <ol class="pasos">
+    <li :class="{on: $clicks===0}"><b>1</b>Gemini, desde cero</li>
+    <li :class="{on: $clicks===1}"><b>2</b>Personalizar → Skills → Crear</li>
+    <li :class="{on: $clicks===2}"><b>3</b>Nombre, descripción e instrucciones</li>
+    <li :class="{on: $clicks===3}"><b>4</b>La skill, instalada</li>
+    <li :class="{on: $clicks===4}"><b>5</b>Dos convocatorias y una petición</li>
+    <li :class="{on: $clicks===5}"><b>6</b>Los plazos, primero</li>
+    <li :class="{on: $clicks===6}"><b>7</b>Cuál encaja y por qué</li>
+    <li :class="{on: $clicks===7}"><b>8</b>Requisito a requisito, con su página</li>
+  </ol>
+</section>
+
+<!--
+Plan B: si no hay conexión, estas capturas sustituyen la demo en directo. Si la demo ha funcionado, salta esta diapositiva. Doble clic en una captura: pantalla completa (Esc para volver). Los PDF de la demo están en demo-convocatorias/.
+
+Gemini, la versión gratuita. Vamos a crear la receta de la diapositiva anterior.
+
+[click] En «Personalizar» (Customize) → «Skills» → «Crear». Se puede crear a mano, pedirle a Gemini que te ayude a escribirla o subir una ya hecha. Ojo: lo que antes eran «Gems» ahora son skills.
+
+[click] Tres campos: nombre, descripción (cuándo usarla) e instrucciones. Fijaos en las instrucciones: quiénes somos, qué mirar primero, en qué orden resumir y qué no dar por hecho. Es la receta. Los datos de «quiénes somos» son inventados: cada uno pondría los suyos.
+
+[click] Ya está instalada. Se puede usar, editar, compartir con el equipo o descargar.
+
+[click] Ahora la uso: adjunto dos convocatorias reales de 2026 (las ayudas agroalimentarias de la Junta y Pyme Digital de la Cámara de Almería) y escribo «@resumen-de-convocatorias, compara estas dos y dime cuál nos encaja mejor. Pon los plazos al principio».
+
+[click] Empieza por los plazos, como le pedí. Y fijaos: en la de la Junta dice que no aparece en el texto la fecha exacta. No se la inventa: es la regla de «no dar por hecho». (Y es verdad: el plazo depende de la publicación del extracto, que va aparte, y además se amplió en febrero. Las dos están ya cerradas.)
+
+[click] Cuál encaja y por qué, con el artículo y la página de cada dato. Por ejemplo, que Pyme Digital excluye la producción primaria agrícola y exige una facturación mínima.
+
+[click] Y los requisitos, uno a uno contra los nuestros, con su página. Esto me ha llevado un minuto; leerse 65 + 18 páginas, una mañana. Pero la última palabra la tiene el texto oficial: la IA resume, una persona lo comprueba.
+
+Capturas recortadas para no mostrar el historial ni datos personales.
+-->
+
+---
 title: Bloque 2 · Datos
 ---
 

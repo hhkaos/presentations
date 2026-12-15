@@ -27,3 +27,4 @@ Las imágenes de `public/ilustraciones/` (pulverizador.svg, paletizado.svg) son 
 | mapa-datos-abiertos.jpg | Captura propia del mapa web «Datos abiertos para el agro en Almería» | Capa: nitratos en aguas subterráneas 2024, MITECO (CC BY 4.0) · Fondo: Esri World Imagery |
 | el-ejido-2014-2026.mp4, el-ejido-2026.jpg | Animación propia de ortofotos de El Ejido (2014–2026) y su último fotograma | Esri, World Imagery Wayback · https://livingatlas.arcgis.com/wayback/ |
 | gasolineras-chat.mp4 | Copia local, sin audio, del vídeo propio «Buscador de gasolineras de España» (para que funcione sin internet) | Raúl Jiménez · https://www.youtube.com/watch?v=xode5ITR2XQ |
+| gemini-skill-1.jpg … gemini-skill-8.jpg | Capturas propias de Gemini creando y usando la skill «resumen-de-convocatorias», recortadas para quitar la barra lateral | Google Gemini |

@@ -447,3 +447,6 @@
 .planb .pasos li b {flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e3e3e6;color:#64646a;font-size:12px}
 .slidev-layout .planb .pasos li.on {color:#161617;border-color:#0066c5}
 .planb .pasos li.on b {background:#0066c5;color:white}
+.planb.ocho .pasos {grid-template-columns:repeat(8,1fr);gap:8px}
+.slidev-layout .planb.ocho .pasos li {font-size:12px;gap:6px}
+.planb.ocho .pasos li b {width:20px;height:20px;font-size:11px}
