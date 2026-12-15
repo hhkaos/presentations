@@ -619,7 +619,7 @@ clicks: 3
 ---
 
 <section class="folio planb">
-  <div>② En tus manos · Si no hay demo en directo</div>
+  <div>② En tus manos · Ejemplo: Investigar con IA</div>
   <div class="escenario">
     <figure :class="{on: $clicks===0}"><img src="/notebook1.png" alt="Cuaderno vacío de Gemini Notebook: fuentes a la izquierda, chat en el centro y Studio a la derecha" @dblclick="$event.target.requestFullscreen()" /></figure>
     <figure :class="{on: $clicks===1}"><img src="/notebook2.png" alt="Búsqueda de fuentes en la web con Deep Research sobre ayudas y subvenciones" @dblclick="$event.target.requestFullscreen()" /></figure>
