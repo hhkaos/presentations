@@ -254,7 +254,6 @@ clicks: 6
 
 <section class="folio imita">
   <header>
-    <div>Bloque 1 · Capacidades</div>
     <h1>Con la IA imitamos capacidades humanas<span v-click="6"><br>… o las potenciamos.</span></h1>
   </header>
   <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
@@ -291,7 +290,6 @@ clicks: 4
 ---
 
 <section class="folio prompt caminos">
-  <div>Bloque 1 · Capacidades</div>
   <h1 style="font-size:3.2rem">Esto no es un catálogo exhaustivo.<br><span v-click="1">Os traigo un mapa</span> <span v-click="2">(mental)</span></h1>
   <ol>
     <li v-click="3"><b>①</b><strong>En el sector</strong><span>Productos y proyectos que ya existen</span></li>
@@ -674,7 +672,6 @@ clicks: 3
 ---
 
 <section class="folio verbos">
-  <div>Bloque 2 · Datos</div>
   <h1 style="font-size:4rem">¿Qué tienen en común con la IA?</h1>
   <ul class="razones">
     <li v-click="1">Basura entra, basura sale.</li>
@@ -702,7 +699,6 @@ title: ¿Qué datos generáis?
 ---
 
 <section class="folio prompt">
-  <div>Bloque 2 · Datos</div>
   <h1 style="font-size:4rem">Se generan ingentes cantidades<br>datos a diario... ¿no?</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
@@ -721,7 +717,6 @@ clicks: 1
 ---
 
 <section class="folio formas">
-  <div>Bloque 2 · Datos</div>
   <h1>Los datos tienen muchas formas</h1>
   <ul>
     <li><i class="i-ph-table" aria-hidden="true"></i>Tablas<small>Pedidos, costes, pesadas</small></li>
@@ -745,7 +740,6 @@ clicks: 4
 ---
 
 <section class="folio local fuentes">
-  <div>Bloque 2 · Datos</div>
   <h1>Fuentes de datos</h1>
   <article v-click="1"><strong>Propios</strong><span>Pedidos, partes, sensores, fotos del móvil<small>¿Qué generáis cada día que no os da tiempo a aprovechar?</small></span></article>
   <article v-click="2"><strong>Públicos</strong><span>Catastro, SIGPAC, AEMET, IFAPA, INE, Copernicus…<small>¿Cuáles os servirían y aún no conocéis?</small></span></article>
@@ -789,7 +783,7 @@ clicks: 2
 ---
 
 <section class="folio geotabs">
-  <div>Bloque 3 · GeoAI · Inteligencia artificial aplicada a datos y mapas geo</div>
+  <div>Inteligencia artificial aplicada a datos y mapas geográficos</div>
   <ul class="pestanas"><li :class="{on: $clicks===0}"><i class="i-ph-arrows-left-right" aria-hidden="true"></i>Detectar cambios</li><li :class="{on: $clicks===1}"><i class="i-ph-chat-circle-text" aria-hidden="true"></i>Preguntar a un mapa</li><li :class="{on: $clicks===2}"><i class="i-ph-gas-pump" aria-hidden="true"></i>Buscador de gasolineras</li></ul>
   <div class="pantalla">
     <div :class="{on: $clicks===0}"><video v-if="$clicks===0" src="/capturas/esri-geoai-cambios.mp4" autoplay loop muted playsinline controls title="Doble clic: pantalla completa" @dblclick="$event.target.requestFullscreen()"></video><p><strong>Antes y después: identificar qué ha cambiado</strong><span>Imágenes de radar de un glaciar · Podrían ser las canteras de Macael ;P</span></p></div>
@@ -825,7 +819,7 @@ clicks: 1
 
 <section class="folio recurso">
   <div class="texto">
-    <div>Bloque 3 · Recurso</div>
+    <div>Recurso</div>
     <h1>Algunos datos<br>Por si queréis jugar.</h1>
     <p class="sub">Un mapa con datos públicos de Almería, gratis y sin registrarse.</p>
     <ul>
@@ -877,7 +871,6 @@ title: ¿Qué os frena?
 ---
 
 <section class="folio prompt">
-  <div>Bloque 4 · Criterio</div>
   <h1>¿Hay algo que os<br>frene u os inquiete<br>a la hora de usar IA?</h1>
   <i class="dado i-ph-dice-five" aria-hidden="true"></i>
 </section>
@@ -894,7 +887,6 @@ clicks: 4
 ---
 
 <section class="folio formas precauciones">
-  <div>Bloque 4 · Criterio</div>
   <h1>Experimentar con cabeza</h1>
   <ul>
     <li v-click="1"><i class="i-ph-lock-key" aria-hidden="true"></i>Privacidad<small>Mucho cuidado con dónde envías los datos personales, y/o sensibles</small></li>
