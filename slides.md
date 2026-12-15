@@ -618,7 +618,7 @@ title: Skills
 clicks: 3
 ---
 
-<section class="folio prompt local">
+<section class="folio prompt local skills">
   <div>② En tus manos · Consejo práctico · Ejemplo: Skills/Habilidades</div>
   <h1 style="font-size:3rem">¿Una tarea que se repite frecuentemente?<br>Escribe tu receta una vez.</h1>
   <article v-click="1"><strong>Ejemplo</strong><span>Resumir una convocatoria de ayudas con tu lista de requisitos.</span></article>
@@ -943,7 +943,7 @@ title: Vuelta al ruido
 
 <section class="folio prompt criterio">
   <div>Volviendo al principio</div>
-  <h1>Ninguna IA sustituye<br>a las personas<br>en las que confías.</h1>
+  <h1>Ninguna IA debe sustituir<br>a las personas<br>en las que confías.</h1>
 </section>
 
 <!--
