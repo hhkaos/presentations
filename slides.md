@@ -33,7 +33,7 @@ clicks: 1
 ---
 
 <section class="folio prompt">
-  <h1>¿Quién ha usado un asistente<br>de IA esta semana?</h1>
+  <h1>¿Quién usó ChatGPT u otro<br>asistente de IA ayer?</h1>
   <div>A mano alzada 🙋</div>
 </section>
 
@@ -149,7 +149,7 @@ clicks: 2
   <h1>Para que no nos la cuelen:</h1>
   <ol class="acciones">
     <li v-click="1"><i class="i-ph-book-open-text" aria-hidden="true"></i><strong>Formación</strong><span>Lo básico de la IA,<br>no solo de la generativa:<br>posibilidades, límites y riesgos</span></li>
-    <li v-click="2"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Rodearse de profesionales</strong><span>Con experiencia en IA<br>y en cualquier otra área</span></li>
+    <li v-click="2"><i class="i-ph-handshake" aria-hidden="true"></i><strong>Rodearse de profesionales</strong><span>Con formación y experiencia<br> en IA y en cualquier otra área</span></li>
   </ol>
 </section>
 
@@ -167,22 +167,22 @@ Anuncia el cierre: «Al final de la charla volveré a esta idea».
 
 ---
 title: Sobre mí
-clicks: 6
+clicks: 9
 ---
 
 <section class="folio sobremi">
   <figure class="foto" role="img" aria-label="Raúl Jiménez dando una charla"></figure>
   <div class="texto">
     <div>Mi experiencia <small style="font-size:0.9rem; color:#aaa;margin-left:.5rem;">| Últimos 12 años</small></div>
-    <h1>Tech, datos, mapas e IA</h1>
+<h1>Tech<span v-click="2">, datos</span><span v-click="3">, mapas</span><span v-click="4"> e IA</span></h1>
     <ol class="ruta" v-click="1">
       <li>Informático</li><li>Autónomo</li><li>Startups</li><li>Pymes</li><li>Esri</li>
     </ol>
-    <p class="nota" v-click="2">Sobre Esri: producimos software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar datos geolocalizados<br>5.500 empleados · Más de 100 países</p>
-    <article v-click="3"><strong>IA generativa</strong><span>Uso intensivo desde 2023 · formo a compañeros en Esri · charlas en España y fuera</span></article>
-    <article v-click="4"><strong>Agritech y datos</strong><span>Como responsable de innovación en Esri España, colaboré con empresas del sector como Hispatec, oSIGris o ASAJA · 3 años profesor del máster de Big Data de la EOI (Madrid)</span></article>
-    <article v-click="5"><strong>Vuestro terreno</strong><span>El sector agroalimentario. No soy especialista en agro: en eso me dais mil vueltas.</span></article>
-    <footer v-click="6">rauljimenez.info</footer>
+    <p class="nota" v-click="5">Sobre Esri: producimos software que usan cientos de miles de organizaciones para almacenar, procesar, analizar y visualizar datos geolocalizados<br>5.500 empleados · Más de 100 países</p>
+    <article v-click="6"><strong>IA generativa</strong><span>Uso intensivo desde 2023 · formo a compañeros en Esri · charlas en España y fuera</span></article>
+    <article v-click="7"><strong>Agritech y datos</strong><span>Como responsable de innovación en Esri España, colaboré con empresas del sector como Hispatec, oSIGris o ASAJA · 3 años profesor del máster de Big Data de la EOI (Madrid)</span></article>
+    <article v-click="8"><strong>Vuestro terreno</strong><span>El sector agroalimentario. No soy especialista en agro: en eso me dais mil vueltas.</span></article>
+    <footer v-click="9">rauljimenez.info</footer>
   </div>
 </section>
 
@@ -190,6 +190,12 @@ clicks: 6
 1 min · Vivo aquí, en Almería, aunque trabajo en remoto para Estados Unidos.
 
 [click] He tocado todos los palos: soy ingeniero informático, he trabajado como autónomo, en startups y dirigiendo equipos en pymes, así que conozco vuestra realidad desde dentro. Hoy trabajo en Esri. También hice un MBA, porque me interesa la tecnología cuando resuelve problemas de negocio.
+
+[click] Datos: llevo toda la carrera trabajando con ellos.
+
+[click] Mapas: datos con ubicación, lo mío desde que entré en Esri.
+
+[click] E IA.
 
 [click] Esri hace software para trabajar con datos geográficos. Gancho: «¿Os acordáis del mapa del COVID de la Universidad Johns Hopkins, el que veíamos todos en 2020? Se hizo con nuestro software». Usaré herramientas de Esri porque las conozco bien, pero también datos públicos y herramientas de otras empresas. Esto no es una presentación comercial.
 
