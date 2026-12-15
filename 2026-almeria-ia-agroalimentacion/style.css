@@ -51,23 +51,30 @@
 /* Dado: marca de pregunta abierta */
 .folio .dado {position:absolute;right:62px;bottom:52px;width:64px;height:64px;color:#99ccff;opacity:.85}
 
-/* Muro de titulares */
-.ruido {justify-content:flex-start;padding:40px 70px;background:#f3f3f1}
-.ruido > div {margin-bottom:14px}
-.ruido .leyenda {display:flex;gap:22px;margin-bottom:20px;font-size:17px;font-weight:600;letter-spacing:-.01em}
-.ruido .leyenda span {display:flex;align-items:center;gap:8px;opacity:.25;transition:opacity .4s}
-.ruido .leyenda span.on {opacity:1}
-.ruido .leyenda span::before {content:'';width:14px;height:14px;border-radius:3px;background:var(--c)}
-.ruido ul {list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 24px}
-.ruido li {margin:0;padding:11px 16px;background:white;border-left:6px solid var(--c);font:600 17px/1.24 Georgia,'Times New Roman',serif;letter-spacing:-.01em;box-shadow:0 2px 10px #0001}
-.ruido li small {display:block;margin-top:5px;font:500 13px/1.2 'DM Sans Variable',sans-serif;color:#707076;letter-spacing:0}
-.ruido .apo {--c:#c62828}
-.ruido .emp {--c:#ef6c00}
-.ruido .uto {--c:#2e7d32}
-.ruido .agr {--c:#1565c0}
-.ruido li:nth-child(odd) {transform:rotate(-.5deg)}
-.ruido li:nth-child(even) {transform:rotate(.4deg)}
-.ruido .sello {position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;background:#080809e8;color:white;font-size:62px}
+/* Muro de titulares: espectro de emociones */
+.ruido {justify-content:flex-start;padding:26px 46px;background:#f3f3f1;--cols:1fr 1fr 92px 1fr 1fr}
+.ruido > div {margin-bottom:6px}
+.ruido .c1 {--c:#c62828} .ruido .c2 {--c:#ef6c00} .ruido .c3 {--c:#c9a400} .ruido .c4 {--c:#2e7d32}
+.ruido p.pregunta {position:absolute;right:46px;top:18px;margin:0;font-size:26px;color:#0066c5}
+.ruido .espectro {position:relative;display:grid;grid-template-columns:var(--cols);column-gap:12px;margin-bottom:12px;padding-bottom:10px;font-size:17px;font-weight:650;letter-spacing:-.01em}
+.ruido .espectro span {text-align:center;color:var(--c);opacity:.2;transition:opacity .4s}
+.ruido .espectro span.on {opacity:1}
+.ruido .espectro .barra {position:absolute;left:0;right:0;bottom:0;height:6px;border-radius:3px;background:linear-gradient(90deg,#c62828,#ef6c00 30%,#bbb 47%,#bbb 53%,#c9a400 70%,#2e7d32)}
+.ruido ul {position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:var(--cols);grid-auto-flow:column;grid-template-rows:1fr 1fr;gap:12px;flex:1}
+.ruido li {position:relative;margin:0;padding:9px 11px 14px;background:white;border-top:6px solid var(--c);font:600 14.5px/1.22 Georgia,'Times New Roman',serif;letter-spacing:-.01em;box-shadow:0 2px 10px #0001;transition:opacity .4s}
+.ruido li.c1 {grid-column:1} .ruido li.c2 {grid-column:2} .ruido li.c3 {grid-column:4} .ruido li.c4 {grid-column:5}
+.ruido li em {display:block;margin-top:6px;font:italic 600 12px/1.25 'DM Sans Variable',sans-serif;color:#0066c5;letter-spacing:0}
+.ruido li small {display:block;margin-top:5px;font:500 11.5px/1.2 'DM Sans Variable',sans-serif;color:#707076;letter-spacing:0}
+.ruido li::after {content:attr(data-sello);position:absolute;right:8px;bottom:-10px;padding:3px 7px;border:2px solid #b26a00;border-radius:4px;background:#fff8e8;color:#b26a00;font:700 11px/1 'DM Sans Variable',sans-serif;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;transform:rotate(-3deg) scale(.6);opacity:0;transition:all .35s}
+.ruido li[data-tipo=hecho]::after {border-color:#1f8a4c;background:#eaf7ef;color:#1f8a4c}
+.ruido.sellado li::after {opacity:1;transform:rotate(-3deg) scale(1)}
+.ruido .espectro .c0:not(.on) {opacity:0}
+.ruido .espectro .c0 {--c:#0066c5;white-space:nowrap;font-size:15px;margin:0 -40px}
+.ruido .banda {grid-column:3;grid-row:1 / span 2;justify-self:center;width:8px;border-radius:4px;background:#0066c5}
+.ruido .criterio-card {position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);padding:28px 56px 32px;border-radius:14px;background:#0066c5;color:white;box-shadow:0 12px 40px #0004;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;white-space:nowrap;z-index:2}
+.ruido .criterio-card strong {font-size:48px;letter-spacing:-.05em;margin-bottom:8px}
+.ruido .criterio-card span {font-size:28px;font-weight:550;letter-spacing:-.03em}
+.ruido.centro li {opacity:.3}
 
 /* Criterio */
 .criterio article {display:grid;grid-template-columns:48px 330px auto;align-items:center;border-top:1px solid #fff3;padding-top:16px;margin-top:24px;font-size:26px}
@@ -75,17 +82,19 @@
 .criterio article span {color:#ccc}
 
 /* Quién soy */
-.quien article {grid-template-columns:170px auto}
+.quien article {grid-template-columns:210px auto;margin-top:16px;padding-top:12px;font-size:26px}
+.quien h1 {font-size:54px}
+.quien small {font-size:17px}
 
 /* Pilares */
-.pilares ol {display:grid;grid-template-columns:repeat(3,1fr);gap:26px;list-style:none;margin:30px 0 0;padding:0}
-.pilares li {margin:0;padding:34px 26px 30px;border-top:6px solid #0066c5;background:#f4f7fb;transition:opacity .4s}
+.pilares ol {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none;margin:30px 0 0;padding:0}
+.pilares li {margin:0;padding:34px 22px 30px;border-top:6px solid #0066c5;background:#f4f7fb;transition:opacity .4s}
 .pilares li i {display:block;width:52px;height:52px;color:#0066c5;margin-bottom:18px}
 .pilares li {line-height:1.2}
-.pilares li strong {display:block;font-size:40px;font-weight:650;letter-spacing:-.05em}
+.pilares li strong {display:block;font-size:29px;font-weight:650;letter-spacing:-.05em}
 .pilares li span {display:block;margin-top:10px;font-size:21px;color:#56565c;letter-spacing:-.02em}
 .pilares[class*=activo] li {opacity:.25}
-.pilares.activo-1 li:nth-child(1),.pilares.activo-2 li:nth-child(2),.pilares.activo-3 li:nth-child(3) {opacity:1;background:#e6f0fa}
+.pilares.activo-1 li:nth-child(1),.pilares.activo-2 li:nth-child(2),.pilares.activo-3 li:nth-child(3),.pilares.activo-4 li:nth-child(4) {opacity:1;background:#e6f0fa}
 
 /* Formas del dato / precauciones */
 .formas h1 {font-size:57px}
@@ -115,3 +124,296 @@
 .final p {color:white;font-size:26px;margin-top:26px;font-weight:500}
 .final footer {font-size:24px}
 .final footer span {font-size:24px;color:#99ccff}
+
+/* Ecuación: formación + personas = criterio */
+.ecuacion h1 {font-size:62px}
+.ecuacion ol {display:flex;align-items:flex-start;justify-content:space-between;list-style:none;margin:34px 0 0;padding:0}
+.ecuacion p {margin-top:16px;font-size:26px}
+.slidev-layout .ecuacion p {max-width:none}
+.slidev-layout .ecuacion p.duda {color:#ddd;font-size:26px;margin-top:22px}
+.slidev-layout .ecuacion p.duda + p {margin-top:10px}
+.ecuacion {justify-content:center}
+.ecuacion > div {margin-bottom:20px}
+.ecuacion li {display:flex;flex-direction:column;align-items:center;text-align:center;margin:0;width:300px}
+.ecuacion li i {width:72px;height:72px;color:#99ccff;margin-bottom:14px}
+.ecuacion li strong {color:white;font-size:30px;font-weight:650;letter-spacing:-.04em;line-height:1.1}
+.ecuacion li span {margin-top:8px;font-size:18px;color:#aaaab1;letter-spacing:-.02em;line-height:1.25}
+.ecuacion li.op {width:auto;font-size:56px;font-weight:300;color:#666;margin-top:8px}
+.ecuacion li.res i {color:#4da3ff}
+.ecuacion li.res strong {font-size:44px;color:#4da3ff}
+.ecuacion ol.acciones {justify-content:flex-start;gap:90px;margin-top:64px}
+.ecuacion ol.acciones li {flex-direction:row;align-items:flex-start;text-align:left;width:440px;gap:22px}
+.ecuacion ol.acciones li i {flex:none;width:64px;height:64px;margin:0}
+.ecuacion ol.acciones li strong {display:block;font-size:34px;line-height:1.05}
+.ecuacion ol.acciones li span {display:block;font-size:21px;margin-top:6px;line-height:1.3}
+.ecuacion ol.acciones li > strong, .ecuacion ol.acciones li > span {grid-column:2}
+.ecuacion ol.acciones li {display:grid;grid-template-columns:64px 1fr;grid-template-rows:auto auto;align-content:start;align-items:start;column-gap:22px;row-gap:0}
+.ecuacion ol.acciones li i {grid-row:1 / span 2}
+
+/* Sobre mí */
+.sobremi {display:grid;grid-template-columns:290px 1fr;gap:44px;align-items:stretch;padding:44px 56px}
+.sobremi .foto {margin:0;border-radius:14px;background:#111 url('/sobre-mi.jpg') 55% center/cover no-repeat}
+.sobremi .texto {display:flex;flex-direction:column;justify-content:center}
+.sobremi .texto > div {color:#64646a;margin-bottom:10px}
+.sobremi h1 {font-size:44px;white-space:nowrap}
+.sobremi ol.ruta {display:flex;flex-wrap:wrap;gap:2px 4px;list-style:none;margin:22px 0 0;padding:0;line-height:1.5}
+.sobremi ol.ruta li {margin:0;padding:0;font-size:17px;line-height:1.5;font-weight:600;letter-spacing:-.01em;color:#0066c5}
+.sobremi ol.ruta li:not(:last-child)::after {content:' →';color:#9aa3ad;font-weight:400;margin-left:4px}
+.sobremi ol.ruta li:last-child {color:#161617}
+.slidev-layout .sobremi p.nota {margin-top:6px;font-size:15px;color:#64646a;font-weight:500;line-height:1.3}
+.sobremi article {display:grid;grid-template-columns:150px auto;align-items:baseline;border-top:1px solid #8884;padding-top:9px;margin-top:12px;font-size:18px;line-height:1.3}
+.sobremi article strong {color:#0066c5;font-weight:650}
+.sobremi footer {margin-top:18px;font-size:15px;color:#0066c5;font-weight:600}
+.razones li {color:#161617;font-size:42px}
+.razones li:last-child {color:#0066c5}
+.razones li:nth-last-child(2) {color:#161617}
+.slidev-layout .verbos .razones {margin:28px 0 0;padding:0}
+
+/* Demo 1: usos posibles */
+.slidev-layout .demo .usos-intro {margin:16px 0 0;font-size:18px;color:#64646a;font-weight:500}
+.demo .usos {list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.slidev-layout .demo .usos li {margin:0;padding:12px 18px;background:#f2f6fb;border-top:4px solid #0066c5;display:grid;grid-template-columns:34px 1fr;column-gap:12px;align-items:start}
+.demo .usos i {font-size:30px;color:#0066c5;grid-row:span 2}
+.demo .usos strong {color:#161617;font-size:21px;font-weight:650;line-height:1.2}
+.demo .usos span {font-size:16px;color:#4a4a50;line-height:1.3;margin-top:4px}
+
+/* Bloque 1: cuerpo y capacidades */
+.cuerpo h1 {font-size:34px;margin:2px 0 10px}
+.cuerpo ol {list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.slidev-layout .cuerpo ol li {margin:0;display:grid;grid-template-columns:1fr 168px 1fr;align-items:center;gap:14px}
+.cuerpo li b {display:flex;flex-direction:row;align-items:center;justify-content:center;gap:8px;font-size:18px;font-weight:650;color:#0066c5}
+.cuerpo li b i {font-size:30px}
+.slidev-layout .cuerpo li p {margin:0;display:flex;gap:8px;max-width:none}
+.cuerpo li p:first-child {justify-content:flex-end;text-align:right}
+.cuerpo li span {background:#f2f6fb;padding:6px 10px;font-size:14px;font-weight:600;line-height:1.2;color:#161617;border-radius:3px;position:relative}
+.cuerpo li span small {display:block;font-weight:400;color:#55555b;font-size:12px;margin-top:2px}
+.cuerpo li.apagado {opacity:.45}
+.cuerpo li.apagado span {background:none;border:1px dashed #a8a8ae}
+.cuerpo li.apagado b {color:#86868b}
+.cuerpo footer {margin-top:8px;font-size:16px;font-weight:600;color:#c2410c;display:flex;align-items:center;gap:6px;justify-content:center}
+.cuerpo.pines span.pin {background:#fff1e6;outline:2px solid #c2410c}
+.cuerpo.pines span.pin::after {content:"📍";position:absolute;top:-10px;right:-8px;font-size:14px}
+
+.razones li small {display:block;font-size:20px;font-weight:500;letter-spacing:-.01em;color:#64646a;margin:2px 0 8px}
+
+/* Bloque 1: la IA imita capacidades humanas */
+.imita {display:grid;grid-template-columns:200px 1fr;grid-template-rows:auto 1fr;column-gap:48px;row-gap:18px;padding:40px 70px 34px;justify-content:stretch}
+.imita header {grid-column:1 / -1}
+.imita header > div {color:#64646a;margin-bottom:6px}
+.imita h1 {font-size:36px;line-height:1.08}
+.imita figure {margin:0;height:100%;min-height:0;display:flex;align-items:center}
+.imita figure svg {height:100%;max-height:340px}
+.imita ol {list-style:none;margin:0;padding:0;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.slidev-layout .imita li {margin:0;display:grid;grid-template-columns:28px 1fr;column-gap:12px;align-items:center;padding:6px 14px;border-left:4px solid #c9d6e4;background:#f4f7fb;border-radius:4px;transition:border-color .3s,background .3s}
+.slidev-layout .imita li.activa {border-left-color:#0066c5;background:#e6f0fa}
+.imita li i {grid-row:1 / 3;font-size:26px;color:#0066c5}
+.imita li strong {font-size:20px;font-weight:650;line-height:1.2}
+.imita li span {color:#4a4a50;font-size:15px;line-height:1.3;letter-spacing:-.01em}
+.imita li span {transition:filter .5s,opacity .5s}
+.imita li.borrosa span {filter:blur(6px);opacity:.6}
+.imita li.borrosa i,.imita li.borrosa strong {opacity:.45}
+
+/* Bloque 1: una diapositiva por capacidad */
+.capacidad {display:grid;grid-template-columns:170px 1fr 380px;gap:36px;align-items:center}
+.capacidad figure {margin:0;height:340px}
+.capacidad h1 {display:flex;align-items:center;gap:14px;font-size:64px;margin:4px 0 18px;color:#0066c5}
+.capacidad h1 i {font-size:56px}
+.capacidad ul {list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.slidev-layout .capacidad li {margin:0;line-height:1.2}
+.capacidad li strong {display:block;font-size:25px;font-weight:650;letter-spacing:-.02em}
+.capacidad li small {display:block;font-size:16px;color:#64646a;margin-top:3px}
+.slidev-layout .capacidad p.aviso {margin:22px 0 0;max-width:none;font-size:22px;font-weight:600;color:#0066c5;border-left:4px solid #0066c5;padding-left:14px}
+.capacidad .medios {display:grid;gap:10px;align-content:center}
+.capacidad .medios img,.capacidad .medios video {width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;display:block}
+.capacidad footer {position:absolute;bottom:14px;left:65px;font-size:12px;color:#86868b}
+.capacidad:not(:has(.medios)) {grid-template-columns:220px 1fr}
+.capacidad:not(:has(.medios)) figure {height:400px}
+
+/* Bloque 3: GeoAI con dos imágenes */
+.geo2 {justify-content:flex-start;padding:35px 65px}
+.geo2 h1 {font-size:46px;margin:6px 0 16px}
+.geo2 figure {display:grid;grid-template-columns:1.55fr 1fr;gap:28px;margin:0;align-items:start}
+.geo2 figure > div {display:flex;flex-direction:column;gap:8px}
+.geo2 img.det {height:auto;object-fit:contain;border:none}
+.geo2 img {width:100%;height:330px;object-fit:cover;object-position:center 30%;border:1px solid #d2d2d7}
+.geo2 span {font-size:20px;font-weight:650}
+.geo2 span small {display:block;font-size:12px;font-weight:400;color:#64646a;margin-top:2px}
+
+/* Ajustes de las diapositivas de capacidades */
+.folio.imita > div.texto,.folio.capacidad > div.texto {color:#161617;margin-bottom:0}
+.imita .texto > div:first-child,.capacidad .texto > div:first-child {color:#64646a;margin-bottom:8px}
+.capacidad.con-medios {grid-template-columns:130px 1fr 400px;gap:30px}
+.capacidad.con-medios figure {height:280px}
+.capacidad.con-medios li strong {font-size:22px}
+.capacidad.con-medios li small {font-size:14px}
+.capacidad.con-medios ul {gap:11px}
+.capacidad.con-medios h1 {font-size:56px}
+
+/* Capacidad con un caso por clic a pantalla */
+.cap-medio {display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:stretch;padding:48px 56px 40px 70px}
+.folio.cap-medio > aside {display:flex;flex-direction:column;color:#161617;margin:0;min-height:0}
+.cap-medio aside > div {color:#64646a;margin-bottom:6px}
+.cap-medio h1 {display:flex;align-items:center;gap:10px;font-size:50px;color:#0066c5;margin:0 0 10px}
+.cap-medio h1 i {font-size:44px;flex-shrink:0}
+.cap-medio figure {margin:0;flex:1;min-height:0}
+.cap-medio .escenario {position:relative;border-radius:6px;overflow:hidden;background:#161617}
+.cap-medio .escenario > div {position:absolute;inset:0;opacity:0;transition:opacity .5s}
+.cap-medio .escenario > div.on {opacity:1}
+.cap-medio .escenario video,.cap-medio .escenario img {width:100%;height:100%;object-fit:cover;display:block}
+.cap-medio .escenario > div.contener {background:white}
+.cap-medio .escenario > div.contener img {object-fit:contain;padding:14px 14px 78px}
+.slidev-layout .cap-medio .escenario p {position:absolute;left:0;right:0;bottom:0;margin:0;padding:48px 24px 18px;background:linear-gradient(transparent,rgba(0,0,0,.82) 45%);color:white;font-size:30px;line-height:1.15;letter-spacing:-.03em}
+.cap-medio .escenario p strong {font-weight:650}
+.cap-medio .escenario p span {display:block;font-size:20px;font-weight:500;color:#cfe3f7;margin-top:4px}
+.cap-medio footer {position:absolute;bottom:12px;left:70px;font-size:12px;color:#86868b}
+.cap-medio .escenario p a {color:inherit;text-decoration:underline;text-decoration-color:rgba(207,227,247,.5);text-underline-offset:3px}
+.cap-medio .escenario > div.mensaje {background:#0066c5;display:flex;align-items:center}
+.slidev-layout .cap-medio .escenario > div.mensaje p {position:static;background:none;padding:0 48px;font-size:52px;line-height:1.1}
+.cap-medio .escenario > div.mensaje p span {font-size:32px;color:white;margin-top:18px;font-weight:500}
+.slidev-layout .imita li.base {background:none;border-left-style:dashed;margin-top:6px}
+.slidev-layout .imita li.base.activa {background:#e6f0fa}
+.cap-medio .escenario ul.leyenda {position:absolute;top:14px;right:14px;margin:0;padding:8px 12px;list-style:none;background:rgba(0,0,0,.7);border-radius:4px;display:grid;gap:3px}
+.slidev-layout .cap-medio .escenario ul.leyenda li {margin:0;color:white;font-size:14px;line-height:1.2;display:flex;align-items:center;gap:8px}
+.cap-medio .escenario ul.leyenda li::before {content:"";width:14px;height:10px;background:var(--c)}
+.cap-medio .escenario .etiqueta {position:absolute;top:14px;left:14px;padding:6px 12px;border-radius:999px;background:white;color:#c2410c;font-size:16px;font-weight:650;letter-spacing:-.01em;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+
+/* Mapa completo: capacidad × cadena de valor */
+.tabla-cap {padding:22px 44px 30px 54px;justify-content:flex-start}
+.folio.tabla-cap > div:first-child {margin-bottom:2px;font-size:16px}
+.tabla-cap h1 {font-size:28px;margin:0 0 8px}
+.tabla-cap .rejilla {display:grid;grid-template-columns:112px repeat(4,minmax(0,1fr));gap:4px 7px;align-items:stretch}
+.tabla-cap .rejilla > b {font-size:13px;font-weight:650;color:#0066c5;border-bottom:2px solid #0066c5;padding-bottom:3px}
+.tabla-cap .rejilla > strong {display:flex;align-items:center;gap:6px;font-size:16px;font-weight:650;color:#0066c5}
+.tabla-cap .rejilla > strong i {font-size:22px;flex-shrink:0}
+.slidev-layout .tabla-cap .rejilla > p {margin:0;display:flex;flex-direction:column;gap:3px;font-size:11.5px;line-height:1.15;letter-spacing:-.01em;color:#161617;font-weight:600}
+.tabla-cap .rejilla span {background:#f2f6fb;border-left:3px solid #0066c5;padding:3px 6px;border-radius:2px}
+.tabla-cap .rejilla span small {display:block;font-weight:400;color:#55555b;font-size:10px;margin-top:0}
+.tabla-cap .rejilla span.idea {background:none;border:1px dashed #8a9bb0;border-left:3px dashed #8a9bb0;color:#3a3a40}
+.tabla-cap .rejilla em {color:#a8a8ae;font-style:normal;font-size:16px;padding-left:6px}
+.tabla-cap footer {position:absolute;right:44px;bottom:10px;display:flex;gap:12px;font-size:12px;color:#55555b}
+.tabla-cap footer span {padding:2px 8px;border-left:3px solid #0066c5;background:#f2f6fb}
+.tabla-cap footer span.idea {background:none;border:1px dashed #8a9bb0;border-left:3px dashed #8a9bb0}
+.cap-medio .escenario > div.marca img {padding:30px 30px 110px}
+.cap-medio .escenario > div.ilustracion {background:linear-gradient(160deg,#e6f0fa,#cfe1f5)}
+.cap-medio .escenario > div.ilustracion i.grande {position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);font-size:150px;color:#0066c5;opacity:.85}
+.cap-medio .escenario .chat {position:absolute;left:40px;right:40px;top:40px;display:flex;flex-direction:column;gap:14px;font-size:20px;line-height:1.3;letter-spacing:-.01em}
+.cap-medio .escenario .chat div {max-width:80%;padding:12px 16px;border-radius:14px;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.cap-medio .escenario .chat .yo {align-self:flex-end;background:#dcf8c6;color:#161617}
+.cap-medio .escenario .chat .ia {align-self:flex-start;background:white;color:#161617}
+.cap-medio .escenario .chat i {vertical-align:-3px;color:#0066c5}
+.cap-medio .escenario .eslabon {position:absolute;top:14px;right:14px;z-index:2;padding:6px 12px;border-radius:4px;background:#0066c5;color:white;font-size:15px;font-weight:650;letter-spacing:-.01em;box-shadow:0 2px 8px rgba(0,0,0,.25);outline:2px solid white}
+.cap-medio .escenario ul.leyenda {top:56px}
+
+/* «Y tú, mañana»: remate bajo la lista */
+.imita.tu {grid-template-rows:auto 1fr auto}
+.imita.tu .remate {grid-column:1 / -1;margin:6px 0 0;font-size:24px;font-weight:600;color:#0066c5;text-align:center}
+
+/* Un mapa, dos caminos */
+.caminos ol {list-style:none;margin:34px 0 0;padding:0;display:flex;gap:28px}
+.caminos li {flex:1;max-width:440px;display:grid;grid-template-columns:auto 1fr;column-gap:16px;padding:20px 24px;border:1px solid #33343a;border-radius:12px;background:#141518}
+.caminos li b {grid-row:1 / 3;font-size:40px;line-height:1;color:#99ccff;font-weight:500}
+.caminos li strong {font-size:28px;color:white;font-weight:650}
+.caminos li span {font-size:19px;color:#aaaab1;line-height:1.3;margin-top:4px}
+
+/* Ejemplo sociodemográfico */
+.socio {display:grid;grid-template-columns:1fr 1fr;column-gap:40px;padding:44px 56px 40px 64px;align-items:center}
+.socio .texto > div {color:#64646a;margin-bottom:8px}
+.socio h1 {font-size:42px;line-height:1.08;margin-bottom:22px}
+.socio .idea-tag {display:inline-block;margin-left:8px;padding:1px 10px;border:1.5px dashed #0066c5;border-radius:999px;color:#0066c5;font-size:.85em}
+.socio ol {list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.socio li {display:grid;grid-template-columns:34px 1fr;column-gap:12px;align-items:start;opacity:.18;transition:opacity .4s}
+.socio li.on {opacity:1}
+.socio li i {font-size:28px;color:#0066c5;margin-top:2px}
+.socio li strong {display:block;font-size:20px;font-weight:650;color:#161617}
+.socio li span {font-size:17px;color:#4a4a50;line-height:1.3}
+.socio .capas {position:relative;height:460px;border-radius:14px;overflow:hidden;background:#e6f0fa}
+.socio .capas > div {position:absolute;inset:0;opacity:0;transition:opacity .5s}
+.socio .capas > div.on {opacity:1}
+.socio .capas img {width:100%;height:100%;object-fit:cover;display:block}
+.socio .capas .hueco {background:linear-gradient(160deg,#e6f0fa,#cfe1f5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center}
+.socio .capas .hueco i {font-size:110px;color:#0066c5;opacity:.8}
+.socio .capas .hueco strong {display:block;font-size:24px;color:#161617}
+.socio .capas .hueco span {font-size:16px;color:#64646a}
+.socio > .texto, .socio > .capas {margin:0}
+.socio > .texto {color:#161617}
+
+/* GeoAI con pestañas */
+.geotabs {padding:36px 56px 30px;justify-content:flex-start}
+.geotabs > div:first-child {margin-bottom:14px}
+.geotabs .pestanas {list-style:none;margin:0;padding:0;display:flex;gap:6px;border-bottom:2px solid #d4e5f6}
+.geotabs .pestanas li {display:flex;align-items:center;gap:8px;padding:10px 16px;font-size:17px;font-weight:600;color:#7a7a80;border-radius:10px 10px 0 0;background:#f1f5fa;margin-bottom:-2px;border:2px solid transparent;transition:all .3s}
+.geotabs .pestanas li i {font-size:20px}
+.geotabs .pestanas li.on {color:#0066c5;background:white;border-color:#d4e5f6;border-bottom-color:white}
+.geotabs .pantalla {position:relative;flex:1;margin-top:14px;border-radius:12px;overflow:hidden;background:#161617;min-height:0}
+.geotabs .pantalla > div {position:absolute;inset:0;opacity:0;transition:opacity .4s}
+.geotabs .pantalla > div.on {opacity:1}
+.geotabs .pantalla video {width:100%;height:100%;object-fit:contain;display:block}
+.geotabs .pantalla p {position:absolute;left:0;right:0;bottom:0;margin:0;padding:40px 22px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:white;font-size:22px;letter-spacing:-.02em}
+.geotabs .pantalla p strong {display:block;font-weight:650}
+.geotabs .pantalla p span {display:block;font-size:15px;color:#cfd6de;font-weight:500;margin-top:2px}
+.geotabs footer {margin-top:8px;font-size:12px;color:#7a7a80}
+.geotabs {padding:28px 48px 24px}
+.geotabs > div:first-child {margin-bottom:10px}
+.geotabs .pestanas li {white-space:nowrap;font-size:15px;padding:8px 14px;gap:6px}
+.geotabs .pestanas li i {font-size:18px}
+.geotabs .pantalla {margin-top:10px}
+.geotabs .pantalla > div {display:flex;flex-direction:column}
+.geotabs .pantalla video {flex:1;min-height:0;height:auto}
+.geotabs .pantalla iframe {flex:1;min-height:0;width:100%;border:0;display:block}
+.geotabs .pantalla p {position:static;padding:10px 20px 12px;background:#161617;font-size:20px}
+.geotabs .pantalla > div:not(.on) {pointer-events:none}
+
+.recurso {display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;padding:50px 56px}
+.recurso .texto {color:#161617}
+.recurso .texto > div {color:#64646a;margin-bottom:20px}
+.recurso h1 {font-size:50px}
+.recurso .sub {font-size:22px;font-weight:500;letter-spacing:-.02em;color:#4a4a50;margin-top:14px;line-height:1.3}
+.recurso ul {list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+.recurso li {display:flex;align-items:center;gap:12px;font-size:21px;font-weight:600;letter-spacing:-.02em}
+.recurso li i {font-size:26px;color:#0066c5;flex:none}
+.recurso .remate {margin-top:22px;font-size:22px;color:#0066c5;letter-spacing:-.02em;line-height:1.25}
+.recurso .abrir {display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:10px 18px;border-radius:999px;background:#0066c5;color:white !important;font-size:18px;font-weight:600;text-decoration:none;border:0}
+.recurso .abrir i {font-size:20px}
+.recurso figure {margin:0}
+.recurso img {width:100%;border-radius:12px;display:block;box-shadow:0 6px 24px rgba(0,0,0,.15)}
+.recurso figcaption {margin-top:8px;font-size:13px;color:#7a7a80}
+.recurso {grid-template-columns:0.95fr 1.25fr;gap:36px;padding:40px 50px}
+.recurso .texto > div {margin-bottom:14px}
+.recurso h1 {font-size:46px}
+.recurso .sub {font-size:20px;margin-top:12px}
+.recurso ul {margin:16px 0 0;padding:0 !important;gap:6px}
+.recurso li {margin:0 !important;padding:0;line-height:1.25;font-size:19px}
+.recurso li i {font-size:22px}
+.recurso .remate {margin-top:16px;font-size:20px}
+.recurso .abrir {margin-top:16px;font-size:17px;padding:8px 16px}
+.imita.llevamos2 h1 {font-size:48px}
+.imita.llevamos2 ol {gap:16px}
+.imita.llevamos2 li strong {font-size:26px}
+.imita.llevamos2 li span {font-size:19px}
+.imita.llevamos2 li i {font-size:32px}
+
+.portada-video {overflow:hidden;background:#000;justify-content:flex-end}
+.portada-video .fondo {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;z-index:0}
+.portada-video::before {content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,#000 2%,#000c 28%,#0006 52%,transparent 75%)}
+.portada-video > h1,.portada-video > footer,.portada-video > small {position:relative;z-index:2}
+.portada-video > small {position:absolute}
+.cierre {display:grid;grid-template-columns:1fr auto;align-items:center;gap:48px;background:linear-gradient(90deg,#000 5%,#000d 45%,#0007 75%,#0004),url('/capturas/el-ejido-2026.jpg') center 75%/cover}
+.cierre .texto {color:white}
+.cierre h1 {font-size:58px;max-width:620px}
+.cierre .cafe {display:flex;align-items:center;gap:12px;margin-top:26px;font-size:30px;font-weight:650;color:#99ccff;letter-spacing:-.03em}
+.cierre .cafe i {font-size:36px}
+.cierre .lema {color:#ddd;font-size:20px;margin-top:16px;font-weight:500;letter-spacing:-.01em}
+.cierre footer {margin-top:28px;font-size:22px}
+.cierre .qr {display:flex;flex-direction:column;align-items:center;gap:10px;background:white;border-radius:18px;padding:18px 18px 14px;text-decoration:none;border:0;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.cierre .qr img {width:230px;height:230px;display:block}
+.cierre .qr strong {color:#161617;font-size:26px;font-weight:700;letter-spacing:-.02em}
+.cap-medio aside > div {font-size:17px;white-space:nowrap;margin-bottom:4px}
+.cap-medio h1 {font-size:34px;gap:8px}
+.cap-medio h1 i {font-size:32px}
+.cap-medio aside > div {text-align:center}
+.cap-medio h1 {justify-content:center}
+.local .remate {margin-top:26px;font-size:40px;font-weight:650;letter-spacing:-.04em;color:#0066c5}
+.local.fuentes {padding-top:40px;padding-bottom:36px}
+.local.fuentes h1 {font-size:56px}
+.local.fuentes article {margin-top:14px;padding-top:12px}
+.local.fuentes .remate {margin-top:20px;font-size:36px}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef5fc"/><stop offset="1" stop-color="#d4e5f6"/></linearGradient></defs>
+  <rect width="800" height="560" fill="url(#f)"/>
+  <rect x="0" y="340" width="800" height="220" fill="#bfcbd8"/>
+  <!-- cinta -->
+  <rect x="20" y="200" width="300" height="18" rx="9" fill="#4a4a50"/>
+  <g fill="#161617"><rect x="50" y="218" width="10" height="122"/><rect x="280" y="218" width="10" height="122"/></g>
+  <g fill="#e8a33d" stroke="#a86d16" stroke-width="3"><rect x="40" y="152" width="70" height="48" rx="4"/><rect x="140" y="152" width="70" height="48" rx="4"/><rect x="240" y="152" width="70" height="48" rx="4"/></g>
+  <g fill="#e0483e"><circle cx="60" cy="152" r="9"/><circle cx="80" cy="150" r="9"/><circle cx="160" cy="152" r="9"/><circle cx="180" cy="150" r="9"/><circle cx="260" cy="152" r="9"/><circle cx="282" cy="150" r="9"/></g>
+  <!-- vehículo sin conductor -->
+  <rect x="330" y="285" width="170" height="45" rx="10" fill="#0066c5"/>
+  <circle cx="365" cy="335" r="12" fill="#161617"/><circle cx="465" cy="335" r="12" fill="#161617"/>
+  <circle cx="485" cy="300" r="6" fill="#7fe07f"/>
+  <g fill="#e8a33d" stroke="#a86d16" stroke-width="3"><rect x="345" y="237" width="70" height="48" rx="4"/><rect x="415" y="237" width="70" height="48" rx="4"/></g>
+  <path d="M510 300 q20 0 30 0" stroke="#0066c5" stroke-width="4" stroke-dasharray="6 6" fill="none"/>
+  <!-- paletizador -->
+  <rect x="620" y="60" width="16" height="280" fill="#4a4a50"/>
+  <rect x="540" y="60" width="200" height="16" rx="6" fill="#4a4a50"/>
+  <rect x="580" y="76" width="10" height="90" fill="#0066c5"/>
+  <rect x="560" y="166" width="50" height="14" rx="4" fill="#0066c5"/>
+  <rect x="610" y="320" width="170" height="20" fill="#a86d16"/>
+  <g fill="#e8a33d" stroke="#a86d16" stroke-width="3">
+    <rect x="615" y="272" width="80" height="48" rx="4"/><rect x="695" y="272" width="80" height="48" rx="4"/>
+    <rect x="615" y="224" width="80" height="48" rx="4"/><rect x="695" y="224" width="80" height="48" rx="4"/>
+    <rect x="550" y="180" width="70" height="44" rx="4"/>
+  </g>
+</svg>
