@@ -966,7 +966,7 @@ title: Sigamos conversando
   <div class="texto">
     <h1>¿Qué problema te gustaría resolver?</h1>
     <p class="cafe"><i class="i-ph-coffee" aria-hidden="true"></i>Tomemos un café y lo hablamos.</p>
-    <p class="lema">Compartir conocimiento · Explorar ideas · Aprender juntos</p>
+    <p class="lema">Compartir conocimiento · Aprender juntos · Explorar ideas</p>
     <footer>Raúl Jiménez Ortega</footer>
   </div>
   <a class="qr" href="https://links.rauljimenez.info/" target="_blank">
