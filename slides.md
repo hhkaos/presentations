@@ -253,7 +253,7 @@ clicks: 6
 
 <section class="folio imita centrada">
   <header>
-    <h1>Con la IA imitamos capacidades humanas<span v-click="2"><br>… o las potenciamos.</span></h1>
+    <h1>La IA imita capacidades humanas<span v-click="6"> (o las potencia)</span></h1>
   </header>
   <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
   <ol>
@@ -285,14 +285,14 @@ Hay más (emociones, por ejemplo el análisis de sentimiento en reseñas), pero 
 
 ---
 title: Un mapa, no un catálogo
-clicks: 4
+clicks: 6
 ---
 
 <section class="folio prompt caminos">
-  <h1 style="font-size:3.2rem">Esto no es un catálogo exhaustivo.<br><span v-click="1">Os traigo un mapa</span> <span v-click="2">(mental)</span></h1>
+  <h1 style="font-size:3rem">Ahora vamos a ver catálogo <small style="font-size:1rem; font-weight:300; letter-spacing:1px" v-click="1">| NO EXHAUSTIVO</small><br><span v-click="2">Que nos sirva como mapa</span> <span v-click="3"style="color:#FFC93C">mental</span></h1>
   <ol>
-    <li v-click="3"><b>①</b><strong>En el sector</strong><span>Productos y proyectos que ya existen</span></li>
-    <li v-click="4"><b>②</b><strong>En tus manos</strong><span>Lo que puedes hacer tú mañana, sin gran inversión</span></li>
+    <li v-click="4"><b>①</b><strong>En el sector</strong><span>Productos y proyectos que ya existen</span></li>
+    <li v-click="5"><b>②</b><strong>En tus manos</strong><span>Lo que puedes hacer tú mañana, sin gran inversión</span></li>
   </ol>
 </section>
 
