@@ -251,9 +251,9 @@ title: Con la IA imitamos capacidades humanas, o las potenciamos
 clicks: 6
 ---
 
-<section class="folio imita">
+<section class="folio imita centrada">
   <header>
-    <h1>Con la IA imitamos capacidades humanas<span v-click="6"><br>… o las potenciamos.</span></h1>
+    <h1>Con la IA imitamos capacidades humanas<span v-click="2"><br>… o las potenciamos.</span></h1>
   </header>
   <figure><Cuerpo :on="['','percibir','pensar','comunicar','actuar','percibir pensar comunicar actuar','percibir pensar comunicar actuar'][$clicks]" /></figure>
   <ol>

@@ -417,3 +417,5 @@
 .local.fuentes h1 {font-size:56px}
 .local.fuentes article {margin-top:14px;padding-top:12px}
 .local.fuentes .remate {margin-top:20px;font-size:36px}
+.imita.centrada {grid-template-rows:auto auto;align-content:center;row-gap:34px}
+.imita.centrada figure {height:340px}
