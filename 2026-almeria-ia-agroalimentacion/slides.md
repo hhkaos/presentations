@@ -614,6 +614,39 @@ Mensaje: vosotros podéis hacer lo mismo con lo que os interese: vuestro cultivo
 -->
 
 ---
+title: Demo 1 · Plan B (capturas)
+clicks: 3
+---
+
+<section class="folio planb">
+  <div>② En tus manos · Ejemplo: Investigar con IA</div>
+  <div class="escenario">
+    <figure :class="{on: $clicks===0}"><img src="/notebook1.png" alt="Cuaderno vacío de Gemini Notebook: fuentes a la izquierda, chat en el centro y Studio a la derecha" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===1}"><img src="/notebook2.png" alt="Búsqueda de fuentes en la web con Deep Research sobre ayudas y subvenciones" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===2}"><img src="/notebook3.png" alt="Respuesta en el cuaderno «Inteligencia Artificial y Agricultura en Almería» con citas numeradas a las fuentes" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===3}"><img src="/notebook4.png" alt="Cuaderno «GeoAI» con vídeos y un PDF como fuentes, respondiendo qué casos de uso agroalimentarios aparecen" @dblclick="$event.target.requestFullscreen()" /></figure>
+  </div>
+  <ol class="pasos">
+    <li :class="{on: $clicks===0}"><b>1</b>Un cuaderno: fuentes, preguntas y resultados</li>
+    <li :class="{on: $clicks===1}"><b>2</b>Busca fuentes en la web por ti</li>
+    <li :class="{on: $clicks===2}"><b>3</b>Responde citando cada fuente</li>
+    <li :class="{on: $clicks===3}"><b>4</b>O con tus documentos y vídeos</li>
+  </ol>
+</section>
+
+<!--
+Plan B: si no hay ordenador propio o conexión, estas capturas sustituyen la demo en directo. Si la demo ha funcionado, salta esta diapositiva. Doble clic en una captura: pantalla completa (Esc para volver).
+
+Un cuaderno vacío. A la izquierda, las fuentes; en el centro, el chat; a la derecha, «Studio», que genera resúmenes en audio o vídeo, mapas mentales, cuestionarios o infografías a partir de esas fuentes.
+
+[click] Si no tienes fuentes, puedes pedirle que las busque. Aquí, con «Deep Research», le pido ayudas y subvenciones para un tipo de empresa, sector y ubicación, priorizando fuentes oficiales. Las fuentes que encuentra se añaden al cuaderno y puedes revisar cuáles quedarse.
+
+[click] Este es el cuaderno con el que preparé esta charla: noticias, vídeos y webs sobre IA y agricultura en Almería. Lo importante son los numeritos: cada afirmación lleva su cita. Pinchas y ves el párrafo exacto de la fuente. Y hay que pincharlos: la cita no garantiza que la interpretación sea correcta.
+
+[click] Y con tus propios documentos: aquí, un libro y tres vídeos sobre GeoAI. Le pregunto qué casos de uso relacionados con el agro aparecen. Responde sobre esas fuentes, no sobre internet en general. Con vídeos de YouTube funciona igual: no tienes que verte una hora de charla para saber si te interesa.
+-->
+
+---
 title: Skills
 clicks: 3
 ---
@@ -645,6 +678,57 @@ Gemini · https://support.google.com/gemini/answer/18560919
 ChatGPT GPTs · https://help.openai.com/en/articles/8554407-gpts-faq
 ChatGPT Proyectos · https://help.openai.com/en/articles/10169521-projects-in-chatgpt
 ChatGPT skills · https://help.openai.com/articles/20001256
+-->
+
+---
+title: Skills · Plan B (capturas)
+clicks: 7
+---
+
+<section class="folio planb ocho">
+  <div>② En tus manos · Ejemplo: Skills/Habilidades</div>
+  <div class="escenario">
+    <figure :class="{on: $clicks===0}"><img src="/capturas/gemini-skill-1.jpg" alt="Pantalla de inicio de Gemini" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===1}"><img src="/capturas/gemini-skill-2.jpg" alt="Sección Skills de Gemini con el menú Crear abierto" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===2}"><img src="/capturas/gemini-skill-3.jpg" alt="Formulario de la skill resumen-de-convocatorias con nombre, descripción e instrucciones" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===3}"><img src="/capturas/gemini-skill-4.jpg" alt="Skill resumen-de-convocatorias instalada, con el menú Usar ahora" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===4}"><img src="/capturas/gemini-skill-5.jpg" alt="Petición con dos PDF adjuntos que llama a la skill resumen-de-convocatorias" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===5}"><img src="/capturas/gemini-skill-6.jpg" alt="Respuesta de Gemini empezando por los plazos de presentación de las dos convocatorias" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===6}"><img src="/capturas/gemini-skill-7.jpg" alt="Respuesta de Gemini explicando qué convocatoria encaja mejor y por qué, citando páginas" @dblclick="$event.target.requestFullscreen()" /></figure>
+    <figure :class="{on: $clicks===7}"><img src="/capturas/gemini-skill-8.jpg" alt="Comparativa de requisitos uno a uno con marcas de cumple y la página de cada dato" @dblclick="$event.target.requestFullscreen()" /></figure>
+  </div>
+  <ol class="pasos">
+    <li :class="{on: $clicks===0}"><b>1</b>Gemini, desde cero</li>
+    <li :class="{on: $clicks===1}"><b>2</b>Personalizar → Skills → Crear</li>
+    <li :class="{on: $clicks===2}"><b>3</b>Nombre, descripción e instrucciones</li>
+    <li :class="{on: $clicks===3}"><b>4</b>La skill, instalada</li>
+    <li :class="{on: $clicks===4}"><b>5</b>Dos convocatorias y una petición</li>
+    <li :class="{on: $clicks===5}"><b>6</b>Los plazos, primero</li>
+    <li :class="{on: $clicks===6}"><b>7</b>Cuál encaja y por qué</li>
+    <li :class="{on: $clicks===7}"><b>8</b>Requisito a requisito, con su página</li>
+  </ol>
+</section>
+
+<!--
+Plan B: si no hay conexión, estas capturas sustituyen la demo en directo. Si la demo ha funcionado, salta esta diapositiva. Doble clic en una captura: pantalla completa (Esc para volver). Los PDF de la demo están en demo-convocatorias/.
+
+Gemini, la versión gratuita. Vamos a crear la receta de la diapositiva anterior.
+
+[click] En «Personalizar» (Customize) → «Skills» → «Crear». Se puede crear a mano, pedirle a Gemini que te ayude a escribirla o subir una ya hecha. Ojo: lo que antes eran «Gems» ahora son skills.
+
+[click] Tres campos: nombre, descripción (cuándo usarla) e instrucciones. Fijaos en las instrucciones: quiénes somos, qué mirar primero, en qué orden resumir y qué no dar por hecho. Es la receta. Los datos de «quiénes somos» son inventados: cada uno pondría los suyos.
+
+[click] Ya está instalada. Se puede usar, editar, compartir con el equipo o descargar.
+
+[click] Ahora la uso: adjunto dos convocatorias reales de 2026 (las ayudas agroalimentarias de la Junta y Pyme Digital de la Cámara de Almería) y escribo «@resumen-de-convocatorias, compara estas dos y dime cuál nos encaja mejor. Pon los plazos al principio».
+
+[click] Empieza por los plazos, como le pedí. Y fijaos: en la de la Junta dice que no aparece en el texto la fecha exacta. No se la inventa: es la regla de «no dar por hecho». (Y es verdad: el plazo depende de la publicación del extracto, que va aparte, y además se amplió en febrero. Las dos están ya cerradas.)
+
+[click] Cuál encaja y por qué, con el artículo y la página de cada dato. Por ejemplo, que Pyme Digital excluye la producción primaria agrícola y exige una facturación mínima.
+
+[click] Y los requisitos, uno a uno contra los nuestros, con su página. Esto me ha llevado un minuto; leerse 65 + 18 páginas, una mañana. Pero la última palabra la tiene el texto oficial: la IA resume, una persona lo comprueba.
+
+Capturas recortadas para no mostrar el historial ni datos personales.
 -->
 
 ---
@@ -960,6 +1044,7 @@ title: Sigamos conversando
   <div class="texto">
     <h1>¿Qué problema te gustaría resolver?</h1>
     <p class="cafe"><i class="i-ph-coffee" aria-hidden="true"></i>Tomemos un café y lo hablamos.</p>
+    <p class="tel"><i class="i-ph-phone" aria-hidden="true"></i><img src="/contacto.png" alt="Teléfono: lo digo en voz alta" /></p>
     <p class="lema">Compartir conocimiento · Aprender juntos · Explorar ideas</p>
     <footer>Raúl Jiménez Ortega</footer>
   </div>
