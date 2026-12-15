@@ -1,0 +1,53 @@
+name: Deploy presentations to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: 2026-almeria-ia-agroalimentacion/package-lock.json
+      - name: Build «IA aplicada a la agroalimentación»
+        working-directory: 2026-almeria-ia-agroalimentacion
+        run: |
+          npm ci
+          npx slidev build --base /presentations/2026-almeria-ia-agroalimentacion/ --out ../_site/2026-almeria-ia-agroalimentacion
+      - name: Index page
+        run: |
+          cat > _site/index.html <<'HTML'
+          <!DOCTYPE html>
+          <html lang="es"><head><meta charset="utf-8"><title>Presentaciones</title></head>
+          <body><h1>Presentaciones</h1><ul>
+          <li><a href="2026-almeria-ia-agroalimentacion/">IA aplicada a la agroalimentación (Almería, 2026)</a></li>
+          </ul></body></html>
+          HTML
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
